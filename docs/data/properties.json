@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:30:15.027760+00:00",
+  "updated_at": "2026-12-20T04:29:46.455560+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 298,
-    "property_pages_checked": 4491,
-    "matches_found": 54
+    "agencies_responded": 316,
+    "property_pages_checked": 4632,
+    "matches_found": 55
   },
   "properties": [
     {
@@ -294,6 +294,26 @@
       "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
     },
     {
+      "url": "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2593-moreno-y-14-de-julio-dto-3-ambientes-con-escritorio-y-balc-n-compra-venta-mar-del-plata/",
+      "title": "Propiedades |  Venta | 3 Ambientes | MORENO Y 14 DE JULIO - DTO. 3 AMBIENTES CON ESCRITORIO Y BALCÓN - COMPRA VENTA MAR DEL PLATA  |  Del Va",
+      "property_type": "Departamento",
+      "price_usd": 87500,
+      "address": "Saavedra 2009 esq Tucumán, Mar del Plata",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 105,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "DEL VALLE estudio inmobiliario (reg 2886)",
+      "agency_name": "DEL VALLE estudio inmobiliario (reg 2886)",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/del-valle-estudio-inmobiliario-reg-2886-mar-del-plata/",
+      "photos": [
+        "https://www.estudiodelvalle.com.ar/img/propiedades/img-40674.jpg",
+        "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2593-moreno-y-14-de-julio-dto-3-ambientes-con-escritorio-y-balc-n-compra-venta-mar-del-plata/img/foto-diego-delvalle.jpg"
+      ],
+      "first_seen_at": "2026-12-20T04:29:46.455560+00:00"
+    },
+    {
       "url": "https://www.carronemorbidoni.com.ar/departamento-venta-mar-del-plata_458928_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Mar del Plata",
       "property_type": "Departamento",
@@ -384,6 +404,26 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250198/medium/img_460319_8640945_4.jpg"
       ],
       "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
+    },
+    {
+      "url": "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2594-diagonal-alberdi-y-santa-fe-dto-3-ambientes-lateral-con-cochera-compra-venta-mar-del-plata/",
+      "title": "Propiedades |  Venta | 3 Ambientes | DIAGONAL ALBERDI Y SANTA FE - DTO. 3 AMBIENTES LATERAL CON COCHERA - COMPRA VENTA MAR DEL PLATA |  Del ",
+      "property_type": "Departamento",
+      "price_usd": 92000,
+      "address": "Saavedra 2009 esq Tucumán, Mar del Plata",
+      "bedrooms": 2,
+      "garages": 2,
+      "built_area_m2": 105,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "DEL VALLE estudio inmobiliario (reg 2886)",
+      "agency_name": "DEL VALLE estudio inmobiliario (reg 2886)",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/del-valle-estudio-inmobiliario-reg-2886-mar-del-plata/",
+      "photos": [
+        "https://www.estudiodelvalle.com.ar/img/propiedades/img-40581.jpg",
+        "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2594-diagonal-alberdi-y-santa-fe-dto-3-ambientes-lateral-con-cochera-compra-venta-mar-del-plata/img/foto-diego-delvalle.jpg"
+      ],
+      "first_seen_at": "2026-12-20T04:29:46.455560+00:00"
     },
     {
       "url": "https://www.nataliadepaolipropiedades.com/departamento-venta-punta-iglesias_474018_propiedad-inmobiliaria.html",
@@ -980,29 +1020,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477573_9759068_3.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477573_8701762_3.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477573_8345682_3.jpg"
-      ],
-      "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
-    },
-    {
-      "url": "https://www.dardopropiedades.com/propiedad/departamento-en-venta-de-4-dormitorios-en-barrio-9-de-julio/",
-      "title": "4 UNIDADES EN BLOCK en venta barrio 9 de Julio",
-      "property_type": "Departamento",
-      "price_usd": 130000,
-      "address": "David Ortega 1545, Barrio 9 de Julio, Mar del Plata",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 164,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Dardo Propiedades",
-      "agency_name": "Dardo Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/dardo-propiedades-mar-del-plata/",
-      "photos": [
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2023/5/6b591745-bdb5-4c14-81d1-c100896efab7_wm.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/web-images/2023/5/fdef6de2-4515-4336-9816-e9a2ba6202c5.png",
-        "https://storage.googleapis.com/portales-prod-images/2257/users/3231/f2bf28b9-1bf9-4ed1-b8b3-66cc131e334d_thumbnail.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2026/11/59183ac6-ae27-4aaa-99c3-36184ab25942_thumbnail.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2026/9/b0dfe3ce-1d9f-4386-a267-c34dd8c9f544_thumbnail.jpeg"
       ],
       "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
     },
