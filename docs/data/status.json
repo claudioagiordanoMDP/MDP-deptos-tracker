@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20T20:34:36.586172+00:00",
+  "updated_at": "2026-12-20T21:35:17.093428+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 323,
-    "property_pages_checked": 4720,
+    "agencies_responded": 324,
+    "property_pages_checked": 4744,
     "matches_found": 50
   },
   "agencies": [
@@ -2542,7 +2542,7 @@
       "website": "https://ordieresinmobiliaria.com/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 2,
+      "checked": 18,
       "matches": 0
     },
     {
@@ -2718,7 +2718,7 @@
       "website": "https://alempropiedades.com/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 13,
+      "checked": 18,
       "matches": 0
     },
     {
@@ -3021,8 +3021,8 @@
       "name": "Selecto Propiedades",
       "website": "https://selectopropiedades.com/application/public/index.php/es",
       "platform": "generic",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 3,
       "matches": 0
     },
     {
