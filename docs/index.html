@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Departamentos en Venta · Mar del Plata (Actualización Horaria)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <h1>Departamentos en Venta · Mar del Plata</h1>
+        <p class="subtitle">
+          Monitoreo automático cada hora sobre inmobiliarias de Mar del Plata con sitio web propio
+          (<a href="https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/" target="_blank" rel="noopener noreferrer">directorio MDP</a>, OpenStreetMap y catálogo ampliado)
+        </p>
+      </div>
+      <div class="update-box">
+        <span class="live-dot" aria-hidden="true"></span>
+        <div>
+          <div class="update-label">Última actualización</div>
+          <div id="last-updated" class="update-time">Cargando...</div>
+        </div>
+        <button id="btn-refresh" class="btn-secondary" type="button" title="Recargar datos">
+          Actualizar
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="criteria-bar" aria-label="Criterios de búsqueda activos">
+      <span class="chip chip-primary">Venta</span>
+      <span class="chip">Departamento / Semipiso</span>
+      <span class="chip">USD 80.000 – 140.000</span>
+      <span class="chip">Mar del Plata (sin Playa Serena, Chapadmalal, San Patricio, San Jacinto, Acantilados, El Sosiego, Mar de Cobo, Alfar, Faro, Bosque Peralta Ramos, Camet, Sierra de los Padres ni La Florida)</span>
+      <span class="chip">≥ 2 dormitorios</span>
+      <span class="chip">≥ 1 cochera</span>
+      <span class="chip">≥ 70 m² cubiertos</span>
+      <span class="chip chip-accent">Apto crédito</span>
+      <span class="chip">Sin reservados ni vendidos</span>
+    </section>
+
+    <section class="stats-grid" aria-label="Resumen de recolección">
+      <div class="stat-card">
+        <div class="stat-value" id="stat-matches">—</div>
+        <div class="stat-label">Propiedades encontradas</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="stat-agencies">—</div>
+        <div class="stat-label">Inmobiliarias relevadas</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="stat-pages">—</div>
+        <div class="stat-label">Fichas analizadas</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="stat-avg-price">—</div>
+        <div class="stat-label">Precio promedio (USD)</div>
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="Filtros rápidos">
+      <input
+        id="search-input"
+        type="search"
+        placeholder="Buscar por dirección, barrio o inmobiliaria..."
+        aria-label="Buscar por dirección, barrio o inmobiliaria"
+      />
+      <select id="type-filter" aria-label="Filtrar por tipo de propiedad">
+        <option value="">Todos los departamentos</option>
+        <option value="Departamento">Departamento / Semipiso</option>
+      </select>
+      <select id="seen-filter" aria-label="Filtrar por estado de visualización">
+        <option value="all">Todos los enlaces</option>
+        <option value="unseen">Solo sin ver</option>
+        <option value="seen">Solo ya vistos</option>
+      </select>
+      <select id="sort-select" aria-label="Ordenar resultados">
+        <option value="price-asc">Menor precio primero</option>
+        <option value="price-desc">Mayor precio primero</option>
+        <option value="area-desc">Mayor superficie (m²)</option>
+        <option value="agency-asc">Inmobiliaria (A–Z)</option>
+      </select>
+      <button id="btn-coverage" class="btn-secondary" type="button">
+        Ver cobertura
+      </button>
+      <button id="btn-add-agency" class="btn-secondary" type="button">
+        + Agregar inmobiliaria
+      </button>
+      <button id="btn-export-seen" class="btn-secondary" type="button" title="Descargar copia vistos-deptos-mdp.json para guardar en GitHub o tu PC">
+        💾 Respaldar vistos
+      </button>
+      <a
+        class="btn-secondary"
+        href="https://github.com/claudioagiordanoMDP/MDP-deptos-tracker/upload/main/docs/data"
+        target="_blank"
+        rel="noopener noreferrer"
+        title="Subir vistos-deptos-mdp.json a GitHub para que se cargue automáticamente en todos tus dispositivos"
+      >
+        ☁️ Subir vistos a GitHub ↗
+      </a>
+      <button id="btn-import-seen" class="btn-secondary" type="button" title="Restaurar una copia guardada de tus vistos">
+        📂 Restaurar vistos
+      </button>
+      <input id="import-seen-file" type="file" accept=".json" hidden />
+    </section>
+
+    <section class="table-card">
+      <div class="table-wrapper">
+        <table id="properties-table">
+          <thead>
+            <tr>
+              <th class="col-photos">Fotos</th>
+              <th class="col-address">Dirección</th>
+              <th class="col-price">Costo</th>
+              <th class="col-seller">Inmobiliaria o Dueño</th>
+              <th class="col-link">Enlace</th>
+            </tr>
+          </thead>
+          <tbody id="properties-tbody">
+            <tr>
+              <td colspan="5" class="empty-state">Cargando propiedades...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Lightbox de fotos -->
+  <div id="photo-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Galería de fotos">
+    <div class="modal-content photo-modal-content">
+      <button id="photo-modal-close" class="modal-close" type="button" aria-label="Cerrar">×</button>
+      <h2 id="photo-modal-title"></h2>
+      <div class="photo-viewer">
+        <button id="photo-prev" class="nav-btn" type="button" aria-label="Foto anterior">‹</button>
+        <img id="photo-modal-img" src="" alt="Foto de la propiedad" />
+        <button id="photo-next" class="nav-btn" type="button" aria-label="Foto siguiente">›</button>
+      </div>
+      <div id="photo-counter" class="photo-counter"></div>
+    </div>
+  </div>
+
+  <!-- Modal de Cobertura de Inmobiliarias -->
+  <div id="coverage-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Cobertura de inmobiliarias">
+    <div class="modal-content coverage-modal-content">
+      <button id="coverage-modal-close" class="modal-close" type="button" aria-label="Cerrar">×</button>
+      <h2>Cobertura de inmobiliarias de Mar del Plata</h2>
+      <p id="coverage-summary" class="subtitle"></p>
+      <div class="coverage-table-wrap">
+        <table class="mini-table">
+          <thead>
+            <tr>
+              <th>Inmobiliaria</th>
+              <th>Plataforma</th>
+              <th>Estado</th>
+              <th>Fichas</th>
+              <th>Coincidencias</th>
+            </tr>
+          </thead>
+          <tbody id="coverage-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal para agregar inmobiliaria manualmente -->
+  <div id="add-agency-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Agregar inmobiliaria manualmente">
+    <div class="modal-content add-agency-content">
+      <button id="add-agency-close" class="modal-close" type="button" aria-label="Cerrar">×</button>
+      <h2>Agregar inmobiliaria manualmente</h2>
+      <p class="subtitle">
+        Completá el nombre y el enlace del sitio web. Copiá la línea generada y pegala dentro de
+        <code>data/extra_agencies.json</code> en GitHub; la próxima actualización horaria la incluirá automáticamente.
+      </p>
+      <div class="form-row">
+        <label for="new-agency-name">Nombre de la inmobiliaria</label>
+        <input id="new-agency-name" type="text" placeholder="Ej: Inmobiliaria Costa Atlántica" />
+      </div>
+      <div class="form-row">
+        <label for="new-agency-url">Sitio web (URL)</label>
+        <input id="new-agency-url" type="url" placeholder="https://www.ejemplo.com.ar/" />
+      </div>
+      <div class="form-row">
+        <label for="new-agency-snippet">Línea lista para pegar (antes del corchete final <code>]</code>)</label>
+        <textarea id="new-agency-snippet" rows="2" readonly></textarea>
+      </div>
+      <div class="modal-actions">
+        <button id="btn-copy-snippet" class="btn-secondary" type="button">Copiar línea</button>
+        <a
+          id="btn-edit-github-extra"
+          class="btn-primary"
+          href="https://github.com/claudioagiordanoMDP/MDP-deptos-tracker/edit/main/data/extra_agencies.json"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Abrir extra_agencies.json en GitHub ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      Actualización automática cada 60 minutos mediante GitHub Actions · Los enlaces dirigen a las publicaciones originales de cada inmobiliaria.
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
