@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20T15:28:24.025484+00:00",
+  "updated_at": "2026-12-20T16:46:05.348661+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 296,
-    "property_pages_checked": 4471,
+    "agencies_responded": 297,
+    "property_pages_checked": 4483,
     "matches_found": 48
   },
   "agencies": [
@@ -459,19 +459,19 @@
     },
     {
       "name": "Cabrera Propiedades",
-      "website": "https://cabrerapropmdq.com/",
-      "platform": "generic",
-      "status": "ok",
-      "checked": 10,
-      "matches": 0
-    },
-    {
-      "name": "Cabrera Propiedades",
       "website": "https://www.cabrerapropiedades.com.ar/",
       "platform": "tokko",
       "status": "ok",
       "checked": 18,
       "matches": 2
+    },
+    {
+      "name": "Cabrera Propiedades",
+      "website": "https://cabrerapropmdq.com/",
+      "platform": "generic",
+      "status": "ok",
+      "checked": 10,
+      "matches": 0
     },
     {
       "name": "CACERES gestión inmobiliaria",
@@ -973,8 +973,8 @@
       "name": "Espatolero y Lorenzo Desarrollos - Inmobiliaria",
       "website": "http://www.espatoleroylorenzo.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 3,
       "matches": 0
     },
     {
@@ -2813,8 +2813,8 @@
       "name": "Re/Max Beach",
       "website": "https://www.remax.com.ar/",
       "platform": "sitemap",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -2989,8 +2989,8 @@
       "name": "Sauce Propiedades",
       "website": "https://www.saucepropiedades.com/",
       "platform": "generic",
-      "status": "ok",
-      "checked": 9,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
