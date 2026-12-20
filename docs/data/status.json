@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20T19:33:19.977807+00:00",
+  "updated_at": "2026-12-20T20:34:36.586172+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
     "agencies_responded": 323,
-    "property_pages_checked": 4741,
+    "property_pages_checked": 4720,
     "matches_found": 50
   },
   "agencies": [
@@ -2542,7 +2542,7 @@
       "website": "https://ordieresinmobiliaria.com/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 18,
+      "checked": 2,
       "matches": 0
     },
     {
@@ -2718,7 +2718,7 @@
       "website": "https://alempropiedades.com/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 18,
+      "checked": 13,
       "matches": 0
     },
     {
