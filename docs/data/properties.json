@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:29:46.455560+00:00",
+  "updated_at": "2026-12-20T05:26:11.858512+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 316,
-    "property_pages_checked": 4632,
-    "matches_found": 55
+    "agencies_responded": 324,
+    "property_pages_checked": 4744,
+    "matches_found": 56
   },
   "properties": [
     {
@@ -1022,6 +1022,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477573_8345682_3.jpg"
       ],
       "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
+    },
+    {
+      "url": "https://www.dardopropiedades.com/propiedad/departamento-en-venta-de-4-dormitorios-en-barrio-9-de-julio/",
+      "title": "4 UNIDADES EN BLOCK en venta barrio 9 de Julio",
+      "property_type": "Departamento",
+      "price_usd": 130000,
+      "address": "David Ortega 1545, Barrio 9 de Julio, Mar del Plata",
+      "bedrooms": 4,
+      "garages": 1,
+      "built_area_m2": 164,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Dardo Propiedades",
+      "agency_name": "Dardo Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/dardo-propiedades-mar-del-plata/",
+      "photos": [
+        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2023/5/6b591745-bdb5-4c14-81d1-c100896efab7_wm.jpeg",
+        "https://storage.googleapis.com/portales-prod-images/2257/web-images/2023/5/fdef6de2-4515-4336-9816-e9a2ba6202c5.png",
+        "https://storage.googleapis.com/portales-prod-images/2257/users/3231/f2bf28b9-1bf9-4ed1-b8b3-66cc131e334d_thumbnail.jpeg",
+        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2026/11/59183ac6-ae27-4aaa-99c3-36184ab25942_thumbnail.jpeg",
+        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2026/9/b0dfe3ce-1d9f-4386-a267-c34dd8c9f544_thumbnail.jpeg"
+      ],
+      "first_seen_at": "2026-12-20T05:26:11.858512+00:00"
     },
     {
       "url": "https://www.labattagliapropiedades.com.ar/departamento-venta-mar-del-plata_448405_propiedad-inmobiliaria.html",
