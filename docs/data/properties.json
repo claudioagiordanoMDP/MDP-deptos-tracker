@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:30:19.052085+00:00",
+  "updated_at": "2026-12-20T02:28:51.290907+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 292,
-    "property_pages_checked": 4208,
-    "matches_found": 53
+    "agencies_responded": 311,
+    "property_pages_checked": 4524,
+    "matches_found": 56
   },
   "properties": [
     {
@@ -360,6 +360,29 @@
       "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
     },
     {
+      "url": "https://www.cabrerapropiedades.com.ar/p/6554142-Departamento-en-Venta-en-Temperley-Este-Eva-Peron--653-1",
+      "title": "Cabrera Propiedades - Departamento en Venta en Temperley Este - Eva Peron  653 1",
+      "property_type": "Departamento",
+      "price_usd": 90000,
+      "address": "Eva Peron 653 1",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 192,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Cabrera Propiedades",
+      "agency_name": "Cabrera Propiedades",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/90527697_og.jpg",
+        "https://static.tokkobroker.com/pictures/6554142_113408661931042592979104974632338160515640585768511217470242258040162144493935.jpg",
+        "https://static.tokkobroker.com/pictures/6554142_6738495255352873454629277922452513118714328226598116474040517418513589950663.jpg",
+        "https://static.tokkobroker.com/pictures/6554142_43685932070067548308354070137632998240499873143903822925900883296240701810213.jpg",
+        "https://static.tokkobroker.com/pictures/6554142_90359693664492542609679721482013285947189733494263117896076308273270662310901.jpg"
+      ],
+      "first_seen_at": "2026-12-20T02:28:51.290907+00:00"
+    },
+    {
       "url": "https://www.humanezpropiedades.com.ar/departamento-venta-mar-del-plata_460319_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Mar del Plata",
       "property_type": "Departamento",
@@ -679,6 +702,29 @@
       "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
     },
     {
+      "url": "http://www.inmobiliariasuarez.net/p/10339706-Departamento-en-Venta-en-Plaza-Mitre-san-luis-al-2500",
+      "title": "Diego Suarez Inmobiliaria - Departamento en Venta en Plaza Mitre - san luis al 2500",
+      "property_type": "Departamento",
+      "price_usd": 118900,
+      "address": "san luis al 2500",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 85,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Diego Suarez inmobiliaria",
+      "agency_name": "Diego Suarez inmobiliaria",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/diego-suarez-inmobiliaria-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/166485154_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/9465_Diego%20Suarez%20Inmobiliaria/PNG%20(1).png",
+        "https://static.tokkobroker.com/pictures/10339706_86154664128352757928303809549485556032636149037907338826575319728252035617866.jpg",
+        "https://static.tokkobroker.com/pictures/10339706_90988737655290830074175860973945503210220926958123136236808657336901691151841.jpg",
+        "https://static.tokkobroker.com/pictures/10339706_33292790688683981057938667437355673285296260997417025666624057508684542301445.jpg"
+      ],
+      "first_seen_at": "2026-12-20T02:28:51.290907+00:00"
+    },
+    {
       "url": "https://www.appropiedades.com.ar/departamento-venta-mar-del-plata_444588_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Mar del Plata",
       "property_type": "Departamento",
@@ -723,6 +769,29 @@
         "https://static.tokkobroker.com/w_pics/8573622_27543196894240410421166562658266779900946053148254786019949436578928806993229.jpg"
       ],
       "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
+    },
+    {
+      "url": "https://www.cabrerapropiedades.com.ar/p/546018-Departamento-en-Venta-en-Remedios-De-Escalada-HIPOLITO--YRIGOYEN-6669-1º-B",
+      "title": "Cabrera Propiedades - Departamento en Venta en Remedios De Escalada - HIPOLITO  YRIGOYEN 6669 1º B",
+      "property_type": "Departamento",
+      "price_usd": 119000,
+      "address": "HIPOLITO YRIGOYEN 6669 1º B",
+      "bedrooms": 4,
+      "garages": 3,
+      "built_area_m2": 102,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Cabrera Propiedades",
+      "agency_name": "Cabrera Propiedades",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/546018_67624226452917467101312569767952557607643586659126941164794648405139479369784_og.jpg",
+        "https://static.tokkobroker.com/pictures/546018_67624226452917467101312569767952557607643586659126941164794648405139479369784.jpg",
+        "https://static.tokkobroker.com/pictures/546018_45320540376329105608915196732677358850107307700987934869034573271951777273232.jpg",
+        "https://static.tokkobroker.com/pictures/546018_60245717937765583369643212859062846317715022151772499324084864501197692748951.jpg",
+        "https://static.tokkobroker.com/pictures/546018_18550718417122549454263992034244710869122813563655782665395656284739272748082.jpg"
+      ],
+      "first_seen_at": "2026-12-20T02:28:51.290907+00:00"
     },
     {
       "url": "https://www.fulquetpropiedades.com.ar/departamento-venta-plaza-colon_473726_propiedad-inmobiliaria.html",
