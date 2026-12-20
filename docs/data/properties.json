@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:32:51.056759+00:00",
+  "updated_at": "2026-12-20T13:44:09.826302+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 296,
-    "property_pages_checked": 4337,
-    "matches_found": 48
+    "agencies_responded": 306,
+    "property_pages_checked": 4551,
+    "matches_found": 47
   },
   "properties": [
     {
@@ -203,26 +203,6 @@
       "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
     },
     {
-      "url": "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2593-moreno-y-14-de-julio-dto-3-ambientes-con-escritorio-y-balc-n-compra-venta-mar-del-plata/",
-      "title": "Propiedades |  Venta | 3 Ambientes | MORENO Y 14 DE JULIO - DTO. 3 AMBIENTES CON ESCRITORIO Y BALCÓN - COMPRA VENTA MAR DEL PLATA  |  Del Va",
-      "property_type": "Departamento",
-      "price_usd": 87500,
-      "address": "Saavedra 2009 esq Tucumán, Mar del Plata",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 105,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "DEL VALLE estudio inmobiliario (reg 2886)",
-      "agency_name": "DEL VALLE estudio inmobiliario (reg 2886)",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/del-valle-estudio-inmobiliario-reg-2886-mar-del-plata/",
-      "photos": [
-        "https://www.estudiodelvalle.com.ar/img/propiedades/img-40674.jpg",
-        "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2593-moreno-y-14-de-julio-dto-3-ambientes-con-escritorio-y-balc-n-compra-venta-mar-del-plata/img/foto-diego-delvalle.jpg"
-      ],
-      "first_seen_at": "2026-12-20T08:34:28.783621+00:00"
-    },
-    {
       "url": "https://www.carronemorbidoni.com.ar/departamento-venta-mar-del-plata_458928_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Mar del Plata",
       "property_type": "Departamento",
@@ -313,26 +293,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250198/medium/img_460319_8640945_4.jpg"
       ],
       "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
-    },
-    {
-      "url": "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2594-diagonal-alberdi-y-santa-fe-dto-3-ambientes-lateral-con-cochera-compra-venta-mar-del-plata/",
-      "title": "Propiedades |  Venta | 3 Ambientes | DIAGONAL ALBERDI Y SANTA FE - DTO. 3 AMBIENTES LATERAL CON COCHERA - COMPRA VENTA MAR DEL PLATA |  Del ",
-      "property_type": "Departamento",
-      "price_usd": 92000,
-      "address": "Saavedra 2009 esq Tucumán, Mar del Plata",
-      "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 105,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "DEL VALLE estudio inmobiliario (reg 2886)",
-      "agency_name": "DEL VALLE estudio inmobiliario (reg 2886)",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/del-valle-estudio-inmobiliario-reg-2886-mar-del-plata/",
-      "photos": [
-        "https://www.estudiodelvalle.com.ar/img/propiedades/img-40581.jpg",
-        "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2594-diagonal-alberdi-y-santa-fe-dto-3-ambientes-lateral-con-cochera-compra-venta-mar-del-plata/img/foto-diego-delvalle.jpg"
-      ],
-      "first_seen_at": "2026-12-20T08:34:28.783621+00:00"
     },
     {
       "url": "https://barlettapropiedades.com/departamento-venta-mar-del-plata_474255_propiedad-inmobiliaria.html",
@@ -609,6 +569,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250293/medium/img_476593_1579322_3.jpg"
       ],
       "first_seen_at": "2026-12-20T12:32:51.056759+00:00"
+    },
+    {
+      "url": "http://www.inmobiliariasuarez.net/p/10339706-Departamento-en-Venta-en-Plaza-Mitre-san-luis-al-2500",
+      "title": "Diego Suarez Inmobiliaria - Departamento en Venta en Plaza Mitre - san luis al 2500",
+      "property_type": "Departamento",
+      "price_usd": 118900,
+      "address": "san luis al 2500",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 85,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Diego Suarez inmobiliaria",
+      "agency_name": "Diego Suarez inmobiliaria",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/diego-suarez-inmobiliaria-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/166485154_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/9465_Diego%20Suarez%20Inmobiliaria/PNG%20(1).png",
+        "https://static.tokkobroker.com/pictures/10339706_86154664128352757928303809549485556032636149037907338826575319728252035617866.jpg",
+        "https://static.tokkobroker.com/pictures/10339706_90988737655290830074175860973945503210220926958123136236808657336901691151841.jpg",
+        "https://static.tokkobroker.com/pictures/10339706_33292790688683981057938667437355673285296260997417025666624057508684542301445.jpg"
+      ],
+      "first_seen_at": "2026-12-20T13:44:09.826302+00:00"
     },
     {
       "url": "https://www.appropiedades.com.ar/departamento-venta-mar-del-plata_444588_propiedad-inmobiliaria.html",
