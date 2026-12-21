@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21T18:33:58.647982+00:00",
+  "updated_at": "2026-12-21T19:36:31.545525+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
     "agencies_responded": 325,
-    "property_pages_checked": 4751,
+    "property_pages_checked": 4748,
     "matches_found": 57
   },
   "agencies": [
@@ -459,19 +459,19 @@
     },
     {
       "name": "Cabrera Propiedades",
-      "website": "https://cabrerapropmdq.com/",
-      "platform": "generic",
-      "status": "ok",
-      "checked": 10,
-      "matches": 0
-    },
-    {
-      "name": "Cabrera Propiedades",
       "website": "https://www.cabrerapropiedades.com.ar/",
       "platform": "tokko",
       "status": "ok",
       "checked": 18,
       "matches": 2
+    },
+    {
+      "name": "Cabrera Propiedades",
+      "website": "https://cabrerapropmdq.com/",
+      "platform": "generic",
+      "status": "ok",
+      "checked": 10,
+      "matches": 0
     },
     {
       "name": "CACERES gestión inmobiliaria",
@@ -1350,7 +1350,7 @@
       "website": "https://www.gonzalez-propiedades.com/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 16,
+      "checked": 17,
       "matches": 0
     },
     {
@@ -2718,7 +2718,7 @@
       "website": "https://alempropiedades.com/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 18,
+      "checked": 14,
       "matches": 0
     },
     {
