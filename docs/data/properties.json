@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T16:38:10.618622+00:00",
+  "updated_at": "2026-12-21T17:31:15.139627+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 268,
-    "property_pages_checked": 3961,
-    "matches_found": 53
+    "agencies_responded": 323,
+    "property_pages_checked": 4714,
+    "matches_found": 57
   },
   "properties": [
     {
@@ -247,6 +247,26 @@
       "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
     },
     {
+      "url": "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2593-moreno-y-14-de-julio-dto-3-ambientes-con-escritorio-y-balc-n-compra-venta-mar-del-plata/",
+      "title": "Propiedades |  Venta | 3 Ambientes | MORENO Y 14 DE JULIO - DTO. 3 AMBIENTES CON ESCRITORIO Y BALCÓN - COMPRA VENTA MAR DEL PLATA  |  Del Va",
+      "property_type": "Departamento",
+      "price_usd": 87500,
+      "address": "Saavedra 2009 esq Tucumán, Mar del Plata",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 105,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "DEL VALLE estudio inmobiliario (reg 2886)",
+      "agency_name": "DEL VALLE estudio inmobiliario (reg 2886)",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/del-valle-estudio-inmobiliario-reg-2886-mar-del-plata/",
+      "photos": [
+        "https://www.estudiodelvalle.com.ar/img/propiedades/img-40674.jpg",
+        "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2593-moreno-y-14-de-julio-dto-3-ambientes-con-escritorio-y-balc-n-compra-venta-mar-del-plata/img/foto-diego-delvalle.jpg"
+      ],
+      "first_seen_at": "2026-12-21T17:31:15.139627+00:00"
+    },
+    {
       "url": "https://www.carronemorbidoni.com.ar/departamento-venta-mar-del-plata_458928_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Mar del Plata",
       "property_type": "Departamento",
@@ -336,6 +356,26 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
       ],
       "first_seen_at": "2026-12-21T00:47:44.300316+00:00"
+    },
+    {
+      "url": "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2594-diagonal-alberdi-y-santa-fe-dto-3-ambientes-lateral-con-cochera-compra-venta-mar-del-plata/",
+      "title": "Propiedades |  Venta | 3 Ambientes | DIAGONAL ALBERDI Y SANTA FE - DTO. 3 AMBIENTES LATERAL CON COCHERA - COMPRA VENTA MAR DEL PLATA |  Del ",
+      "property_type": "Departamento",
+      "price_usd": 92000,
+      "address": "Saavedra 2009 esq Tucumán, Mar del Plata",
+      "bedrooms": 2,
+      "garages": 2,
+      "built_area_m2": 105,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "DEL VALLE estudio inmobiliario (reg 2886)",
+      "agency_name": "DEL VALLE estudio inmobiliario (reg 2886)",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/del-valle-estudio-inmobiliario-reg-2886-mar-del-plata/",
+      "photos": [
+        "https://www.estudiodelvalle.com.ar/img/propiedades/img-40581.jpg",
+        "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2594-diagonal-alberdi-y-santa-fe-dto-3-ambientes-lateral-con-cochera-compra-venta-mar-del-plata/img/foto-diego-delvalle.jpg"
+      ],
+      "first_seen_at": "2026-12-21T17:31:15.139627+00:00"
     },
     {
       "url": "https://www.nataliadepaolipropiedades.com/departamento-venta-puerto_465991_propiedad-inmobiliaria.html",
@@ -934,6 +974,52 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/409624_56148_D1C3EA4A-F28D-41FB.jpeg"
       ],
       "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
+    },
+    {
+      "url": "http://www.vangool.com.ar/p/12446031-Departamento-en-Venta-en-Mar-Del-Plata-Ayacucho-5143-Piso-0",
+      "title": "Van Gool Bienes Raices - Departamento en Venta en Mar Del Plata - Ayacucho 5143 Piso 0",
+      "property_type": "Departamento",
+      "price_usd": 125000,
+      "address": "Ayacucho 5143 Piso 0",
+      "bedrooms": 4,
+      "garages": 1,
+      "built_area_m2": 111,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "VAN GOOL Bienes Raices",
+      "agency_name": "VAN GOOL Bienes Raices",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/van-gool-bienes-raices-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/12446031_19236268815903058230400383297777312474358881542213414367541533637215314985050_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/8818_Van%20Gool%20Bienes%20Raices/vangoolsinfondo.png",
+        "https://static.tokkobroker.com/pictures/12446031_19236268815903058230400383297777312474358881542213414367541533637215314985050.jpg",
+        "https://static.tokkobroker.com/pictures/12446031_93536151645344273755987808057463700591337774103772094747124995858794269975340.jpg",
+        "https://static.tokkobroker.com/pictures/12446031_56499834137598395704232521539685085738802733188940808826424202153424791980534.jpg"
+      ],
+      "first_seen_at": "2026-12-21T17:31:15.139627+00:00"
+    },
+    {
+      "url": "https://barlettapropiedades.com/departamento-venta-torreon_477677_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Torreón",
+      "property_type": "Departamento",
+      "price_usd": 130000,
+      "address": "Torreón",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 73,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Barletta propiedades",
+      "agency_name": "Barletta propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Imgs/NoPhoto.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_477573_7206315_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_474581_7748519_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_474264_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
+      ],
+      "first_seen_at": "2026-12-21T17:31:15.139627+00:00"
     },
     {
       "url": "https://barlettapropiedades.com/departamento-venta-plaza-colon_477573_propiedad-inmobiliaria.html",
