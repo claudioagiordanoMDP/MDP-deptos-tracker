@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:43:51.956908+00:00",
+  "updated_at": "2026-12-21T15:39:26.688002+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -37,8 +37,8 @@
     "agencies_with_website": 427,
     "agencies_scanned": 427,
     "agencies_responded": 325,
-    "property_pages_checked": 4749,
-    "matches_found": 55
+    "property_pages_checked": 4750,
+    "matches_found": 54
   },
   "properties": [
     {
@@ -376,29 +376,6 @@
         "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2594-diagonal-alberdi-y-santa-fe-dto-3-ambientes-lateral-con-cochera-compra-venta-mar-del-plata/img/foto-diego-delvalle.jpg"
       ],
       "first_seen_at": "2026-12-21T13:52:04.704208+00:00"
-    },
-    {
-      "url": "https://barlettapropiedades.com/departamento-venta-mar-del-plata_474255_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Mar del Plata",
-      "property_type": "Departamento",
-      "price_usd": 94900,
-      "address": "14 de Julio 2473, Mar del Plata",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 90,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Barletta propiedades",
-      "agency_name": "Barletta propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_474255_zp_0.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474255_zp_0.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474255_zp_1.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474255_zp_2.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474255_zp_3.jpg"
-      ],
-      "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
     },
     {
       "url": "https://www.nataliadepaolipropiedades.com/departamento-venta-puerto_465991_propiedad-inmobiliaria.html",
