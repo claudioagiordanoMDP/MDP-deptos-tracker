@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21T22:29:31.456175+00:00",
+  "updated_at": "2026-12-21T23:26:44.994262+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 324,
-    "property_pages_checked": 4728,
+    "agencies_responded": 325,
+    "property_pages_checked": 4752,
     "matches_found": 57
   },
   "agencies": [
@@ -510,7 +510,7 @@
       "website": "https://pigliainmuebles.com.ar/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 12,
+      "checked": 18,
       "matches": 0
     },
     {
@@ -3373,8 +3373,8 @@
       "name": "Vivian Ronzoni Propiedades",
       "website": "https://ronzonipropiedades.com.ar/",
       "platform": "sitemap",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
