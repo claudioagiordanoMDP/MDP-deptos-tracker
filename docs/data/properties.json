@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:38:09.255938+00:00",
+  "updated_at": "2026-12-22T16:39:12.943748+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,11 +36,34 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 325,
-    "property_pages_checked": 4757,
-    "matches_found": 61
+    "agencies_responded": 308,
+    "property_pages_checked": 4568,
+    "matches_found": 60
   },
   "properties": [
+    {
+      "url": "https://barlettapropiedades.com/departamento-venta-chauvin_477329_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Chauvín",
+      "property_type": "Departamento",
+      "price_usd": 80000,
+      "address": "Entre Rios 2550, Chauvín",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 70,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Barletta propiedades",
+      "agency_name": "Barletta propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_477329_1441603_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477329_1441603_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477329_3620105_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477329_1026090_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477329_5231378_3.jpg"
+      ],
+      "first_seen_at": "2026-12-22T16:39:12.943748+00:00"
+    },
     {
       "url": "https://www.carloslucasprop.com.ar/departamento-venta-punta-mogotes_476591_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Punta Mogotes",
@@ -249,26 +272,6 @@
       "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
     },
     {
-      "url": "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2593-moreno-y-14-de-julio-dto-3-ambientes-con-escritorio-y-balc-n-compra-venta-mar-del-plata/",
-      "title": "Propiedades |  Venta | 3 Ambientes | MORENO Y 14 DE JULIO - DTO. 3 AMBIENTES CON ESCRITORIO Y BALCÓN - COMPRA VENTA MAR DEL PLATA  |  Del Va",
-      "property_type": "Departamento",
-      "price_usd": 87500,
-      "address": "Saavedra 2009 esq Tucumán, Mar del Plata",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 105,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "DEL VALLE estudio inmobiliario (reg 2886)",
-      "agency_name": "DEL VALLE estudio inmobiliario (reg 2886)",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/del-valle-estudio-inmobiliario-reg-2886-mar-del-plata/",
-      "photos": [
-        "https://www.estudiodelvalle.com.ar/img/propiedades/img-40674.jpg",
-        "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2593-moreno-y-14-de-julio-dto-3-ambientes-con-escritorio-y-balc-n-compra-venta-mar-del-plata/img/foto-diego-delvalle.jpg"
-      ],
-      "first_seen_at": "2026-12-22T14:40:29.783449+00:00"
-    },
-    {
       "url": "https://www.carronemorbidoni.com.ar/departamento-venta-mar-del-plata_458928_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Mar del Plata",
       "property_type": "Departamento",
@@ -290,6 +293,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250343/medium/img_458928_4625568_4.jpeg"
       ],
       "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
+    },
+    {
+      "url": "https://barlettapropiedades.com/departamento-venta-libertad_477738_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Libertad",
+      "property_type": "Departamento",
+      "price_usd": 89900,
+      "address": "9 de julio 5650, Libertad",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 83,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Barletta propiedades",
+      "agency_name": "Barletta propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_477738_7854684_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477738_7854684_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477738_7188309_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477738_8840042_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477738_5246852_3.jpg"
+      ],
+      "first_seen_at": "2026-12-22T16:39:12.943748+00:00"
     },
     {
       "url": "https://www.cabrerapropiedades.com.ar/p/6554142-Departamento-en-Venta-en-Temperley-Este-Eva-Peron--653-1",
@@ -357,26 +383,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/medium/393489_6236002_24.jpeg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/medium/393489_6093515_24.jpeg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/medium/393489_2680189_24.jpeg"
-      ],
-      "first_seen_at": "2026-12-22T14:40:29.783449+00:00"
-    },
-    {
-      "url": "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2594-diagonal-alberdi-y-santa-fe-dto-3-ambientes-lateral-con-cochera-compra-venta-mar-del-plata/",
-      "title": "Propiedades |  Venta | 3 Ambientes | DIAGONAL ALBERDI Y SANTA FE - DTO. 3 AMBIENTES LATERAL CON COCHERA - COMPRA VENTA MAR DEL PLATA |  Del ",
-      "property_type": "Departamento",
-      "price_usd": 92000,
-      "address": "Saavedra 2009 esq Tucumán, Mar del Plata",
-      "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 105,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "DEL VALLE estudio inmobiliario (reg 2886)",
-      "agency_name": "DEL VALLE estudio inmobiliario (reg 2886)",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/del-valle-estudio-inmobiliario-reg-2886-mar-del-plata/",
-      "photos": [
-        "https://www.estudiodelvalle.com.ar/img/propiedades/img-40581.jpg",
-        "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2594-diagonal-alberdi-y-santa-fe-dto-3-ambientes-lateral-con-cochera-compra-venta-mar-del-plata/img/foto-diego-delvalle.jpg"
       ],
       "first_seen_at": "2026-12-22T14:40:29.783449+00:00"
     },
@@ -1411,29 +1417,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_475817_5923778_3.jpg"
       ],
       "first_seen_at": "2026-12-21T13:52:04.704208+00:00"
-    },
-    {
-      "url": "https://inmobiliariagroppo.com.ar/departamento-venta-plaza-colon_459146_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Plaza Colón",
-      "property_type": "Departamento",
-      "price_usd": 140000,
-      "address": "Arenales 2100, Plaza Colón",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 73,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Groppo Diego",
-      "agency_name": "Groppo Diego",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_459146_5893013_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/img_459146_5893013_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_459146_6918742_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_459146_4683487_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_459146_3887883_4.jpg"
-      ],
-      "first_seen_at": "2026-12-22T01:54:09.025832+00:00"
     }
   ]
 }
