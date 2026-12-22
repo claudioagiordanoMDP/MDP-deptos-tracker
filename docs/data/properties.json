@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:36:15.723065+00:00",
+  "updated_at": "2026-12-22T19:40:51.492880+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 320,
-    "property_pages_checked": 4663,
-    "matches_found": 63
+    "agencies_responded": 325,
+    "property_pages_checked": 4758,
+    "matches_found": 62
   },
   "properties": [
     {
@@ -336,29 +336,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477738_5246852_3.jpg"
       ],
       "first_seen_at": "2026-12-22T16:39:12.943748+00:00"
-    },
-    {
-      "url": "https://www.cabrerapropiedades.com.ar/p/6554142-Departamento-en-Venta-en-Temperley-Este-Eva-Peron--653-1",
-      "title": "Cabrera Propiedades - Departamento en Venta en Temperley Este - Eva Peron  653 1",
-      "property_type": "Departamento",
-      "price_usd": 90000,
-      "address": "Eva Peron 653 1",
-      "bedrooms": 4,
-      "garages": 2,
-      "built_area_m2": 192,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Cabrera Propiedades",
-      "agency_name": "Cabrera Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/90527697_og.jpg",
-        "https://static.tokkobroker.com/pictures/6554142_113408661931042592979104974632338160515640585768511217470242258040162144493935.jpg",
-        "https://static.tokkobroker.com/pictures/6554142_6738495255352873454629277922452513118714328226598116474040517418513589950663.jpg",
-        "https://static.tokkobroker.com/pictures/6554142_43685932070067548308354070137632998240499873143903822925900883296240701810213.jpg",
-        "https://static.tokkobroker.com/pictures/6554142_90359693664492542609679721482013285947189733494263117896076308273270662310901.jpg"
-      ],
-      "first_seen_at": "2026-12-21T14:43:51.956908+00:00"
     },
     {
       "url": "https://www.humanezpropiedades.com.ar/departamento-venta-mar-del-plata_460319_propiedad-inmobiliaria.html",
