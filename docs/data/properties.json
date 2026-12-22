@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:40:49.411793+00:00",
+  "updated_at": "2026-12-22T04:41:45.970506+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 299,
-    "property_pages_checked": 4500,
-    "matches_found": 51
+    "agencies_responded": 289,
+    "property_pages_checked": 4342,
+    "matches_found": 50
   },
   "properties": [
     {
@@ -359,29 +359,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250355/medium/450599_2486132_IMG_.jpeg"
       ],
       "first_seen_at": "2026-12-20T12:32:51.056759+00:00"
-    },
-    {
-      "url": "https://www.costeyfreuler.com/departamento-venta-centro_477668_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Centro",
-      "property_type": "Departamento",
-      "price_usd": 99000,
-      "address": "CORRIENTES Nº 1575, Centro",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 98,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Coste y Freuler Inmobiliaria",
-      "agency_name": "Coste y Freuler Inmobiliaria",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/coste-y-freuler-inmobiliaria-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Imgs/NoPhoto.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250093/medium/img_456526_8551958_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250093/medium/img_463505_7705681_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250093/medium/417161_9650820_IMG-20230.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
-      ],
-      "first_seen_at": "2026-12-21T16:38:10.618622+00:00"
     },
     {
       "url": "https://www.businessmanager.com.ar/departamento-venta-lomas-de-stella-maris_451841_propiedad-inmobiliaria.html",
