@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T05:40:10.544109+00:00",
+  "updated_at": "2026-12-22T06:47:32.704868+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 317,
-    "property_pages_checked": 4598,
-    "matches_found": 50
+    "agencies_responded": 325,
+    "property_pages_checked": 4752,
+    "matches_found": 51
   },
   "properties": [
     {
@@ -882,6 +882,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/409624_56148_D1C3EA4A-F28D-41FB.jpeg"
       ],
       "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
+    },
+    {
+      "url": "http://www.vangool.com.ar/p/12446031-Departamento-en-Venta-en-Mar-Del-Plata-Ayacucho-5143-Piso-0",
+      "title": "Van Gool Bienes Raices - Departamento en Venta en Mar Del Plata - Ayacucho 5143 Piso 0",
+      "property_type": "Departamento",
+      "price_usd": 125000,
+      "address": "Ayacucho 5143 Piso 0",
+      "bedrooms": 4,
+      "garages": 1,
+      "built_area_m2": 111,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "VAN GOOL Bienes Raices",
+      "agency_name": "VAN GOOL Bienes Raices",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/van-gool-bienes-raices-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/12446031_19236268815903058230400383297777312474358881542213414367541533637215314985050_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/8818_Van%20Gool%20Bienes%20Raices/vangoolsinfondo.png",
+        "https://static.tokkobroker.com/pictures/12446031_19236268815903058230400383297777312474358881542213414367541533637215314985050.jpg",
+        "https://static.tokkobroker.com/pictures/12446031_93536151645344273755987808057463700591337774103772094747124995858794269975340.jpg",
+        "https://static.tokkobroker.com/pictures/12446031_56499834137598395704232521539685085738802733188940808826424202153424791980534.jpg"
+      ],
+      "first_seen_at": "2026-12-22T06:47:32.704868+00:00"
     },
     {
       "url": "https://www.dantepropiedades.com/departamento-venta-la-perla_466814_propiedad-inmobiliaria.html",
