@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-23T19:39:28.175746+00:00",
+  "updated_at": "2026-12-23T20:28:45.990806+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 320,
-    "property_pages_checked": 4656,
-    "matches_found": 62
+    "agencies_responded": 326,
+    "property_pages_checked": 4765,
+    "matches_found": 63
   },
   "agencies": [
     {
@@ -821,8 +821,8 @@
       "name": "Diego Greco Inmobiliaria",
       "website": "https://www.diegogreco.com.ar/",
       "platform": "generic",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -1485,8 +1485,8 @@
       "name": "Iciar Propiedades",
       "website": "http://iciarpropiedades.com.ar/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -1517,9 +1517,9 @@
       "name": "Inmobiliaria Berengeno",
       "website": "http://www.berengeno.com.ar/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
-      "matches": 0
+      "status": "ok",
+      "checked": 18,
+      "matches": 1
     },
     {
       "name": "Inmobiliaria Caiani",
@@ -1557,8 +1557,8 @@
       "name": "Inmobiliaria Colantonio y San Martín",
       "website": "http://www.colantoniosanmartin.com.ar/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -1621,8 +1621,8 @@
       "name": "Inmobiliaria Diener Contreras",
       "website": "http://dienerinmobiliaria.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -1645,8 +1645,8 @@
       "name": "Inmobiliaria Groppo",
       "website": "https://www.groppoinmobiliaria.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -3022,7 +3022,7 @@
       "website": "https://selectopropiedades.com/application/public/index.php/es",
       "platform": "generic",
       "status": "ok",
-      "checked": 4,
+      "checked": 5,
       "matches": 0
     },
     {
