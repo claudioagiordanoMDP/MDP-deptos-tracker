@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:37:17.325022+00:00",
+  "updated_at": "2026-12-23T19:39:28.175746+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 316,
-    "property_pages_checked": 4598,
-    "matches_found": 63
+    "agencies_responded": 320,
+    "property_pages_checked": 4656,
+    "matches_found": 62
   },
   "properties": [
     {
@@ -408,29 +408,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250167/medium/img_477010_8040104_3.jpg"
       ],
       "first_seen_at": "2026-12-23T16:38:39.836818+00:00"
-    },
-    {
-      "url": "https://www.reyesestudioinmobiliario.com/departamento-venta-plaza-mitre_476563_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Plaza Mitre",
-      "property_type": "Departamento",
-      "price_usd": 124900,
-      "address": "Brown 2506, Plaza Mitre",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 91,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Reyes Estudio Inmobiliario",
-      "agency_name": "Reyes Estudio Inmobiliario",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_476563_6536601_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/img_476563_6536601_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_476563_3623398_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_476563_1095322_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_476563_8844576_3.jpg"
-      ],
-      "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
     },
     {
       "url": "https://barlettapropiedades.com/departamento-venta-mar-del-plata_474144_propiedad-inmobiliaria.html",
