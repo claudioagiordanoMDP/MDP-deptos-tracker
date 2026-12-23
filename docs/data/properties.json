@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:50:31.370518+00:00",
+  "updated_at": "2026-12-23T14:42:23.783223+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -7,8 +7,8 @@
       "departamento"
     ],
     "currency": "USD",
-    "min_price": 80000,
-    "max_price": 140000,
+    "min_price": 100000,
+    "max_price": 160000,
     "city": "Mar del Plata",
     "excluded_neighborhoods": [
       "Playa Serena",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 299,
-    "property_pages_checked": 4507,
-    "matches_found": 65
+    "agencies_responded": 305,
+    "property_pages_checked": 4458,
+    "matches_found": 66
   },
   "properties": [
     {
@@ -132,29 +132,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250094/medium/img_459950_3535544_4.jpg"
       ],
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
-    },
-    {
-      "url": "https://alvearpropiedades.com.ar//488/",
-      "title": "Alvear Propiedades",
-      "property_type": "Departamento",
-      "price_usd": 84900,
-      "address": "DES488 - Corrientes entre Castelli y Alvarado",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 89,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Alvear Propiedades",
-      "agency_name": "Alvear Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/alvear-propiedades-mar-del-plata/",
-      "photos": [
-        "https://alvearpropiedades.com.ar//arquivos/galeria/a70f9092007efcdf9049e8b99634b87f/capa.jpg",
-        "https://www.alvearpropiedades.com.ar/arquivos/galeria/a70f9092007efcdf9049e8b99634b87f/fotos/1771612169170240.jpg",
-        "https://www.alvearpropiedades.com.ar/arquivos/galeria/a70f9092007efcdf9049e8b99634b87f/fotos/1771612169790475.jpg",
-        "https://www.alvearpropiedades.com.ar/arquivos/galeria/a70f9092007efcdf9049e8b99634b87f/fotos/1771612169896814.jpg",
-        "https://www.alvearpropiedades.com.ar/arquivos/galeria/a70f9092007efcdf9049e8b99634b87f/fotos/1771612170962499.jpg"
-      ],
-      "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
     },
     {
       "url": "https://www.manzanaresvende.com.ar/departamento-venta-mar-del-plata_450203_propiedad-inmobiliaria.html",
@@ -500,29 +477,6 @@
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
     },
     {
-      "url": "https://www.myfpropiedades.com/departamento-venta-mar-del-plata_366870_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Mar del Plata",
-      "property_type": "Departamento",
-      "price_usd": 100000,
-      "address": "LURO Y SANTA FE, Mar del Plata",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 76,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "M y F Propiedades",
-      "agency_name": "M y F Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/366870_3512550_IMG-20190.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/366870_3512550_IMG-20190.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/366870_6888380_IMG-20190.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/366870_174095_IMG-20190.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/366870_766794_IMG-20190.jpg"
-      ],
-      "first_seen_at": "2026-12-23T02:41:14.573550+00:00"
-    },
-    {
       "url": "https://www.pauloarroyopropiedades.com/departamento-venta-la-perla_462564_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en La Perla",
       "property_type": "Departamento",
@@ -569,29 +523,6 @@
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
     },
     {
-      "url": "https://www.myfpropiedades.com/departamento-venta-mar-del-plata_446143_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Mar del Plata",
-      "property_type": "Departamento",
-      "price_usd": 105000,
-      "address": "BOULEVARD MARITIMO Y ARENALES, Mar del Plata",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 70,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "M y F Propiedades",
-      "agency_name": "M y F Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/446143_4802333_IMG_20250.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/446143_4802333_IMG_20250.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/446143_8946007_IMG_20250.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/446143_418679_IMG_20250.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/446143_7975679_IMG_20250.jpg"
-      ],
-      "first_seen_at": "2026-12-23T02:41:14.573550+00:00"
-    },
-    {
       "url": "https://www.reyesestudioinmobiliario.com/departamento-venta-plaza-colon_477595_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Plaza Colón",
       "property_type": "Departamento",
@@ -613,29 +544,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_477595_1641850_3.jpg"
       ],
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
-    },
-    {
-      "url": "https://www.laserviciosinmobiliarios.com.ar/departamento-venta-perla-norte_471716_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Perla Norte",
-      "property_type": "Departamento",
-      "price_usd": 109500,
-      "address": "Av. Patricio Peralta Ramos 1685, Perla Norte",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 105,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "L.A. Servicios Inmobiliarios",
-      "agency_name": "L.A. Servicios Inmobiliarios",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_8928034_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/img_471716_8928034_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_8593428_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_102445_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_4022095_3.jpg"
-      ],
-      "first_seen_at": "2026-12-22T14:40:29.783449+00:00"
     },
     {
       "url": "https://www.ademarocaranza.com/departamento-venta-centro_470190_propiedad-inmobiliaria.html",
@@ -752,29 +660,6 @@
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
     },
     {
-      "url": "http://www.inmobiliariasuarez.net/p/10339706-Departamento-en-Venta-en-Plaza-Mitre-san-luis-al-2500",
-      "title": "Diego Suarez Inmobiliaria - Departamento en Venta en Plaza Mitre - san luis al 2500",
-      "property_type": "Departamento",
-      "price_usd": 118900,
-      "address": "san luis al 2500",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 85,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Diego Suarez inmobiliaria",
-      "agency_name": "Diego Suarez inmobiliaria",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/diego-suarez-inmobiliaria-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/166485154_og.jpg",
-        "https://static.tokkobroker.com/tfw_images/9465_Diego%20Suarez%20Inmobiliaria/PNG%20(1).png",
-        "https://static.tokkobroker.com/pictures/10339706_86154664128352757928303809549485556032636149037907338826575319728252035617866.jpg",
-        "https://static.tokkobroker.com/pictures/10339706_90988737655290830074175860973945503210220926958123136236808657336901691151841.jpg",
-        "https://static.tokkobroker.com/pictures/10339706_33292790688683981057938667437355673285296260997417025666624057508684542301445.jpg"
-      ],
-      "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
-    },
-    {
       "url": "https://www.appropiedades.com.ar/departamento-venta-mar-del-plata_444588_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Mar del Plata",
       "property_type": "Departamento",
@@ -865,6 +750,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250330/medium/img_477749_8944847_3.jpg"
       ],
       "first_seen_at": "2026-12-23T05:40:14.850968+00:00"
+    },
+    {
+      "url": "https://www.laserviciosinmobiliarios.com.ar/departamento-venta-perla-norte_471716_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Perla Norte",
+      "property_type": "Departamento",
+      "price_usd": 119000,
+      "address": "Av. Patricio Peralta Ramos 1685, Perla Norte",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 105,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "L.A. Servicios Inmobiliarios",
+      "agency_name": "L.A. Servicios Inmobiliarios",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_8928034_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/img_471716_8928034_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_8593428_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_102445_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_4022095_3.jpg"
+      ],
+      "first_seen_at": "2026-12-22T14:40:29.783449+00:00"
     },
     {
       "url": "https://www.fulquetpropiedades.com.ar/departamento-venta-plaza-colon_473726_propiedad-inmobiliaria.html",
@@ -1529,6 +1437,121 @@
         "https://d1v2p1s05qqabi.cloudfront.net/28231272/conversions/1794868689-thumbnail.webp"
       ],
       "first_seen_at": "2026-12-23T02:41:14.573550+00:00"
+    },
+    {
+      "url": "http://www.oteizapropiedades.com/p/10488718-Departamento-en-Venta-en-Microcentro-Bolivar-al-2700",
+      "title": "Oteiza Propiedades - Departamento en Venta en Microcentro - Bolivar al 2700",
+      "property_type": "Departamento",
+      "price_usd": 145000,
+      "address": "Bolivar al 2700",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 92,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Oteiza Propiedades",
+      "agency_name": "Oteiza Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/oteiza-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/221254989_og.jpg",
+        "https://static.tokkobroker.com/pictures/10488718_106786004448437462259745028194489352588527690387399368870007247350062597100764.jpg",
+        "https://static.tokkobroker.com/pictures/10488718_22557356878118446253853157917132985801854720223214710802545642567633342783188.jpg",
+        "https://static.tokkobroker.com/pictures/10488718_87055996618205479864520545834248566540989325856468160842516103404005420178697.jpg",
+        "https://static.tokkobroker.com/pictures/10488718_62321132289522754142634987398650209046085608674150602861189389301272492181584.jpg"
+      ],
+      "first_seen_at": "2026-12-23T14:42:23.783223+00:00"
+    },
+    {
+      "url": "https://www.vqlpropiedades.ar/p/8607840-Departamento-en-Venta-en-La-Perla",
+      "title": "VQL Real Estate - Departamento en Venta en La Perla - La Perla",
+      "property_type": "Departamento",
+      "price_usd": 145000,
+      "address": "La Perla",
+      "bedrooms": 4,
+      "garages": 1,
+      "built_area_m2": 76,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "VQL Vaquel Bazán",
+      "agency_name": "VQL Vaquel Bazán",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vql-vaquel-bazan-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/8607840_20201847195329447836343806229680405614612224271909115480482271394909065807644_og.jpg",
+        "https://static.tokkobroker.com/pictures/8607840_20201847195329447836343806229680405614612224271909115480482271394909065807644.jpg",
+        "https://static.tokkobroker.com/pictures/8607840_16493283713483028518294341720303147502210245853180163296981365729788690667343.jpg",
+        "https://static.tokkobroker.com/pictures/8607840_73392329952376095395614352151351489007066150054720086901544274067267039199532.jpg",
+        "https://static.tokkobroker.com/pictures/8607840_15710345069488138825039409251204715062383642057252049314081973931743631574874.jpg"
+      ],
+      "first_seen_at": "2026-12-23T14:42:23.783223+00:00"
+    },
+    {
+      "url": "https://www.matiasrugerpropiedades.com/site/properties/565519/venta-departamento-3-ambientes-con-cochera",
+      "title": "Ruger Negocios Inmobiliarios Ruger Negocios Inmobiliarios",
+      "property_type": "Departamento",
+      "price_usd": 148000,
+      "address": "Catamarca 2700 - Mar del Plata, Bs.As. Costa Atlántica",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 75,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "RUGER NEGOCIOS INMOBILIARIOS",
+      "agency_name": "RUGER NEGOCIOS INMOBILIARIOS",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/ruger-negocios-inmobiliarios-mar-del-plata/",
+      "photos": [
+        "https://static.kiteprop.com/kp/properties/565519/dc33ec/lg/dc33ec7a8fb3df1692360c7e1e08c307.jpg",
+        "https://static.kiteprop.com/kp/properties/565519/dc33ec/md/dc33ec7a8fb3df1692360c7e1e08c307.jpg",
+        "https://static.kiteprop.com/kp/crm/images/organizations/realand/6911-1db998c09e022d6eefcde5c8bc63c1de.png",
+        "https://static.kiteprop.com/kp/properties/565519/cf7627/lg/cf7627ca17ba6ea0577968e2edc20e92.jpg",
+        "https://static.kiteprop.com/kp/properties/565519/0b44e0/lg/0b44e09a424b5af6d6d2eacea73464ed.jpg"
+      ],
+      "first_seen_at": "2026-12-23T14:42:23.783223+00:00"
+    },
+    {
+      "url": "http://www.berengeno.com.ar/p/4686276-Departamento-en-Venta-en-Chauvin-RAWSON-2800",
+      "title": "Berengeno - Departamento en Venta en Chauvin - RAWSON 2800",
+      "property_type": "Departamento",
+      "price_usd": 160000,
+      "address": "RAWSON 2800",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 70,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Inmobiliaria Berengeno",
+      "agency_name": "Inmobiliaria Berengeno",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-berengeno-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/pictures/4686276_66259458081142051825298771161997050235679617949253889752447970418037316124680.jpg",
+        "https://static.tokkobroker.com/pictures/4686276_62267606643927786558222066014216901374819658311193020096023227786769370182977.jpg",
+        "https://static.tokkobroker.com/pictures/51348453044853345731492900839970135213245666568890355537573982300149066551840.jpg",
+        "https://static.tokkobroker.com/pictures/34472021485284254813361366380184518601690251724369330362461230963135626875291.jpg",
+        "https://static.tokkobroker.com/pictures/68234034546356715757862116737536793996825903286199430306647499002180512593267.jpg"
+      ],
+      "first_seen_at": "2026-12-23T14:42:23.783223+00:00"
+    },
+    {
+      "url": "https://www.redondo.com.ar/site/properties/532388/venta-departamento-3-ambientes-con-cochera-zona-torreon-del-monje",
+      "title": "Detalle",
+      "property_type": "Departamento",
+      "price_usd": 160000,
+      "address": "MORENO 1145 - STELLA MARIS - Torreón, Mar del Plata, Bs.As. Costa Atlántica",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 76,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Redondo Inmobiliaria",
+      "agency_name": "Redondo Inmobiliaria",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/redondo-inmobiliaria-mar-del-plata/",
+      "photos": [
+        "https://static.kiteprop.com/kp/properties/532388/f7ba45/lg/f7ba45981ff23c8a12d581d4c3bd5962.jpg",
+        "https://static.kiteprop.com/kp/properties/532388/f7ba45/md/f7ba45981ff23c8a12d581d4c3bd5962.jpg",
+        "https://static.kiteprop.com/kp/crm/images/organizations/ourland/5576-6aacee7daced45cb860b927a724d9d57.png",
+        "https://static.kiteprop.com/kp/properties/532388/04a3f1/lg/04a3f1d2fd12227a2e9316758069ce21.jpg",
+        "https://static.kiteprop.com/kp/properties/532388/3a72d9/lg/3a72d942a0bc8dedd54575b6aa6f9ad9.jpg"
+      ],
+      "first_seen_at": "2026-12-23T14:42:23.783223+00:00"
     }
   ]
 }
