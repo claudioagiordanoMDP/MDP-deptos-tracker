@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:40:21.076199+00:00",
+  "updated_at": "2026-12-23T11:33:25.173286+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 298,
-    "property_pages_checked": 4487,
-    "matches_found": 65
+    "agencies_responded": 325,
+    "property_pages_checked": 4758,
+    "matches_found": 67
   },
   "properties": [
     {
@@ -247,6 +247,26 @@
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
     },
     {
+      "url": "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2593-moreno-y-14-de-julio-dto-3-ambientes-con-escritorio-y-balc-n-compra-venta-mar-del-plata/",
+      "title": "Propiedades |  Venta | 3 Ambientes | MORENO Y 14 DE JULIO - DTO. 3 AMBIENTES CON ESCRITORIO Y BALCÓN - COMPRA VENTA MAR DEL PLATA  |  Del Va",
+      "property_type": "Departamento",
+      "price_usd": 87500,
+      "address": "Saavedra 2009 esq Tucumán, Mar del Plata",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 105,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "DEL VALLE estudio inmobiliario (reg 2886)",
+      "agency_name": "DEL VALLE estudio inmobiliario (reg 2886)",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/del-valle-estudio-inmobiliario-reg-2886-mar-del-plata/",
+      "photos": [
+        "https://www.estudiodelvalle.com.ar/img/propiedades/img-40674.jpg",
+        "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2593-moreno-y-14-de-julio-dto-3-ambientes-con-escritorio-y-balc-n-compra-venta-mar-del-plata/img/foto-diego-delvalle.jpg"
+      ],
+      "first_seen_at": "2026-12-23T11:33:25.173286+00:00"
+    },
+    {
       "url": "https://www.solovioffpropiedades.com/departamento-venta-mar-del-plata_462931_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Mar del Plata",
       "property_type": "Departamento",
@@ -360,6 +380,26 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
       ],
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
+    },
+    {
+      "url": "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2594-diagonal-alberdi-y-santa-fe-dto-3-ambientes-lateral-con-cochera-compra-venta-mar-del-plata/",
+      "title": "Propiedades |  Venta | 3 Ambientes | DIAGONAL ALBERDI Y SANTA FE - DTO. 3 AMBIENTES LATERAL CON COCHERA - COMPRA VENTA MAR DEL PLATA |  Del ",
+      "property_type": "Departamento",
+      "price_usd": 92000,
+      "address": "Saavedra 2009 esq Tucumán, Mar del Plata",
+      "bedrooms": 2,
+      "garages": 2,
+      "built_area_m2": 105,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "DEL VALLE estudio inmobiliario (reg 2886)",
+      "agency_name": "DEL VALLE estudio inmobiliario (reg 2886)",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/del-valle-estudio-inmobiliario-reg-2886-mar-del-plata/",
+      "photos": [
+        "https://www.estudiodelvalle.com.ar/img/propiedades/img-40581.jpg",
+        "https://www.estudiodelvalle.com.ar/departamentos/venta/3-ambientes/2594-diagonal-alberdi-y-santa-fe-dto-3-ambientes-lateral-con-cochera-compra-venta-mar-del-plata/img/foto-diego-delvalle.jpg"
+      ],
+      "first_seen_at": "2026-12-23T11:33:25.173286+00:00"
     },
     {
       "url": "https://www.lams-propiedades.com/p/6164652-Departamento-en-Venta-en-Plaza-Colon-Av-Colón-al-1800",
