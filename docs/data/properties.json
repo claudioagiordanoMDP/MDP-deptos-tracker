@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:37:25.920458+00:00",
+  "updated_at": "2026-12-23T18:37:17.325022+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 326,
-    "property_pages_checked": 4765,
-    "matches_found": 64
+    "agencies_responded": 316,
+    "property_pages_checked": 4598,
+    "matches_found": 63
   },
   "properties": [
     {
@@ -339,29 +339,6 @@
         "https://static.tokkobroker.com/pictures/546018_18550718417122549454263992034244710869122813563655782665395656284739272748082.jpg"
       ],
       "first_seen_at": "2026-12-21T14:43:51.956908+00:00"
-    },
-    {
-      "url": "https://www.jepintospropiedades.com.ar/departamento-venta-centro_477749_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Centro",
-      "property_type": "Departamento",
-      "price_usd": 119000,
-      "address": "RIVADAVIA 2300, Centro",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 79,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "J. E. Pintos Propiedades",
-      "agency_name": "J. E. Pintos Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250330/medium/img_477749_5225526_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250330/img_477749_5225526_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250330/medium/img_477749_3335071_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250330/medium/img_477749_997067_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250330/medium/img_477749_8944847_3.jpg"
-      ],
-      "first_seen_at": "2026-12-23T05:40:14.850968+00:00"
     },
     {
       "url": "https://www.laserviciosinmobiliarios.com.ar/departamento-venta-perla-norte_471716_propiedad-inmobiliaria.html",
@@ -1097,6 +1074,29 @@
       "first_seen_at": "2026-12-23T16:38:39.836818+00:00"
     },
     {
+      "url": "https://www.ceciliamartini.com/p/8060289-Departamento-en-Venta-en-Mar-Del-Plata-Crocce-al-1800",
+      "title": "Cecilia Martini Inmobiliaria  - Departamento en Venta en Mar Del Plata - Crocce al 1800 Prueba WhatsApp",
+      "property_type": "Departamento",
+      "price_usd": 145000,
+      "address": "Crocce al 1800",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 75,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Cecilia Martini Inmobiliaria",
+      "agency_name": "Cecilia Martini Inmobiliaria",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/cecilia-martini-inmobiliaria-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/123833067_og.jpg",
+        "https://static.tokkobroker.com/pictures/8060289_113122587534677471640852049986661875605734940826690408441082886483856702831387.heic",
+        "https://static.tokkobroker.com/pictures/8060289_75834222989232630132627796153978483714892547914888486101425231443535931739644.heic",
+        "https://static.tokkobroker.com/pictures/8060289_23033993705250896339795217136761931527273555385169420231749000142124370255425.heic",
+        "https://static.tokkobroker.com/pictures/8060289_111131119895477545657297764081748556774854601081825143380505340988481996355668.heic"
+      ],
+      "first_seen_at": "2026-12-23T18:37:17.325022+00:00"
+    },
+    {
       "url": "https://inmobiliariagroppo.com.ar/departamento-venta-plaza-colon_470653_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Plaza Colón",
       "property_type": "Departamento",
@@ -1437,29 +1437,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250093/medium/img_463505_6256176_4.jpg"
       ],
       "first_seen_at": "2026-12-23T16:38:39.836818+00:00"
-    },
-    {
-      "url": "http://www.berengeno.com.ar/p/4686276-Departamento-en-Venta-en-Chauvin-RAWSON-2800",
-      "title": "Berengeno - Departamento en Venta en Chauvin - RAWSON 2800",
-      "property_type": "Departamento",
-      "price_usd": 160000,
-      "address": "RAWSON 2800",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 70,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Inmobiliaria Berengeno",
-      "agency_name": "Inmobiliaria Berengeno",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-berengeno-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/pictures/4686276_66259458081142051825298771161997050235679617949253889752447970418037316124680.jpg",
-        "https://static.tokkobroker.com/pictures/4686276_62267606643927786558222066014216901374819658311193020096023227786769370182977.jpg",
-        "https://static.tokkobroker.com/pictures/51348453044853345731492900839970135213245666568890355537573982300149066551840.jpg",
-        "https://static.tokkobroker.com/pictures/34472021485284254813361366380184518601690251724369330362461230963135626875291.jpg",
-        "https://static.tokkobroker.com/pictures/68234034546356715757862116737536793996825903286199430306647499002180512593267.jpg"
-      ],
-      "first_seen_at": "2026-12-23T14:42:23.783223+00:00"
     },
     {
       "url": "https://www.duropropiedades.com.ar/inmueble-en-block-venta-mar-del-plata_448773_propiedad-inmobiliaria.html",
