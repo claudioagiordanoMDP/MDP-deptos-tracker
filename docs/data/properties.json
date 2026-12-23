@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T05:40:14.850968+00:00",
+  "updated_at": "2026-12-23T06:46:59.592474+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 315,
-    "property_pages_checked": 4576,
-    "matches_found": 68
+    "agencies_responded": 320,
+    "property_pages_checked": 4667,
+    "matches_found": 67
   },
   "properties": [
     {
@@ -1383,29 +1383,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250280/medium/img_474929_369650_3.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250280/medium/img_474929_5512508_3.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250280/medium/img_474929_9540326_3.jpg"
-      ],
-      "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
-    },
-    {
-      "url": "https://www.dantepropiedades.com/departamento-venta-la-perla_477673_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en La Perla",
-      "property_type": "Departamento",
-      "price_usd": 138800,
-      "address": "España 1050, La Perla",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 77,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Inmobiliaria Dante",
-      "agency_name": "Inmobiliaria Dante",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-dante-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_477673_9539375_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/img_477673_9539375_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_477673_3426189_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_477673_4209637_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_477673_1678592_3.jpg"
       ],
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
     },
