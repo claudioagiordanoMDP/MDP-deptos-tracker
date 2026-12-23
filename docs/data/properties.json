@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:38:39.836818+00:00",
+  "updated_at": "2026-12-23T17:37:25.920458+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,34 +36,11 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 324,
-    "property_pages_checked": 4759,
-    "matches_found": 65
+    "agencies_responded": 326,
+    "property_pages_checked": 4765,
+    "matches_found": 64
   },
   "properties": [
-    {
-      "url": "https://barlettapropiedades.com/departamento-venta-chauvin_477329_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Chauvín",
-      "property_type": "Departamento",
-      "price_usd": 80000,
-      "address": "Entre Rios 2550, Chauvín",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 70,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Barletta propiedades",
-      "agency_name": "Barletta propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_477329_1441603_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477329_1441603_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477329_3620105_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477329_1026090_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477329_5231378_3.jpg"
-      ],
-      "first_seen_at": "2026-12-22T16:39:12.943748+00:00"
-    },
     {
       "url": "https://www.lams-propiedades.com/p/6164652-Departamento-en-Venta-en-Plaza-Colon-Av-Colón-al-1800",
       "title": "Lams Propiedades - Departamento en Venta en Plaza Colon - Av Colón al 1800",
