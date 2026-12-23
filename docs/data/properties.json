@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:50:01.145743+00:00",
+  "updated_at": "2026-12-23T15:39:03.529169+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 326,
-    "property_pages_checked": 4765,
-    "matches_found": 67
+    "agencies_responded": 300,
+    "property_pages_checked": 4513,
+    "matches_found": 66
   },
   "properties": [
     {
@@ -890,29 +890,6 @@
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
     },
     {
-      "url": "https://www.homes-land.com.ar/departamento-venta-macrocentro_476682_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Macrocentro",
-      "property_type": "Departamento",
-      "price_usd": 124900,
-      "address": "Brown 2506    1B, Macrocentro",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 76,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Homes and Land",
-      "agency_name": "Homes and Land",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/homes-and-land-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250036/medium/img_476682_8772431_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250036/img_476682_8772431_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250036/medium/img_476682_1324022_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250036/medium/img_476682_3082782_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250036/medium/img_476682_9600516_3.jpg"
-      ],
-      "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
-    },
-    {
       "url": "https://www.reyesestudioinmobiliario.com/departamento-venta-plaza-mitre_476563_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Plaza Mitre",
       "property_type": "Departamento",
@@ -936,23 +913,27 @@
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
     },
     {
-      "url": "https://soriapropiedades.com.ar/s/ventas",
-      "title": "Soria  Propiedades",
+      "url": "https://barlettapropiedades.com/departamento-venta-mar-del-plata_474144_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Mar del Plata",
       "property_type": "Departamento",
-      "price_usd": 124900,
-      "address": "Argentina",
+      "price_usd": 125000,
+      "address": "bolivar 2428, Mar del Plata",
       "bedrooms": 2,
       "garages": 1,
-      "built_area_m2": 110,
+      "built_area_m2": 88,
       "has_patio": true,
       "apto_credito": true,
-      "seller": "SORIA PROPIEDADES",
-      "agency_name": "SORIA PROPIEDADES",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/soria-propiedades-mar-del-plata/",
+      "seller": "Barletta propiedades",
+      "agency_name": "Barletta propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
       "photos": [
-        "https://images.wasi.co/empresas/b20251218022953.png"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_474144_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474144_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474144_zp_1.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474144_zp_2.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474144_zp_3.jpg"
       ],
-      "first_seen_at": "2026-12-23T14:50:01.145743+00:00"
+      "first_seen_at": "2026-12-23T15:39:03.529169+00:00"
     },
     {
       "url": "https://www.barraganpropiedades.com.ar/departamento-venta-la-perla_473465_propiedad-inmobiliaria.html",
