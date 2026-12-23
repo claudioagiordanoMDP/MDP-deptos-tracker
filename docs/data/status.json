@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23T09:41:57.648796+00:00",
+  "updated_at": "2026-12-23T10:40:21.076199+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 299,
-    "property_pages_checked": 4490,
+    "agencies_responded": 298,
+    "property_pages_checked": 4487,
     "matches_found": 65
   },
   "agencies": [
@@ -973,8 +973,8 @@
       "name": "Espatolero y Lorenzo Desarrollos - Inmobiliaria",
       "website": "http://www.espatoleroylorenzo.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 3,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
