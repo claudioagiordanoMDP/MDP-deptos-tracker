@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:42:23.783223+00:00",
+  "updated_at": "2026-12-23T14:50:01.145743+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 305,
-    "property_pages_checked": 4458,
-    "matches_found": 66
+    "agencies_responded": 326,
+    "property_pages_checked": 4765,
+    "matches_found": 67
   },
   "properties": [
     {
@@ -660,6 +660,29 @@
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
     },
     {
+      "url": "http://www.inmobiliariasuarez.net/p/10339706-Departamento-en-Venta-en-Plaza-Mitre-san-luis-al-2500",
+      "title": "Diego Suarez Inmobiliaria - Departamento en Venta en Plaza Mitre - san luis al 2500",
+      "property_type": "Departamento",
+      "price_usd": 118900,
+      "address": "san luis al 2500",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 85,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Diego Suarez inmobiliaria",
+      "agency_name": "Diego Suarez inmobiliaria",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/diego-suarez-inmobiliaria-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/166485154_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/9465_Diego%20Suarez%20Inmobiliaria/PNG%20(1).png",
+        "https://static.tokkobroker.com/pictures/10339706_86154664128352757928303809549485556032636149037907338826575319728252035617866.jpg",
+        "https://static.tokkobroker.com/pictures/10339706_90988737655290830074175860973945503210220926958123136236808657336901691151841.jpg",
+        "https://static.tokkobroker.com/pictures/10339706_33292790688683981057938667437355673285296260997417025666624057508684542301445.jpg"
+      ],
+      "first_seen_at": "2026-12-23T14:50:01.145743+00:00"
+    },
+    {
       "url": "https://www.appropiedades.com.ar/departamento-venta-mar-del-plata_444588_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Mar del Plata",
       "property_type": "Departamento",
@@ -911,6 +934,25 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_476563_8844576_3.jpg"
       ],
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
+    },
+    {
+      "url": "https://soriapropiedades.com.ar/s/ventas",
+      "title": "Soria  Propiedades",
+      "property_type": "Departamento",
+      "price_usd": 124900,
+      "address": "Argentina",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 110,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "SORIA PROPIEDADES",
+      "agency_name": "SORIA PROPIEDADES",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/soria-propiedades-mar-del-plata/",
+      "photos": [
+        "https://images.wasi.co/empresas/b20251218022953.png"
+      ],
+      "first_seen_at": "2026-12-23T14:50:01.145743+00:00"
     },
     {
       "url": "https://www.barraganpropiedades.com.ar/departamento-venta-la-perla_473465_propiedad-inmobiliaria.html",
@@ -1251,29 +1293,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250280/medium/img_474929_369650_3.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250280/medium/img_474929_5512508_3.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250280/medium/img_474929_9540326_3.jpg"
-      ],
-      "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
-    },
-    {
-      "url": "https://echarrenestudioinmobiliario.com/departamento-venta-plaza-colon_477125_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Plaza Colón",
-      "property_type": "Departamento",
-      "price_usd": 139000,
-      "address": "Moreno 2152 2 piso , Plaza Colón",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 71,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Echarren Estudio Inmobiliario",
-      "agency_name": "Echarren Estudio Inmobiliario",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/echarren-estudio-inmobiliario-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250085/medium/img_477125_5638490_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250085/img_477125_5638490_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250085/medium/img_477125_9702528_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250085/medium/img_477125_1849524_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250085/medium/img_477125_4386740_3.jpg"
       ],
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
     },
