@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T07:57:09.748717+00:00",
+  "updated_at": "2026-12-24T08:50:03.486896+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 321,
-    "property_pages_checked": 4653,
-    "matches_found": 62
+    "agencies_responded": 323,
+    "property_pages_checked": 4745,
+    "matches_found": 64
   },
   "properties": [
     {
@@ -1074,6 +1074,29 @@
       "first_seen_at": "2026-12-24T04:43:36.165909+00:00"
     },
     {
+      "url": "https://www.vqlpropiedades.ar/p/8607840-Departamento-en-Venta-en-La-Perla",
+      "title": "VQL Real Estate - Departamento en Venta en La Perla - La Perla",
+      "property_type": "Departamento",
+      "price_usd": 145000,
+      "address": "La Perla",
+      "bedrooms": 4,
+      "garages": 1,
+      "built_area_m2": 76,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "VQL Vaquel Bazán",
+      "agency_name": "VQL Vaquel Bazán",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vql-vaquel-bazan-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/8607840_20201847195329447836343806229680405614612224271909115480482271394909065807644_og.jpg",
+        "https://static.tokkobroker.com/pictures/8607840_20201847195329447836343806229680405614612224271909115480482271394909065807644.jpg",
+        "https://static.tokkobroker.com/pictures/8607840_16493283713483028518294341720303147502210245853180163296981365729788690667343.jpg",
+        "https://static.tokkobroker.com/pictures/8607840_73392329952376095395614352151351489007066150054720086901544274067267039199532.jpg",
+        "https://static.tokkobroker.com/pictures/8607840_15710345069488138825039409251204715062383642057252049314081973931743631574874.jpg"
+      ],
+      "first_seen_at": "2026-12-24T08:50:03.486896+00:00"
+    },
+    {
       "url": "https://www.matiasrugerpropiedades.com/site/properties/565519/venta-departamento-3-ambientes-con-cochera",
       "title": "Ruger Negocios Inmobiliarios Ruger Negocios Inmobiliarios",
       "property_type": "Departamento",
@@ -1393,6 +1416,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_477098_4405856_3.jpg"
       ],
       "first_seen_at": "2026-12-24T04:43:36.165909+00:00"
+    },
+    {
+      "url": "http://www.berengeno.com.ar/p/4686276-Departamento-en-Venta-en-Chauvin-RAWSON-2800",
+      "title": "Berengeno - Departamento en Venta en Chauvin - RAWSON 2800",
+      "property_type": "Departamento",
+      "price_usd": 160000,
+      "address": "RAWSON 2800",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 70,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Inmobiliaria Berengeno",
+      "agency_name": "Inmobiliaria Berengeno",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-berengeno-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/pictures/4686276_66259458081142051825298771161997050235679617949253889752447970418037316124680.jpg",
+        "https://static.tokkobroker.com/pictures/4686276_62267606643927786558222066014216901374819658311193020096023227786769370182977.jpg",
+        "https://static.tokkobroker.com/pictures/51348453044853345731492900839970135213245666568890355537573982300149066551840.jpg",
+        "https://static.tokkobroker.com/pictures/34472021485284254813361366380184518601690251724369330362461230963135626875291.jpg",
+        "https://static.tokkobroker.com/pictures/68234034546356715757862116737536793996825903286199430306647499002180512593267.jpg"
+      ],
+      "first_seen_at": "2026-12-24T08:50:03.486896+00:00"
     },
     {
       "url": "https://www.duropropiedades.com.ar/inmueble-en-block-venta-mar-del-plata_448773_propiedad-inmobiliaria.html",
