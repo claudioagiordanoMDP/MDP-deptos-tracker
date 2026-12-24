@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T04:43:36.165909+00:00",
+  "updated_at": "2026-12-24T05:41:42.600861+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 318,
-    "property_pages_checked": 4606,
-    "matches_found": 62
+    "agencies_responded": 326,
+    "property_pages_checked": 4765,
+    "matches_found": 63
   },
   "properties": [
     {
@@ -592,6 +592,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250390/medium/img_477465_zp_2.jpg"
       ],
       "first_seen_at": "2026-12-22T14:40:29.783449+00:00"
+    },
+    {
+      "url": "http://www.vangool.com.ar/p/12446031-Departamento-en-Venta-en-Mar-Del-Plata-Ayacucho-5143-Piso-0",
+      "title": "Van Gool Bienes Raices - Departamento en Venta en Mar Del Plata - Ayacucho 5143 Piso 0",
+      "property_type": "Departamento",
+      "price_usd": 125000,
+      "address": "Ayacucho 5143 Piso 0",
+      "bedrooms": 4,
+      "garages": 1,
+      "built_area_m2": 111,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "VAN GOOL Bienes Raices",
+      "agency_name": "VAN GOOL Bienes Raices",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/van-gool-bienes-raices-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/12446031_19236268815903058230400383297777312474358881542213414367541533637215314985050_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/8818_Van%20Gool%20Bienes%20Raices/vangoolsinfondo.png",
+        "https://static.tokkobroker.com/pictures/12446031_19236268815903058230400383297777312474358881542213414367541533637215314985050.jpg",
+        "https://static.tokkobroker.com/pictures/12446031_93536151645344273755987808057463700591337774103772094747124995858794269975340.jpg",
+        "https://static.tokkobroker.com/pictures/12446031_56499834137598395704232521539685085738802733188940808826424202153424791980534.jpg"
+      ],
+      "first_seen_at": "2026-12-24T05:41:42.600861+00:00"
     },
     {
       "url": "https://barlettapropiedades.com/departamento-venta-plaza-colon_477573_propiedad-inmobiliaria.html",
