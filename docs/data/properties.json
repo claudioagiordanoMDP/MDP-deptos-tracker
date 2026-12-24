@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:37:45.652235+00:00",
+  "updated_at": "2026-12-24T01:53:12.691440+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -38,32 +38,9 @@
     "agencies_scanned": 427,
     "agencies_responded": 326,
     "property_pages_checked": 4765,
-    "matches_found": 63
+    "matches_found": 62
   },
   "properties": [
-    {
-      "url": "https://www.lams-propiedades.com/p/6164652-Departamento-en-Venta-en-Plaza-Colon-Av-Colón-al-1800",
-      "title": "Lams Propiedades - Departamento en Venta en Plaza Colon - Av Colón al 1800",
-      "property_type": "Departamento",
-      "price_usd": 94000,
-      "address": "Av Colón al 1800",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 85,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "LAMS PROPIEDADES",
-      "agency_name": "LAMS PROPIEDADES",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/lams-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/82438569_og.jpg",
-        "https://static.tokkobroker.com/pictures/106677893549288639975460910551521304126122991968216902509836264651947613421830.jpg",
-        "https://static.tokkobroker.com/pictures/81098818455875713377055997988984923747349969370505534030009226994832089152572.jpg",
-        "https://static.tokkobroker.com/pictures/87431223159704870651884378219405010491764867429268531920308109256722526915395.jpg",
-        "https://static.tokkobroker.com/pictures/34377757870061001072762570356779413896638305286256197730941683816837774325303.jpg"
-      ],
-      "first_seen_at": "2026-12-22T11:33:10.716936+00:00"
-    },
     {
       "url": "https://www.abdalapropiedades.com/departamento-venta-parque-luro_469449_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Parque Luro",
