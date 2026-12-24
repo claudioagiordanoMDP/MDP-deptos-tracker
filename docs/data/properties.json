@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T06:47:25.296070+00:00",
+  "updated_at": "2026-12-24T07:57:09.748717+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 315,
-    "property_pages_checked": 4581,
-    "matches_found": 63
+    "agencies_responded": 321,
+    "property_pages_checked": 4653,
+    "matches_found": 62
   },
   "properties": [
     {
@@ -1070,29 +1070,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250262/medium/433448_1633362_IMG_20240.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250251/medium/img_453328_417212_4.jpeg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
-      ],
-      "first_seen_at": "2026-12-24T04:43:36.165909+00:00"
-    },
-    {
-      "url": "https://www.vqlpropiedades.ar/p/8607840-Departamento-en-Venta-en-La-Perla",
-      "title": "VQL Real Estate - Departamento en Venta en La Perla - La Perla",
-      "property_type": "Departamento",
-      "price_usd": 145000,
-      "address": "La Perla",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 76,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "VQL Vaquel Bazán",
-      "agency_name": "VQL Vaquel Bazán",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vql-vaquel-bazan-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/8607840_20201847195329447836343806229680405614612224271909115480482271394909065807644_og.jpg",
-        "https://static.tokkobroker.com/pictures/8607840_20201847195329447836343806229680405614612224271909115480482271394909065807644.jpg",
-        "https://static.tokkobroker.com/pictures/8607840_16493283713483028518294341720303147502210245853180163296981365729788690667343.jpg",
-        "https://static.tokkobroker.com/pictures/8607840_73392329952376095395614352151351489007066150054720086901544274067267039199532.jpg",
-        "https://static.tokkobroker.com/pictures/8607840_15710345069488138825039409251204715062383642057252049314081973931743631574874.jpg"
       ],
       "first_seen_at": "2026-12-24T04:43:36.165909+00:00"
     },
