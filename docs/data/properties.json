@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:50:45.839584+00:00",
+  "updated_at": "2026-12-24T14:40:18.267311+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 301,
-    "property_pages_checked": 4516,
-    "matches_found": 64
+    "agencies_responded": 325,
+    "property_pages_checked": 4759,
+    "matches_found": 65
   },
   "properties": [
     {
@@ -888,6 +888,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_475817_5923778_3.jpg"
       ],
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
+    },
+    {
+      "url": "https://inmobiliariagroppo.com.ar/departamento-venta-plaza-colon_459146_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Plaza Colón",
+      "property_type": "Departamento",
+      "price_usd": 140000,
+      "address": "Arenales 2100, Plaza Colón",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 73,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Groppo Diego",
+      "agency_name": "Groppo Diego",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_459146_5893013_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/img_459146_5893013_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_459146_6918742_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_459146_4683487_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_459146_3887883_4.jpg"
+      ],
+      "first_seen_at": "2026-12-24T14:40:18.267311+00:00"
     },
     {
       "url": "https://velati.com.ar/propiedades/departamentos/venta/Argentina-Costa+Atlantica-Mar+Del+Plata",
