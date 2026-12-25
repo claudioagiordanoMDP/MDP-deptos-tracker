@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25T18:33:18.528136+00:00",
+  "updated_at": "2026-12-25T19:36:24.814555+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 323,
-    "property_pages_checked": 4717,
+    "agencies_responded": 325,
+    "property_pages_checked": 4749,
     "matches_found": 59
   },
   "agencies": [
@@ -459,19 +459,19 @@
     },
     {
       "name": "Cabrera Propiedades",
-      "website": "https://cabrerapropmdq.com/",
-      "platform": "generic",
-      "status": "ok",
-      "checked": 10,
-      "matches": 0
-    },
-    {
-      "name": "Cabrera Propiedades",
       "website": "https://www.cabrerapropiedades.com.ar/",
       "platform": "tokko",
       "status": "ok",
       "checked": 18,
       "matches": 1
+    },
+    {
+      "name": "Cabrera Propiedades",
+      "website": "https://cabrerapropmdq.com/",
+      "platform": "generic",
+      "status": "ok",
+      "checked": 10,
+      "matches": 0
     },
     {
       "name": "CACERES gestión inmobiliaria",
@@ -2629,8 +2629,8 @@
       "name": "Parodi Giaquinta Propiedades Inmobiliaria",
       "website": "http://www.parodigiaquinta.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 11,
       "matches": 0
     },
     {
@@ -2662,7 +2662,7 @@
       "website": "https://www.pazpropiedades.com.ar/",
       "platform": "tokko",
       "status": "ok",
-      "checked": 13,
+      "checked": 18,
       "matches": 0
     },
     {
@@ -2718,15 +2718,15 @@
       "website": "https://alempropiedades.com/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 18,
+      "checked": 12,
       "matches": 0
     },
     {
       "name": "Pernice Propiedades",
       "website": "http://www.pernicepropiedades.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -2750,7 +2750,7 @@
       "website": "http://www.pezzatipropiedades.com.ar/",
       "platform": "tokko",
       "status": "ok",
-      "checked": 10,
+      "checked": 18,
       "matches": 0
     },
     {
@@ -3390,7 +3390,7 @@
       "website": "https://www.vqlpropiedades.ar/",
       "platform": "tokko",
       "status": "ok",
-      "checked": 18,
+      "checked": 14,
       "matches": 1
     },
     {
