@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:57:52.871091+00:00",
+  "updated_at": "2026-12-25T08:48:59.872344+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,8 +36,8 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 312,
-    "property_pages_checked": 4539,
+    "agencies_responded": 284,
+    "property_pages_checked": 4213,
     "matches_found": 58
   },
   "properties": [
@@ -525,29 +525,6 @@
       "first_seen_at": "2026-12-24T17:31:43.520740+00:00"
     },
     {
-      "url": "http://www.vangool.com.ar/p/12446031-Departamento-en-Venta-en-Mar-Del-Plata-Ayacucho-5143-Piso-0",
-      "title": "Van Gool Bienes Raices - Departamento en Venta en Mar Del Plata - Ayacucho 5143 Piso 0",
-      "property_type": "Departamento",
-      "price_usd": 125000,
-      "address": "Ayacucho 5143 Piso 0",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 111,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "VAN GOOL Bienes Raices",
-      "agency_name": "VAN GOOL Bienes Raices",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/van-gool-bienes-raices-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/12446031_19236268815903058230400383297777312474358881542213414367541533637215314985050_og.jpg",
-        "https://static.tokkobroker.com/tfw_images/8818_Van%20Gool%20Bienes%20Raices/vangoolsinfondo.png",
-        "https://static.tokkobroker.com/pictures/12446031_19236268815903058230400383297777312474358881542213414367541533637215314985050.jpg",
-        "https://static.tokkobroker.com/pictures/12446031_93536151645344273755987808057463700591337774103772094747124995858794269975340.jpg",
-        "https://static.tokkobroker.com/pictures/12446031_56499834137598395704232521539685085738802733188940808826424202153424791980534.jpg"
-      ],
-      "first_seen_at": "2026-12-24T17:31:43.520740+00:00"
-    },
-    {
       "url": "https://barlettapropiedades.com/departamento-venta-plaza-colon_477573_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Plaza Colón",
       "property_type": "Departamento",
@@ -727,6 +704,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/437441_4132682_extra_large_u.jpg"
       ],
       "first_seen_at": "2026-12-24T04:43:36.165909+00:00"
+    },
+    {
+      "url": "https://www.dantepropiedades.com/departamento-venta-la-perla_477673_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en La Perla",
+      "property_type": "Departamento",
+      "price_usd": 138800,
+      "address": "España 1050, La Perla",
+      "bedrooms": 4,
+      "garages": 1,
+      "built_area_m2": 77,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Inmobiliaria Dante",
+      "agency_name": "Inmobiliaria Dante",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-dante-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_477673_9539375_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/img_477673_9539375_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_477673_3426189_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_477673_4209637_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_477673_1678592_3.jpg"
+      ],
+      "first_seen_at": "2026-12-25T08:48:59.872344+00:00"
     },
     {
       "url": "https://www.tomarchioprop.com.ar/departamento-venta-torreon_470174_propiedad-inmobiliaria.html",
@@ -957,29 +957,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
       ],
       "first_seen_at": "2026-12-25T05:44:17.876690+00:00"
-    },
-    {
-      "url": "https://www.vqlpropiedades.ar/p/8607840-Departamento-en-Venta-en-La-Perla",
-      "title": "VQL Real Estate - Departamento en Venta en La Perla - La Perla",
-      "property_type": "Departamento",
-      "price_usd": 145000,
-      "address": "La Perla",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 76,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "VQL Vaquel Bazán",
-      "agency_name": "VQL Vaquel Bazán",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vql-vaquel-bazan-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/8607840_20201847195329447836343806229680405614612224271909115480482271394909065807644_og.jpg",
-        "https://static.tokkobroker.com/pictures/8607840_20201847195329447836343806229680405614612224271909115480482271394909065807644.jpg",
-        "https://static.tokkobroker.com/pictures/8607840_16493283713483028518294341720303147502210245853180163296981365729788690667343.jpg",
-        "https://static.tokkobroker.com/pictures/8607840_73392329952376095395614352151351489007066150054720086901544274067267039199532.jpg",
-        "https://static.tokkobroker.com/pictures/8607840_15710345069488138825039409251204715062383642057252049314081973931743631574874.jpg"
-      ],
-      "first_seen_at": "2026-12-24T19:36:45.081079+00:00"
     },
     {
       "url": "https://www.matiasrugerpropiedades.com/site/properties/565519/venta-departamento-3-ambientes-con-cochera",
@@ -1325,6 +1302,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_477098_4405856_3.jpg"
       ],
       "first_seen_at": "2026-12-24T04:43:36.165909+00:00"
+    },
+    {
+      "url": "http://www.berengeno.com.ar/p/4686276-Departamento-en-Venta-en-Chauvin-RAWSON-2800",
+      "title": "Berengeno - Departamento en Venta en Chauvin - RAWSON 2800",
+      "property_type": "Departamento",
+      "price_usd": 160000,
+      "address": "RAWSON 2800",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 70,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Inmobiliaria Berengeno",
+      "agency_name": "Inmobiliaria Berengeno",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-berengeno-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/pictures/4686276_66259458081142051825298771161997050235679617949253889752447970418037316124680.jpg",
+        "https://static.tokkobroker.com/pictures/4686276_62267606643927786558222066014216901374819658311193020096023227786769370182977.jpg",
+        "https://static.tokkobroker.com/pictures/51348453044853345731492900839970135213245666568890355537573982300149066551840.jpg",
+        "https://static.tokkobroker.com/pictures/34472021485284254813361366380184518601690251724369330362461230963135626875291.jpg",
+        "https://static.tokkobroker.com/pictures/68234034546356715757862116737536793996825903286199430306647499002180512593267.jpg"
+      ],
+      "first_seen_at": "2026-12-25T08:48:59.872344+00:00"
     },
     {
       "url": "https://www.duropropiedades.com.ar/inmueble-en-block-venta-mar-del-plata_448773_propiedad-inmobiliaria.html",
