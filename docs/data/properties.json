@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T02:41:31.109340+00:00",
+  "updated_at": "2026-12-25T03:41:31.621298+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 300,
-    "property_pages_checked": 4510,
-    "matches_found": 62
+    "agencies_responded": 325,
+    "property_pages_checked": 4759,
+    "matches_found": 61
   },
   "properties": [
     {
@@ -362,29 +362,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250058/medium/img_468109_5921455_3.png"
       ],
       "first_seen_at": "2026-12-24T17:31:43.520740+00:00"
-    },
-    {
-      "url": "https://www.zonaprop.com.ar/inmuebles-venta-buenos-aires-costa-atlantica.html",
-      "title": "50.952 Propiedades e inmuebles en venta en Provincia de Buenos Aires Costa Atlántica",
-      "property_type": "Departamento",
-      "price_usd": 120000,
-      "address": "Buenos Aires Costa Atlántica",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 342,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Viviana Nancy Humanez Propiedades",
-      "agency_name": "Viviana Nancy Humanez Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/viviana-nancy-humanez-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imgar.zonapropcdn.com/avisos/1/00/60/73/89/19/720x532/2093183465.jpg",
-        "https://imgar.zonapropcdn.com/avisos/1/00/60/73/89/19/360x266/2093183465.jpg?isFirstImage=true",
-        "https://imgar.zonapropcdn.com/avisos/1/00/60/24/13/31/360x266/2080712293.jpg?isFirstImage=true",
-        "https://imgar.zonapropcdn.com/avisos/1/00/54/94/60/07/360x266/2023675548.jpg?isFirstImage=true",
-        "https://imgar.zonapropcdn.com/avisos/1/00/49/62/59/03/720x532/2056094539.jpg?isFirstImage=true"
-      ],
-      "first_seen_at": "2026-12-25T02:41:31.109340+00:00"
     },
     {
       "url": "https://www.waltergenga.com/departamento-venta-macrocentro_476497_propiedad-inmobiliaria.html",
