@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T03:41:31.621298+00:00",
+  "updated_at": "2026-12-25T04:45:56.112342+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 325,
-    "property_pages_checked": 4759,
-    "matches_found": 61
+    "agencies_responded": 307,
+    "property_pages_checked": 4466,
+    "matches_found": 58
   },
   "properties": [
     {
@@ -203,29 +203,6 @@
       "first_seen_at": "2026-12-24T04:43:36.165909+00:00"
     },
     {
-      "url": "http://www.inmobiliariasuarez.net/p/10339706-Departamento-en-Venta-en-Plaza-Mitre-san-luis-al-2500",
-      "title": "Diego Suarez Inmobiliaria - Departamento en Venta en Plaza Mitre - san luis al 2500",
-      "property_type": "Departamento",
-      "price_usd": 118900,
-      "address": "san luis al 2500",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 85,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Diego Suarez inmobiliaria",
-      "agency_name": "Diego Suarez inmobiliaria",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/diego-suarez-inmobiliaria-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/166485154_og.jpg",
-        "https://static.tokkobroker.com/tfw_images/9465_Diego%20Suarez%20Inmobiliaria/PNG%20(1).png",
-        "https://static.tokkobroker.com/pictures/10339706_86154664128352757928303809549485556032636149037907338826575319728252035617866.jpg",
-        "https://static.tokkobroker.com/pictures/10339706_90988737655290830074175860973945503210220926958123136236808657336901691151841.jpg",
-        "https://static.tokkobroker.com/pictures/10339706_33292790688683981057938667437355673285296260997417025666624057508684542301445.jpg"
-      ],
-      "first_seen_at": "2026-12-23T14:50:01.145743+00:00"
-    },
-    {
       "url": "https://www.ademarocaranza.com/departamento-venta-chauvin_471704_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Chauvín",
       "property_type": "Departamento",
@@ -293,29 +270,6 @@
         "https://static.tokkobroker.com/w_pics/8573622_27543196894240410421166562658266779900946053148254786019949436578928806993229.jpg"
       ],
       "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
-    },
-    {
-      "url": "https://www.cabrerapropiedades.com.ar/p/546018-Departamento-en-Venta-en-Remedios-De-Escalada-HIPOLITO--YRIGOYEN-6669-1º-B",
-      "title": "Cabrera Propiedades - Departamento en Venta en Remedios De Escalada - HIPOLITO  YRIGOYEN 6669 1º B",
-      "property_type": "Departamento",
-      "price_usd": 119000,
-      "address": "HIPOLITO YRIGOYEN 6669 1º B",
-      "bedrooms": 4,
-      "garages": 3,
-      "built_area_m2": 102,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Cabrera Propiedades",
-      "agency_name": "Cabrera Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/546018_67624226452917467101312569767952557607643586659126941164794648405139479369784_og.jpg",
-        "https://static.tokkobroker.com/pictures/546018_67624226452917467101312569767952557607643586659126941164794648405139479369784.jpg",
-        "https://static.tokkobroker.com/pictures/546018_45320540376329105608915196732677358850107307700987934869034573271951777273232.jpg",
-        "https://static.tokkobroker.com/pictures/546018_60245717937765583369643212859062846317715022151772499324084864501197692748951.jpg",
-        "https://static.tokkobroker.com/pictures/546018_18550718417122549454263992034244710869122813563655782665395656284739272748082.jpg"
-      ],
-      "first_seen_at": "2026-12-21T14:43:51.956908+00:00"
     },
     {
       "url": "https://www.jepintospropiedades.com.ar/departamento-venta-centro_477749_propiedad-inmobiliaria.html",
@@ -979,29 +933,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250323/medium/img_454199_3915717_4.jpeg"
       ],
       "first_seen_at": "2026-12-23T16:38:39.836818+00:00"
-    },
-    {
-      "url": "https://www.ceciliamartini.com/p/8060289-Departamento-en-Venta-en-Mar-Del-Plata-Crocce-al-1800",
-      "title": "Cecilia Martini Inmobiliaria  - Departamento en Venta en Mar Del Plata - Crocce al 1800 Prueba WhatsApp",
-      "property_type": "Departamento",
-      "price_usd": 145000,
-      "address": "Crocce al 1800",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 75,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Cecilia Martini Inmobiliaria",
-      "agency_name": "Cecilia Martini Inmobiliaria",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/cecilia-martini-inmobiliaria-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/123833067_og.jpg",
-        "https://static.tokkobroker.com/pictures/8060289_113122587534677471640852049986661875605734940826690408441082886483856702831387.heic",
-        "https://static.tokkobroker.com/pictures/8060289_75834222989232630132627796153978483714892547914888486101425231443535931739644.heic",
-        "https://static.tokkobroker.com/pictures/8060289_23033993705250896339795217136761931527273555385169420231749000142124370255425.heic",
-        "https://static.tokkobroker.com/pictures/8060289_111131119895477545657297764081748556774854601081825143380505340988481996355668.heic"
-      ],
-      "first_seen_at": "2026-12-23T18:37:17.325022+00:00"
     },
     {
       "url": "https://inmobiliariagroppo.com.ar/departamento-venta-plaza-colon_470653_propiedad-inmobiliaria.html",
