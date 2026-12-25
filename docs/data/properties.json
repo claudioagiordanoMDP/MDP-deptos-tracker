@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:48:59.872344+00:00",
+  "updated_at": "2026-12-25T09:39:12.375612+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 284,
-    "property_pages_checked": 4213,
-    "matches_found": 58
+    "agencies_responded": 325,
+    "property_pages_checked": 4759,
+    "matches_found": 60
   },
   "properties": [
     {
@@ -525,6 +525,29 @@
       "first_seen_at": "2026-12-24T17:31:43.520740+00:00"
     },
     {
+      "url": "http://www.vangool.com.ar/p/12446031-Departamento-en-Venta-en-Mar-Del-Plata-Ayacucho-5143-Piso-0",
+      "title": "Van Gool Bienes Raices - Departamento en Venta en Mar Del Plata - Ayacucho 5143 Piso 0",
+      "property_type": "Departamento",
+      "price_usd": 125000,
+      "address": "Ayacucho 5143 Piso 0",
+      "bedrooms": 4,
+      "garages": 1,
+      "built_area_m2": 111,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "VAN GOOL Bienes Raices",
+      "agency_name": "VAN GOOL Bienes Raices",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/van-gool-bienes-raices-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/12446031_19236268815903058230400383297777312474358881542213414367541533637215314985050_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/8818_Van%20Gool%20Bienes%20Raices/vangoolsinfondo.png",
+        "https://static.tokkobroker.com/pictures/12446031_19236268815903058230400383297777312474358881542213414367541533637215314985050.jpg",
+        "https://static.tokkobroker.com/pictures/12446031_93536151645344273755987808057463700591337774103772094747124995858794269975340.jpg",
+        "https://static.tokkobroker.com/pictures/12446031_56499834137598395704232521539685085738802733188940808826424202153424791980534.jpg"
+      ],
+      "first_seen_at": "2026-12-25T09:39:12.375612+00:00"
+    },
+    {
       "url": "https://barlettapropiedades.com/departamento-venta-plaza-colon_477573_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Plaza Colón",
       "property_type": "Departamento",
@@ -957,6 +980,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
       ],
       "first_seen_at": "2026-12-25T05:44:17.876690+00:00"
+    },
+    {
+      "url": "https://www.vqlpropiedades.ar/p/8607840-Departamento-en-Venta-en-La-Perla",
+      "title": "VQL Real Estate - Departamento en Venta en La Perla - La Perla",
+      "property_type": "Departamento",
+      "price_usd": 145000,
+      "address": "La Perla",
+      "bedrooms": 4,
+      "garages": 1,
+      "built_area_m2": 76,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "VQL Vaquel Bazán",
+      "agency_name": "VQL Vaquel Bazán",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vql-vaquel-bazan-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/8607840_20201847195329447836343806229680405614612224271909115480482271394909065807644_og.jpg",
+        "https://static.tokkobroker.com/pictures/8607840_20201847195329447836343806229680405614612224271909115480482271394909065807644.jpg",
+        "https://static.tokkobroker.com/pictures/8607840_16493283713483028518294341720303147502210245853180163296981365729788690667343.jpg",
+        "https://static.tokkobroker.com/pictures/8607840_73392329952376095395614352151351489007066150054720086901544274067267039199532.jpg",
+        "https://static.tokkobroker.com/pictures/8607840_15710345069488138825039409251204715062383642057252049314081973931743631574874.jpg"
+      ],
+      "first_seen_at": "2026-12-25T09:39:12.375612+00:00"
     },
     {
       "url": "https://www.matiasrugerpropiedades.com/site/properties/565519/venta-departamento-3-ambientes-con-cochera",
