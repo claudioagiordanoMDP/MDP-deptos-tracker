@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:36:24.814555+00:00",
+  "updated_at": "2026-12-25T20:28:49.238522+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 325,
-    "property_pages_checked": 4749,
-    "matches_found": 59
+    "agencies_responded": 292,
+    "property_pages_checked": 4376,
+    "matches_found": 58
   },
   "properties": [
     {
@@ -293,29 +293,6 @@
         "https://static.tokkobroker.com/pictures/546018_18550718417122549454263992034244710869122813563655782665395656284739272748082.jpg"
       ],
       "first_seen_at": "2026-12-25T05:44:17.876690+00:00"
-    },
-    {
-      "url": "https://www.jepintospropiedades.com.ar/departamento-venta-centro_477749_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Centro",
-      "property_type": "Departamento",
-      "price_usd": 119000,
-      "address": "RIVADAVIA 2300, Centro",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 79,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "J. E. Pintos Propiedades",
-      "agency_name": "J. E. Pintos Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250330/medium/img_477749_5225526_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250330/img_477749_5225526_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250330/medium/img_477749_3335071_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250330/medium/img_477749_997067_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250330/medium/img_477749_8944847_3.jpg"
-      ],
-      "first_seen_at": "2026-12-24T06:47:25.296070+00:00"
     },
     {
       "url": "https://www.fulquetpropiedades.com.ar/departamento-venta-plaza-colon_473726_propiedad-inmobiliaria.html",
