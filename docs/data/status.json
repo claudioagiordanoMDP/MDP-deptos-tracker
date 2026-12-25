@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25T14:38:25.287803+00:00",
+  "updated_at": "2026-12-25T15:33:48.906006+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 324,
-    "property_pages_checked": 4752,
+    "agencies_responded": 325,
+    "property_pages_checked": 4759,
     "matches_found": 60
   },
   "agencies": [
@@ -2285,8 +2285,8 @@
       "name": "Mauro Musso Negocios Inmobiliarios",
       "website": "https://mauromusso.com.ar/",
       "platform": "wordpress",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 7,
       "matches": 0
     },
     {
