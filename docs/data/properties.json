@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:28:11.004022+00:00",
+  "updated_at": "2026-12-26T19:28:28.056553+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,41 +36,18 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 257,
-    "property_pages_checked": 3779,
-    "matches_found": 60
+    "agencies_responded": 320,
+    "property_pages_checked": 4670,
+    "matches_found": 56
   },
   "properties": [
-    {
-      "url": "https://www.abdalapropiedades.com/departamento-venta-parque-luro_469449_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Parque Luro",
-      "property_type": "Departamento",
-      "price_usd": 100000,
-      "address": "Brandsen 3949, Parque Luro",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 70,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Abdala Negocios Inmobiliarios",
-      "agency_name": "Abdala Negocios Inmobiliarios",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/abdala-negocios-inmobiliarios-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250293/medium/img_469449_138669_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250293/img_469449_138669_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250293/medium/img_469449_6423004_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250293/medium/img_469449_6913372_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250293/medium/img_469449_4993762_3.jpeg"
-      ],
-      "first_seen_at": "2026-12-26T06:36:25.893285+00:00"
-    },
     {
       "url": "https://www.businessmanager.com.ar/departamento-venta-lomas-de-stella-maris_451841_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Lomas de Stella Maris",
       "property_type": "Departamento",
       "price_usd": 100000,
       "address": "Mendoza 2100, Lomas de Stella Maris",
-      "bedrooms": 2,
+      "bedrooms": 3,
       "garages": 1,
       "built_area_m2": 82,
       "has_patio": true,
@@ -157,6 +134,29 @@
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
     },
     {
+      "url": "https://www.carronemorbidoni.com.ar/departamento-venta-mar-del-plata_442604_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Mar del Plata",
+      "property_type": "Departamento",
+      "price_usd": 105000,
+      "address": "san luis, Mar del Plata",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 72,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Carrone & Morbidoni",
+      "agency_name": "Carrone & Morbidoni",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250343/medium/442604_5673546_sanl.JPG",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250343/442604_5673546_sanl.JPG",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250343/medium/442604_8912149_sanl.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250343/medium/442604_2293240_sanl.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250343/medium/442604_8738208_sanl.JPG"
+      ],
+      "first_seen_at": "2026-12-26T19:28:28.056553+00:00"
+    },
+    {
       "url": "https://www.ademarocaranza.com/departamento-venta-centro_470190_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Centro",
       "property_type": "Departamento",
@@ -203,52 +203,6 @@
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
     },
     {
-      "url": "https://www.silvinaveganegociosinmobiliarios.com/departamento-venta-centro_463813_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Centro",
-      "property_type": "Departamento",
-      "price_usd": 110000,
-      "address": "Jujuy 1614 , Centro",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 70,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Silvina Vega NEGOCIOS INMOBILIARIOS",
-      "agency_name": "Silvina Vega NEGOCIOS INMOBILIARIOS",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/silvina-vega-negocios-inmobiliarios-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/img_463813_3245521_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/img_463813_3245521_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/img_463813_388603_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/img_463813_5088684_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/img_463813_4707000_4.jpg"
-      ],
-      "first_seen_at": "2026-12-26T06:36:25.893285+00:00"
-    },
-    {
-      "url": "https://www.sauropropiedades.com/departamento-venta-mar-del-plata_452676_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Mar del Plata",
-      "property_type": "Departamento",
-      "price_usd": 111111,
-      "address": "P.º Jesús de Galindez 0, Mar del Plata",
-      "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 186,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Sauro Propiedades Mar del Plata",
-      "agency_name": "Sauro Propiedades Mar del Plata",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/sauro-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250366/medium/img_452676_1015023_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250366/img_452676_1015023_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250366/img_452676_1964304_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250366/img_452676_4013645_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250366/img_452676_9837732_4.jpg"
-      ],
-      "first_seen_at": "2026-12-26T06:36:25.893285+00:00"
-    },
-    {
       "url": "http://www.inmobiliariasuarez.net/p/10339706-Departamento-en-Venta-en-Plaza-Mitre-san-luis-al-2500",
       "title": "Diego Suarez Inmobiliaria - Departamento en Venta en Plaza Mitre - san luis al 2500",
       "property_type": "Departamento",
@@ -268,29 +222,6 @@
         "https://static.tokkobroker.com/pictures/10339706_86154664128352757928303809549485556032636149037907338826575319728252035617866.jpg",
         "https://static.tokkobroker.com/pictures/10339706_90988737655290830074175860973945503210220926958123136236808657336901691151841.jpg",
         "https://static.tokkobroker.com/pictures/10339706_33292790688683981057938667437355673285296260997417025666624057508684542301445.jpg"
-      ],
-      "first_seen_at": "2026-12-26T06:36:25.893285+00:00"
-    },
-    {
-      "url": "https://www.ademarocaranza.com/departamento-venta-chauvin_471704_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Chauvín",
-      "property_type": "Departamento",
-      "price_usd": 119000,
-      "address": "corrientes 2641 , Chauvín",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 80,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Ademar Inmobiliaria",
-      "agency_name": "Ademar Inmobiliaria",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/ademar-inmobiliaria-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250117/medium/img_471704_7453283_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250117/img_471704_7453283_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250117/medium/img_471704_3170220_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250117/medium/img_471704_6005118_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250117/medium/img_471704_7371420_3.jpg"
       ],
       "first_seen_at": "2026-12-26T06:36:25.893285+00:00"
     },
@@ -387,6 +318,29 @@
       "first_seen_at": "2026-12-25T05:44:17.876690+00:00"
     },
     {
+      "url": "https://www.acamporayasoc.com/departamento-venta-paseo-aldrey_459654_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Paseo Aldrey",
+      "property_type": "Departamento",
+      "price_usd": 123000,
+      "address": "GASCON  1900, Paseo Aldrey",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 78,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Acampora y Asociados Propiedades",
+      "agency_name": "Acampora y Asociados Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/acampora-y-asociados-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250097/medium/img_459654_9174585_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250097/img_459654_9174585_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250097/medium/img_459654_1159453_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250097/medium/img_459654_5554298_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250097/medium/img_459654_5630745_3.jpeg"
+      ],
+      "first_seen_at": "2026-12-26T19:28:28.056553+00:00"
+    },
+    {
       "url": "https://www.waltergenga.com/departamento-venta-macrocentro_476497_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Macrocentro",
       "property_type": "Departamento",
@@ -410,96 +364,27 @@
       "first_seen_at": "2026-12-26T06:36:25.893285+00:00"
     },
     {
-      "url": "https://www.contrerasgonzalez.com.ar/departamento-venta-plaza-colon_476511_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Plaza Colón",
+      "url": "https://www.marianogerulapropiedades.com/departamento-venta-macrocentro_477010_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Macrocentro",
       "property_type": "Departamento",
       "price_usd": 124900,
-      "address": "Brown 2506, Plaza Colón",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 78,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Contreras Gonzalez",
-      "agency_name": "Contreras Gonzalez",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/contreras-gonzalez-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/img_476511_2590254_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/img_476511_2590254_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/img_476511_4272014_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/img_476511_2786174_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/img_476511_2350959_3.jpg"
-      ],
-      "first_seen_at": "2026-12-26T06:36:25.893285+00:00"
-    },
-    {
-      "url": "https://www.farias-inmobiliaria.com.ar/departamento-venta-plaza-mitre_476524_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Plaza Mitre",
-      "property_type": "Departamento",
-      "price_usd": 124900,
-      "address": "Brown 2500, Plaza Mitre",
+      "address": "Brown 2506, Macrocentro",
       "bedrooms": 2,
       "garages": 1,
       "built_area_m2": 78,
       "has_patio": false,
       "apto_credito": true,
-      "seller": "Farias Inmobiliaria",
-      "agency_name": "Farias Inmobiliaria",
+      "seller": "Mariano Gerula Propiedades",
+      "agency_name": "Mariano Gerula Propiedades",
       "agency_ficha_url": null,
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250289/medium/img_476524_3507081_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250289/img_476524_3507081_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250289/medium/img_476524_1420710_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250289/medium/img_476524_9036397_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250289/medium/img_476524_7148208_3.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250167/medium/img_477010_4147949_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250167/img_477010_4147949_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250167/medium/img_477010_8205076_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250167/medium/img_477010_7278254_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250167/medium/img_477010_8040104_3.jpg"
       ],
-      "first_seen_at": "2026-12-25T05:44:17.876690+00:00"
-    },
-    {
-      "url": "https://www.martinezarrechea.com/departamento-venta-plaza-colon_476638_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Plaza Colón",
-      "property_type": "Departamento",
-      "price_usd": 124900,
-      "address": "Brown 2500, Plaza Colón",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 78,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Gaston Martinez Arrechea",
-      "agency_name": "Gaston Martinez Arrechea",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gaston-martinez-arrechea-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250030/medium/img_476638_9759835_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250030/img_476638_9759835_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250030/medium/img_476638_8510090_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250030/medium/img_476638_9133660_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250030/medium/img_476638_1385970_3.jpg"
-      ],
-      "first_seen_at": "2026-12-25T18:33:18.528136+00:00"
-    },
-    {
-      "url": "https://www.melinaacamporapropiedades.com/departamento-venta-centro_476562_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Centro",
-      "property_type": "Departamento",
-      "price_usd": 124900,
-      "address": "BROWN 2506, Centro",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 78,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "MELINA ACAMPORA PROPIEDADES",
-      "agency_name": "MELINA ACAMPORA PROPIEDADES",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/melina-acampora-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_476562_6930439_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/img_476562_6930439_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_476562_1348879_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_476562_5544386_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_476562_6662073_3.jpg"
-      ],
-      "first_seen_at": "2026-12-26T06:36:25.893285+00:00"
+      "first_seen_at": "2026-12-26T19:28:28.056553+00:00"
     },
     {
       "url": "https://barlettapropiedades.com/departamento-venta-mar-del-plata_474144_propiedad-inmobiliaria.html",
@@ -571,6 +456,29 @@
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
     },
     {
+      "url": "https://www.edgardolopez.com.ar/departamento-venta-mar-del-plata_457385_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Mar del Plata",
+      "property_type": "Departamento",
+      "price_usd": 125000,
+      "address": "Gutemberg , Mar del Plata",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 70,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Edgardo Lopez",
+      "agency_name": "Edgardo Lopez",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250255/medium/img_457385_6171588_4.png",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250255/img_457385_6171588_4.png",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250255/medium/img_457385_7840028_2.png",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250255/medium/img_457385_7981731_2.png",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250255/medium/img_457385_4110274_4.png"
+      ],
+      "first_seen_at": "2026-12-26T19:28:28.056553+00:00"
+    },
+    {
       "url": "https://www.myfpropiedades.com/departamento-venta-plaza-colon_476079_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Plaza Colón",
       "property_type": "Departamento",
@@ -640,27 +548,27 @@
       "first_seen_at": "2026-12-25T09:39:12.375612+00:00"
     },
     {
-      "url": "https://barlettapropiedades.com/departamento-venta-centro_477789_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Centro",
+      "url": "https://www.dantepropiedades.com/departamento-venta-la-perla_466814_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en La Perla",
       "property_type": "Departamento",
-      "price_usd": 130000,
-      "address": "ENTRE RIOS 1759, Centro",
-      "bedrooms": 2,
+      "price_usd": 129500,
+      "address": "Av.Libertad 3151, La Perla",
+      "bedrooms": 3,
       "garages": 1,
-      "built_area_m2": 70,
+      "built_area_m2": 72,
       "has_patio": false,
       "apto_credito": true,
-      "seller": "Barletta propiedades",
-      "agency_name": "Barletta propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
+      "seller": "Inmobiliaria Dante",
+      "agency_name": "Inmobiliaria Dante",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-dante-mar-del-plata/",
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_477789_141265_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477789_141265_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477789_7354540_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477789_3053221_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477789_9081465_3.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_466814_4329052_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/img_466814_4329052_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_466814_9813787_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_466814_85223_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_466814_6672678_3.jpeg"
       ],
-      "first_seen_at": "2026-12-26T06:36:25.893285+00:00"
+      "first_seen_at": "2026-12-26T19:28:28.056553+00:00"
     },
     {
       "url": "https://barlettapropiedades.com/departamento-venta-plaza-colon_477573_propiedad-inmobiliaria.html",
@@ -723,8 +631,9 @@
       "agency_name": "La Battaglia Propiedades",
       "agency_ficha_url": null,
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250316/medium/434150_7821043_6a61b00f-e764-4af7.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250196/medium/449971_1393508_IMG-20250.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250196/medium/img_474990_9888744_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250196/medium/img_474992_1936675_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250196/medium/451080_9724039_24b1f6db-9ab5-4314.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
       ],
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
@@ -767,8 +676,7 @@
       "agency_name": "inmobiliaria Mihocevich",
       "agency_ficha_url": null,
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250334/medium/435166_9681225_IMG_.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250334/medium/435175_3143374_.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250334/medium/img_459139_5532869_4.jpg"
       ],
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
     },
@@ -796,50 +704,73 @@
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
     },
     {
-      "url": "https://www.fulquetpropiedades.com.ar/departamento-venta-centro_471376_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Centro",
+      "url": "https://www.contrerasgonzalez.com.ar/departamento-venta-la-perla_437441_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en La Perla",
       "property_type": "Departamento",
       "price_usd": 135000,
-      "address": "Rivadavia 2657, Centro",
-      "bedrooms": 2,
+      "address": "3 de Febrero 3449, La Perla",
+      "bedrooms": 3,
       "garages": 1,
-      "built_area_m2": 85,
+      "built_area_m2": 129,
       "has_patio": false,
       "apto_credito": true,
-      "seller": "Fulquet Propiedades",
-      "agency_name": "Fulquet Propiedades",
-      "agency_ficha_url": null,
+      "seller": "Contreras Gonzalez",
+      "agency_name": "Contreras Gonzalez",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/contreras-gonzalez-mar-del-plata/",
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_471376_1812440_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/img_471376_1812440_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_471376_8945266_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_471376_1112145_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_471376_5408816_3.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/437441_705264_extra_large_u.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/437441_705264_extra_large_u.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/437441_6070437_extra_large_u.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/437441_6847896_extra_large_u.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/437441_4132682_extra_large_u.jpg"
       ],
-      "first_seen_at": "2026-12-25T18:33:18.528136+00:00"
+      "first_seen_at": "2026-12-26T19:28:28.056553+00:00"
     },
     {
-      "url": "https://www.labattagliapropiedades.com.ar/departamento-venta-mar-del-plata_445491_propiedad-inmobiliaria.html",
+      "url": "https://www.solovioffpropiedades.com/departamento-venta-mar-del-plata_422019_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Mar del Plata",
       "property_type": "Departamento",
-      "price_usd": 139000,
-      "address": "Buenos Aires 2200, Mar del Plata",
+      "price_usd": 135000,
+      "address": "Las Heras 2800, Mar del Plata",
       "bedrooms": 2,
       "garages": 1,
-      "built_area_m2": 75,
+      "built_area_m2": 112,
       "has_patio": false,
       "apto_credito": true,
-      "seller": "La Battaglia Propiedades",
-      "agency_name": "La Battaglia Propiedades",
+      "seller": "Solovioff Propiedades",
+      "agency_name": "Solovioff Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/solovioff-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250250/medium/422019_8455809_4c7f366c-6655-4735.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250250/422019_8455809_4c7f366c-6655-4735.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250250/medium/422019_4484842_IMG-20230.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250250/medium/422019_4550098_IMG-20230.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250250/medium/422019_7025333_IMG-20230.jpg"
+      ],
+      "first_seen_at": "2026-12-26T19:28:28.056553+00:00"
+    },
+    {
+      "url": "https://www.laurachavarripropiedades.com/departamento-venta-mar-del-plata_472998_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Mar del Plata",
+      "property_type": "Departamento",
+      "price_usd": 138000,
+      "address": "Av independencia 3051, Mar del Plata",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 94,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Laura Chavarri Propiedades",
+      "agency_name": "Laura Chavarri Propiedades",
       "agency_ficha_url": null,
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250196/medium/445491_8689084_0ceee396-b360-4b67.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250196/445491_8689084_0ceee396-b360-4b67.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250196/medium/445491_380690_2a131bfd-85e9-41b4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250196/medium/445491_7239579_3d527709-9030-4f60.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250196/medium/445491_9999004_9a7f37ab-a0da-4252.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250202/medium/img_472998_6833910_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250202/img_472998_6833910_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250202/medium/img_472998_9325152_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250202/medium/img_472998_1038668_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250202/medium/img_472998_1598025_3.jpg"
       ],
-      "first_seen_at": "2026-12-26T06:36:25.893285+00:00"
+      "first_seen_at": "2026-12-26T19:28:28.056553+00:00"
     },
     {
       "url": "https://www.tomarchioprop.com.ar/departamento-venta-torreon_470174_propiedad-inmobiliaria.html",
@@ -886,6 +817,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250266/medium/img_473143_6593605_3.jpg"
       ],
       "first_seen_at": "2026-12-23T03:40:45.965102+00:00"
+    },
+    {
+      "url": "https://www.maisterrainmobiliaria.com/departamento-venta-mar-del-plata_410594_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Mar del Plata",
+      "property_type": "Departamento",
+      "price_usd": 140000,
+      "address": "Maipú 3436, Mar del Plata",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 74,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Maisterra Propiedades",
+      "agency_name": "Maisterra Propiedades",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250262/medium/410594_6689287_IMG_20230.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250262/410594_6689287_IMG_20230.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250262/medium/410594_8216023_IMG_20230.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250262/medium/410594_7834339_IMG_20230.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250262/medium/410594_5718959_IMG_20230.jpg"
+      ],
+      "first_seen_at": "2026-12-26T19:28:28.056553+00:00"
     },
     {
       "url": "https://velati.com.ar/propiedades/departamentos/venta/Argentina-Costa+Atlantica-Mar+Del+Plata",
@@ -1003,6 +957,29 @@
       "first_seen_at": "2026-12-25T05:44:17.876690+00:00"
     },
     {
+      "url": "https://inmobiliariagroppo.com.ar/departamento-venta-plaza-colon_475658_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Plaza Colón",
+      "property_type": "Departamento",
+      "price_usd": 145000,
+      "address": "Arenales 2100, Plaza Colón",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 73,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Groppo Diego",
+      "agency_name": "Groppo Diego",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_475658_2700704_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/img_475658_2700704_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_475658_7954013_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_475658_8504388_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_475658_6007264_3.jpg"
+      ],
+      "first_seen_at": "2026-12-26T19:28:28.056553+00:00"
+    },
+    {
       "url": "https://inmobiliariagroppo.com.ar/departamento-venta-plaza-colon_470653_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Plaza Colón",
       "property_type": "Departamento",
@@ -1024,6 +1001,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_470653_2053420_3.jpeg"
       ],
       "first_seen_at": "2026-12-23T16:38:39.836818+00:00"
+    },
+    {
+      "url": "https://www.pannuti.com.ar/departamento-venta-mar-del-plata_468800_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Mar del Plata",
+      "property_type": "Departamento",
+      "price_usd": 145000,
+      "address": "CORRIENTES 1900, Mar del Plata",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 91,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Pannuti Negocios Inmobiliarios",
+      "agency_name": "Pannuti Negocios Inmobiliarios",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250062/medium/img_468800_3216652_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250062/img_468800_3216652_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250251/medium/img_453328_417212_4.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250062/medium/img_468796_2287152_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
+      ],
+      "first_seen_at": "2026-12-26T19:28:28.056553+00:00"
     },
     {
       "url": "https://www.vqlpropiedades.ar/p/8607840-Departamento-en-Venta-en-La-Perla",
@@ -1072,29 +1072,6 @@
       "first_seen_at": "2026-12-23T14:42:23.783223+00:00"
     },
     {
-      "url": "https://www.etchebeherepodesta.com/departamento-venta-plaza-colon_474116_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Plaza Colón",
-      "property_type": "Departamento",
-      "price_usd": 148900,
-      "address": "Avenida Colón 2002, Plaza Colón",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 71,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "ETCHEBEHERE",
-      "agency_name": "ETCHEBEHERE",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250310/medium/img_474116_4757618_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250310/img_474116_4757618_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250310/medium/img_474116_1626736_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250310/medium/img_474116_6291795_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250310/medium/img_474116_3760252_3.jpg"
-      ],
-      "first_seen_at": "2026-12-23T16:38:39.836818+00:00"
-    },
-    {
       "url": "https://www.morenopropiedades.com.ar/departamento-venta-centro_474755_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Centro",
       "property_type": "Departamento",
@@ -1102,7 +1079,7 @@
       "address": "COLON 2002, Centro",
       "bedrooms": 2,
       "garages": 1,
-      "built_area_m2": 73,
+      "built_area_m2": 135,
       "has_patio": false,
       "apto_credito": true,
       "seller": "Moreno Propiedades",
@@ -1164,27 +1141,27 @@
       "first_seen_at": "2026-12-23T16:38:39.836818+00:00"
     },
     {
-      "url": "https://www.melinaacamporapropiedades.com/departamento-venta-centro_477587_propiedad-inmobiliaria.html",
+      "url": "https://www.reyesestudioinmobiliario.com/departamento-venta-centro_477101_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Centro",
       "property_type": "Departamento",
       "price_usd": 149900,
       "address": "San Martín 2937, Centro",
-      "bedrooms": 2,
+      "bedrooms": 3,
       "garages": 1,
-      "built_area_m2": 82,
+      "built_area_m2": 139,
       "has_patio": false,
       "apto_credito": true,
-      "seller": "MELINA ACAMPORA PROPIEDADES",
-      "agency_name": "MELINA ACAMPORA PROPIEDADES",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/melina-acampora-propiedades-mar-del-plata/",
+      "seller": "Reyes Estudio Inmobiliario",
+      "agency_name": "Reyes Estudio Inmobiliario",
+      "agency_ficha_url": null,
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_477587_1335301_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/img_477587_1335301_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_477587_7608754_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_477587_9934426_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_477587_6137915_3.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_477101_5878998_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/img_477101_5878998_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_477101_2843314_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_477101_2851797_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_477101_8753262_3.jpg"
       ],
-      "first_seen_at": "2026-12-26T06:36:25.893285+00:00"
+      "first_seen_at": "2026-12-26T19:28:28.056553+00:00"
     },
     {
       "url": "https://www.aliaspropiedades.com.ar/departamento-venta-san-jose_460527_propiedad-inmobiliaria.html",
@@ -1233,51 +1210,6 @@
       "first_seen_at": "2026-12-23T16:38:39.836818+00:00"
     },
     {
-      "url": "https://www.maisterrainmobiliaria.com/departamento-venta-mar-del-plata_437560_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Mar del Plata",
-      "property_type": "Departamento",
-      "price_usd": 150000,
-      "address": "Brown 2993, Mar del Plata",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 91,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Maisterra Propiedades",
-      "agency_name": "Maisterra Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250262/medium/437560_6933353_1a1565fb-e93d-4e79.jfif",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250262/medium/img_397364_9307300_4.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250342/medium/437961_8068431_IMG_.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
-      ],
-      "first_seen_at": "2026-12-26T06:36:25.893285+00:00"
-    },
-    {
-      "url": "https://www.businessmanager.com.ar/departamento-venta-estacion-terminal_432584_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Estacion Terminal",
-      "property_type": "Departamento",
-      "price_usd": 155000,
-      "address": "LAS HERAS 2900, Estacion Terminal",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 70,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Business Manager Propiedades",
-      "agency_name": "Business Manager Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250323/medium/432584_5514365_eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMjAyMjEwMDM1MDM3NjMyNTk4NTg3NDQ2OS5qcGciLCJlZGl0cy.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250323/432584_5514365_eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMjAyMjEwMDM1MDM3NjMyNTk4NTg3NDQ2OS5qcGciLCJlZGl0cy.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250323/medium/432584_9790670_eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMjAyMjEwMDQzODUxNzc3NjYyNTg3NDQ2OS5qcGciLCJlZGl0cy.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250323/medium/432584_4732852_eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMjAyMjEwMDQzODUxODAwNjQxNTg3NDQ2OS5qcGciLCJlZGl0cy.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250323/medium/432584_5397943_eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMjAyMjEwMDQzODUxOTc1OTkzNTg3NDQ2OS5qcGciLCJlZGl0cy.jpg"
-      ],
-      "first_seen_at": "2026-12-25T18:33:18.528136+00:00"
-    },
-    {
       "url": "https://www.ceronepropiedades.com/departamento-venta-centro_445848_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Centro",
       "property_type": "Departamento",
@@ -1299,29 +1231,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250029/medium/445848_3777569_2025021.jpg"
       ],
       "first_seen_at": "2026-12-23T16:38:39.836818+00:00"
-    },
-    {
-      "url": "https://www.paularodriguezramos.com.ar/departamento-venta-centro_463446_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Centro",
-      "property_type": "Departamento",
-      "price_usd": 159000,
-      "address": "SAN MARTIN 2200, Centro",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 87,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Paula Rodriguez Ramos Propiedades",
-      "agency_name": "Paula Rodriguez Ramos Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/paula-rodriguez-ramos-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250333/medium/img_463446_5732592_4.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250333/img_463446_5732592_4.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250333/medium/img_463446_3431298_4.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250333/medium/img_463446_8033104_4.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250333/medium/img_463446_748320_4.jpeg"
-      ],
-      "first_seen_at": "2026-12-25T05:44:17.876690+00:00"
     },
     {
       "url": "https://www.costeyfreuler.com/departamento-venta-mar-del-plata_463505_propiedad-inmobiliaria.html",
@@ -1347,27 +1256,27 @@
       "first_seen_at": "2026-12-23T16:38:39.836818+00:00"
     },
     {
-      "url": "https://www.gmcpropiedades.com/departamento-venta-macrocentro_477098_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Macrocentro",
+      "url": "http://www.berengeno.com.ar/p/4686276-Departamento-en-Venta-en-Chauvin-RAWSON-2800",
+      "title": "Berengeno - Departamento en Venta en Chauvin - RAWSON 2800",
       "property_type": "Departamento",
       "price_usd": 160000,
-      "address": "Guido 2108, Macrocentro",
-      "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 100,
+      "address": "RAWSON 2800",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 70,
       "has_patio": false,
       "apto_credito": true,
-      "seller": "GMC Propiedades",
-      "agency_name": "GMC Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gmc-propiedades-mar-del-plata/",
+      "seller": "Inmobiliaria Berengeno",
+      "agency_name": "Inmobiliaria Berengeno",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-berengeno-mar-del-plata/",
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_477098_3166763_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/img_477098_3166763_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_477098_4964680_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_477098_7922950_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_477098_4405856_3.jpg"
+        "https://static.tokkobroker.com/pictures/4686276_66259458081142051825298771161997050235679617949253889752447970418037316124680.jpg",
+        "https://static.tokkobroker.com/pictures/4686276_62267606643927786558222066014216901374819658311193020096023227786769370182977.jpg",
+        "https://static.tokkobroker.com/pictures/51348453044853345731492900839970135213245666568890355537573982300149066551840.jpg",
+        "https://static.tokkobroker.com/pictures/34472021485284254813361366380184518601690251724369330362461230963135626875291.jpg",
+        "https://static.tokkobroker.com/pictures/68234034546356715757862116737536793996825903286199430306647499002180512593267.jpg"
       ],
-      "first_seen_at": "2026-12-24T04:43:36.165909+00:00"
+      "first_seen_at": "2026-12-26T19:28:28.056553+00:00"
     },
     {
       "url": "https://www.duropropiedades.com.ar/inmueble-en-block-venta-mar-del-plata_448773_propiedad-inmobiliaria.html",
