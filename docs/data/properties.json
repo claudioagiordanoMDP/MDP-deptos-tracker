@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:27:24.386790+00:00",
+  "updated_at": "2026-12-26T10:25:08.325529+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 324,
-    "property_pages_checked": 4752,
-    "matches_found": 62
+    "agencies_responded": 320,
+    "property_pages_checked": 4669,
+    "matches_found": 61
   },
   "properties": [
     {
@@ -1391,29 +1391,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_477098_4405856_3.jpg"
       ],
       "first_seen_at": "2026-12-24T04:43:36.165909+00:00"
-    },
-    {
-      "url": "http://www.berengeno.com.ar/p/4686276-Departamento-en-Venta-en-Chauvin-RAWSON-2800",
-      "title": "Berengeno - Departamento en Venta en Chauvin - RAWSON 2800",
-      "property_type": "Departamento",
-      "price_usd": 160000,
-      "address": "RAWSON 2800",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 70,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Inmobiliaria Berengeno",
-      "agency_name": "Inmobiliaria Berengeno",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-berengeno-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/pictures/4686276_66259458081142051825298771161997050235679617949253889752447970418037316124680.jpg",
-        "https://static.tokkobroker.com/pictures/4686276_62267606643927786558222066014216901374819658311193020096023227786769370182977.jpg",
-        "https://static.tokkobroker.com/pictures/51348453044853345731492900839970135213245666568890355537573982300149066551840.jpg",
-        "https://static.tokkobroker.com/pictures/34472021485284254813361366380184518601690251724369330362461230963135626875291.jpg",
-        "https://static.tokkobroker.com/pictures/68234034546356715757862116737536793996825903286199430306647499002180512593267.jpg"
-      ],
-      "first_seen_at": "2026-12-25T22:29:49.012865+00:00"
     },
     {
       "url": "https://www.duropropiedades.com.ar/inmueble-en-block-venta-mar-del-plata_448773_propiedad-inmobiliaria.html",
