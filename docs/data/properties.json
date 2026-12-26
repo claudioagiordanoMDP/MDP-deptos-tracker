@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T06:36:25.893285+00:00",
+  "updated_at": "2026-12-26T07:45:08.633944+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,8 +36,8 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 320,
-    "property_pages_checked": 4671,
+    "agencies_responded": 325,
+    "property_pages_checked": 4759,
     "matches_found": 62
   },
   "properties": [
@@ -498,25 +498,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_476562_1348879_3.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_476562_5544386_3.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_476562_6662073_3.jpg"
-      ],
-      "first_seen_at": "2026-12-26T06:36:25.893285+00:00"
-    },
-    {
-      "url": "https://soriapropiedades.com.ar/s/ventas",
-      "title": "Soria  Propiedades",
-      "property_type": "Departamento",
-      "price_usd": 124900,
-      "address": "Argentina",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 110,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "SORIA PROPIEDADES",
-      "agency_name": "SORIA PROPIEDADES",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/soria-propiedades-mar-del-plata/",
-      "photos": [
-        "https://images.wasi.co/empresas/b20251218022953.png"
       ],
       "first_seen_at": "2026-12-26T06:36:25.893285+00:00"
     },
@@ -1043,6 +1024,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_470653_2053420_3.jpeg"
       ],
       "first_seen_at": "2026-12-23T16:38:39.836818+00:00"
+    },
+    {
+      "url": "http://www.oteizapropiedades.com/p/10488718-Departamento-en-Venta-en-Microcentro-Bolivar-al-2700",
+      "title": "Oteiza Propiedades - Departamento en Venta en Microcentro - Bolivar al 2700",
+      "property_type": "Departamento",
+      "price_usd": 145000,
+      "address": "Bolivar al 2700",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 92,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Oteiza Propiedades",
+      "agency_name": "Oteiza Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/oteiza-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/221254989_og.jpg",
+        "https://static.tokkobroker.com/pictures/10488718_106786004448437462259745028194489352588527690387399368870007247350062597100764.jpg",
+        "https://static.tokkobroker.com/pictures/10488718_22557356878118446253853157917132985801854720223214710802545642567633342783188.jpg",
+        "https://static.tokkobroker.com/pictures/10488718_87055996618205479864520545834248566540989325856468160842516103404005420178697.jpg",
+        "https://static.tokkobroker.com/pictures/10488718_62321132289522754142634987398650209046085608674150602861189389301272492181584.jpg"
+      ],
+      "first_seen_at": "2026-12-26T07:45:08.633944+00:00"
     },
     {
       "url": "https://www.vqlpropiedades.ar/p/8607840-Departamento-en-Venta-en-La-Perla",
