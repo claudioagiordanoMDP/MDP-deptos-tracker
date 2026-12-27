@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T00:34:36.232834+00:00",
+  "updated_at": "2026-12-27T01:47:20.505561+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -37,8 +37,8 @@
     "agencies_with_website": 427,
     "agencies_scanned": 427,
     "agencies_responded": 325,
-    "property_pages_checked": 4753,
-    "matches_found": 59
+    "property_pages_checked": 4769,
+    "matches_found": 58
   },
   "properties": [
     {
@@ -385,25 +385,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250167/medium/img_477010_8040104_3.jpg"
       ],
       "first_seen_at": "2026-12-26T22:24:21.054114+00:00"
-    },
-    {
-      "url": "https://soriapropiedades.com.ar/s/ventas",
-      "title": "Soria  Propiedades",
-      "property_type": "Departamento",
-      "price_usd": 124900,
-      "address": "Argentina",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 110,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "SORIA PROPIEDADES",
-      "agency_name": "SORIA PROPIEDADES",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/soria-propiedades-mar-del-plata/",
-      "photos": [
-        "https://images.wasi.co/empresas/b20251218022953.png"
-      ],
-      "first_seen_at": "2026-12-27T00:34:36.232834+00:00"
     },
     {
       "url": "https://barlettapropiedades.com/departamento-venta-mar-del-plata_474144_propiedad-inmobiliaria.html",
