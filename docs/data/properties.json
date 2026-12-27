@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:29:16.910556+00:00",
+  "updated_at": "2026-12-27T19:29:11.166350+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 310,
-    "property_pages_checked": 4592,
-    "matches_found": 60
+    "agencies_responded": 308,
+    "property_pages_checked": 4494,
+    "matches_found": 59
   },
   "properties": [
     {
@@ -201,29 +201,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250289/medium/img_477771_1976529_3.jpg"
       ],
       "first_seen_at": "2026-12-27T17:23:17.375459+00:00"
-    },
-    {
-      "url": "http://www.inmobiliariasuarez.net/p/10339706-Departamento-en-Venta-en-Plaza-Mitre-san-luis-al-2500",
-      "title": "Diego Suarez Inmobiliaria - Departamento en Venta en Plaza Mitre - san luis al 2500",
-      "property_type": "Departamento",
-      "price_usd": 118900,
-      "address": "san luis al 2500",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 85,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Diego Suarez inmobiliaria",
-      "agency_name": "Diego Suarez inmobiliaria",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/diego-suarez-inmobiliaria-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/166485154_og.jpg",
-        "https://static.tokkobroker.com/tfw_images/9465_Diego%20Suarez%20Inmobiliaria/PNG%20(1).png",
-        "https://static.tokkobroker.com/pictures/10339706_86154664128352757928303809549485556032636149037907338826575319728252035617866.jpg",
-        "https://static.tokkobroker.com/pictures/10339706_90988737655290830074175860973945503210220926958123136236808657336901691151841.jpg",
-        "https://static.tokkobroker.com/pictures/10339706_33292790688683981057938667437355673285296260997417025666624057508684542301445.jpg"
-      ],
-      "first_seen_at": "2026-12-27T07:45:13.315330+00:00"
     },
     {
       "url": "https://www.ademarocaranza.com/departamento-venta-chauvin_471704_propiedad-inmobiliaria.html",
@@ -479,6 +456,29 @@
       "first_seen_at": "2026-12-26T22:24:21.054114+00:00"
     },
     {
+      "url": "https://www.myfpropiedades.com/departamento-venta-plaza-colon_476079_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Plaza Colón",
+      "property_type": "Departamento",
+      "price_usd": 125000,
+      "address": "FALUCHO Y ARENALES, Plaza Colón",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 72,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "M y F Propiedades",
+      "agency_name": "M y F Propiedades",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/img_476079_9855052_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/img_476079_9855052_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/img_476079_1894231_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/img_476079_6386644_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/img_476079_2403805_3.jpg"
+      ],
+      "first_seen_at": "2026-12-27T19:29:11.166350+00:00"
+    },
+    {
       "url": "https://morillapropiedades.com/departamento-venta-mar-del-plata_477465_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Mar del Plata",
       "property_type": "Departamento",
@@ -579,7 +579,7 @@
       "bedrooms": 2,
       "garages": 1,
       "built_area_m2": 73,
-      "has_patio": false,
+      "has_patio": true,
       "apto_credito": true,
       "seller": "Barletta propiedades",
       "agency_name": "Barletta propiedades",
@@ -615,29 +615,6 @@
         "https://storage.googleapis.com/portales-prod-images/2257/property-images/2026/9/b0dfe3ce-1d9f-4386-a267-c34dd8c9f544_thumbnail.jpeg"
       ],
       "first_seen_at": "2026-12-27T15:24:30.109366+00:00"
-    },
-    {
-      "url": "https://www.laserviciosinmobiliarios.com.ar/departamento-venta-perla-norte_471716_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Perla Norte",
-      "property_type": "Departamento",
-      "price_usd": 130000,
-      "address": "Av. Patricio Peralta Ramos 1685, Perla Norte",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 105,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "L.A. Servicios Inmobiliarios",
-      "agency_name": "L.A. Servicios Inmobiliarios",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_8928034_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/img_471716_8928034_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_8593428_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_102445_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_4022095_3.jpg"
-      ],
-      "first_seen_at": "2026-12-27T06:37:44.284538+00:00"
     },
     {
       "url": "https://www.labattagliapropiedades.com.ar/departamento-venta-mar-del-plata_448405_propiedad-inmobiliaria.html",
