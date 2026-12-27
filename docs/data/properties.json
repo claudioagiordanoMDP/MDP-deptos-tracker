@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:35:36.964191+00:00",
+  "updated_at": "2026-12-27T06:37:44.284538+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 325,
-    "property_pages_checked": 4758,
-    "matches_found": 58
+    "agencies_responded": 301,
+    "property_pages_checked": 4393,
+    "matches_found": 55
   },
   "properties": [
     {
@@ -63,29 +63,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250323/medium/img_451841_3909058_2.jpeg"
       ],
       "first_seen_at": "2026-12-26T22:24:21.054114+00:00"
-    },
-    {
-      "url": "https://www.myfpropiedades.com/departamento-venta-mar-del-plata_366870_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Mar del Plata",
-      "property_type": "Departamento",
-      "price_usd": 100000,
-      "address": "LURO Y SANTA FE, Mar del Plata",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 115,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "M y F Propiedades",
-      "agency_name": "M y F Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/366870_3512550_IMG-20190.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/366870_3512550_IMG-20190.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/366870_6888380_IMG-20190.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/366870_174095_IMG-20190.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/366870_766794_IMG-20190.jpg"
-      ],
-      "first_seen_at": "2026-12-26T18:28:11.004022+00:00"
     },
     {
       "url": "https://www.pauloarroyopropiedades.com/departamento-venta-la-perla_462564_propiedad-inmobiliaria.html",
@@ -201,29 +178,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250355/medium/img_475155_3595733_3.jpg"
       ],
       "first_seen_at": "2026-12-26T22:24:21.054114+00:00"
-    },
-    {
-      "url": "http://www.inmobiliariasuarez.net/p/10339706-Departamento-en-Venta-en-Plaza-Mitre-san-luis-al-2500",
-      "title": "Diego Suarez Inmobiliaria - Departamento en Venta en Plaza Mitre - san luis al 2500",
-      "property_type": "Departamento",
-      "price_usd": 118900,
-      "address": "san luis al 2500",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 85,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Diego Suarez inmobiliaria",
-      "agency_name": "Diego Suarez inmobiliaria",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/diego-suarez-inmobiliaria-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/166485154_og.jpg",
-        "https://static.tokkobroker.com/tfw_images/9465_Diego%20Suarez%20Inmobiliaria/PNG%20(1).png",
-        "https://static.tokkobroker.com/pictures/10339706_86154664128352757928303809549485556032636149037907338826575319728252035617866.jpg",
-        "https://static.tokkobroker.com/pictures/10339706_90988737655290830074175860973945503210220926958123136236808657336901691151841.jpg",
-        "https://static.tokkobroker.com/pictures/10339706_33292790688683981057938667437355673285296260997417025666624057508684542301445.jpg"
-      ],
-      "first_seen_at": "2026-12-26T06:36:25.893285+00:00"
     },
     {
       "url": "https://www.appropiedades.com.ar/departamento-venta-mar-del-plata_444588_propiedad-inmobiliaria.html",
@@ -479,29 +433,6 @@
       "first_seen_at": "2026-12-26T22:24:21.054114+00:00"
     },
     {
-      "url": "https://www.myfpropiedades.com/departamento-venta-plaza-colon_476079_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Plaza Colón",
-      "property_type": "Departamento",
-      "price_usd": 125000,
-      "address": "FALUCHO Y ARENALES, Plaza Colón",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 72,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "M y F Propiedades",
-      "agency_name": "M y F Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/img_476079_9855052_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/img_476079_9855052_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/img_476079_1894231_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/img_476079_6386644_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/img_476079_2403805_3.jpg"
-      ],
-      "first_seen_at": "2026-12-25T17:29:05.438913+00:00"
-    },
-    {
       "url": "https://morillapropiedades.com/departamento-venta-mar-del-plata_477465_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Mar del Plata",
       "property_type": "Departamento",
@@ -516,9 +447,9 @@
       "agency_name": "Morilla Propiedades",
       "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/morilla-propiedades-mar-del-plata/",
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250390/medium/img_477465_zp_5.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250390/img_477465_zp_5.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250390/medium/img_477465_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250390/img_477465_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250390/medium/img_477465_zp_5.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250390/medium/img_477465_zp_1.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250390/medium/img_477465_zp_2.jpg"
       ],
@@ -594,27 +525,27 @@
       "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
     },
     {
-      "url": "https://www.dardopropiedades.com/propiedad/departamento-en-venta-de-4-dormitorios-en-barrio-9-de-julio/",
-      "title": "4 UNIDADES EN BLOCK en venta barrio 9 de Julio",
+      "url": "https://www.laserviciosinmobiliarios.com.ar/departamento-venta-perla-norte_471716_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Perla Norte",
       "property_type": "Departamento",
       "price_usd": 130000,
-      "address": "David Ortega 1545, Barrio 9 de Julio, Mar del Plata",
-      "bedrooms": 4,
+      "address": "Av. Patricio Peralta Ramos 1685, Perla Norte",
+      "bedrooms": 2,
       "garages": 1,
-      "built_area_m2": 164,
+      "built_area_m2": 105,
       "has_patio": false,
       "apto_credito": true,
-      "seller": "Dardo Propiedades",
-      "agency_name": "Dardo Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/dardo-propiedades-mar-del-plata/",
+      "seller": "L.A. Servicios Inmobiliarios",
+      "agency_name": "L.A. Servicios Inmobiliarios",
+      "agency_ficha_url": null,
       "photos": [
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2023/5/6b591745-bdb5-4c14-81d1-c100896efab7_wm.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/web-images/2023/5/fdef6de2-4515-4336-9816-e9a2ba6202c5.png",
-        "https://storage.googleapis.com/portales-prod-images/2257/users/3231/f2bf28b9-1bf9-4ed1-b8b3-66cc131e334d_thumbnail.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2026/11/59183ac6-ae27-4aaa-99c3-36184ab25942_thumbnail.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2026/9/b0dfe3ce-1d9f-4386-a267-c34dd8c9f544_thumbnail.jpeg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_8928034_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/img_471716_8928034_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_8593428_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_102445_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_4022095_3.jpg"
       ],
-      "first_seen_at": "2026-12-26T06:36:25.893285+00:00"
+      "first_seen_at": "2026-12-27T06:37:44.284538+00:00"
     },
     {
       "url": "https://www.labattagliapropiedades.com.ar/departamento-venta-mar-del-plata_448405_propiedad-inmobiliaria.html",
