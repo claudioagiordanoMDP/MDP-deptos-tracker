@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T01:47:20.505561+00:00",
+  "updated_at": "2026-12-27T02:38:45.104487+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
     "agencies_responded": 325,
-    "property_pages_checked": 4769,
+    "property_pages_checked": 4758,
     "matches_found": 58
   },
   "agencies": [
@@ -2286,7 +2286,7 @@
       "website": "https://mauromusso.com.ar/",
       "platform": "wordpress",
       "status": "ok",
-      "checked": 18,
+      "checked": 7,
       "matches": 0
     },
     {
