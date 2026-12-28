@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T18:37:47.901421+00:00",
+  "updated_at": "2026-12-28T19:40:15.093223+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 356,
-    "property_pages_checked": 5193,
-    "matches_found": 67
+    "agencies_responded": 326,
+    "property_pages_checked": 4762,
+    "matches_found": 64
   },
   "properties": [
     {
@@ -226,29 +226,6 @@
       "first_seen_at": "2026-12-26T22:24:21.054114+00:00"
     },
     {
-      "url": "http://www.arriolapropiedades.com.ar/p/8573622-Departamento-en-Venta-en-Guemes-Buenos-Aires--al-2900",
-      "title": "Arriola Propiedades - Departamento en Venta en Guemes - Buenos Aires  al 2900",
-      "property_type": "Departamento",
-      "price_usd": 119000,
-      "address": "Buenos Aires al 2900",
-      "bedrooms": 4,
-      "garages": 3,
-      "built_area_m2": 93,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Arriola Propiedades",
-      "agency_name": "Arriola Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/arriola-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/8573622_92406210598185760518101236201980764782629409921240394591622605178402279423349_og.jpg",
-        "https://static.tokkobroker.com/w_pics/8573622_92406210598185760518101236201980764782629409921240394591622605178402279423349.jpg",
-        "https://static.tokkobroker.com/w_pics/8573622_70464557860255083276727763417861726411617723654606870485778537331304888739846.jpg",
-        "https://static.tokkobroker.com/w_pics/8573622_5258458052324834617195264273283224761498273801345033763769753602644521522077.jpg",
-        "https://static.tokkobroker.com/w_pics/8573622_27543196894240410421166562658266779900946053148254786019949436578928806993229.jpg"
-      ],
-      "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
-    },
-    {
       "url": "https://www.cabrerapropiedades.com.ar/p/546018-Departamento-en-Venta-en-Remedios-De-Escalada-HIPOLITO--YRIGOYEN-6669-1º-B",
       "title": "Cabrera Propiedades - Departamento en Venta en Remedios De Escalada - HIPOLITO  YRIGOYEN 6669 1º B",
       "property_type": "Departamento",
@@ -270,29 +247,6 @@
         "https://static.tokkobroker.com/pictures/546018_18550718417122549454263992034244710869122813563655782665395656284739272748082.jpg"
       ],
       "first_seen_at": "2026-12-25T05:44:17.876690+00:00"
-    },
-    {
-      "url": "https://coggiopropiedades.com.ar/listing",
-      "title": "Buscar propiedades",
-      "property_type": "Departamento",
-      "price_usd": 120000,
-      "address": "Buscar propiedades",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 433,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Coggio Propiedades",
-      "agency_name": "Coggio Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/coggio-propiedades-mar-del-plata/",
-      "photos": [
-        "https://coggiopropiedades.com.ar/uploads/coggiopropiedades/images/thumbs/1787149112ok8hm-img-20250909-wa0017jpg.jpeg",
-        "https://coggiopropiedades.com.ar/uploads/coggiopropiedades/images/thumbs/1790000884jozrq-20210721-105659jpg.jpeg",
-        "https://coggiopropiedades.com.ar/uploads/coggiopropiedades/images/thumbs/1787666700nw00d-20260414-132529jpg.jpeg",
-        "https://coggiopropiedades.com.ar/uploads/coggiopropiedades/images/thumbs/1787661972nuhfs-20210721-105659jpg.jpeg",
-        "https://coggiopropiedades.com.ar/uploads/coggiopropiedades/images/thumbs/1787925239jkkkj-local-vtajpg.jpeg"
-      ],
-      "first_seen_at": "2026-12-28T18:37:47.901421+00:00"
     },
     {
       "url": "https://www.waltergenga.com/departamento-venta-macrocentro_476497_propiedad-inmobiliaria.html",
@@ -500,29 +454,6 @@
         "https://static.tokkobroker.com/pictures/12446031_56499834137598395704232521539685085738802733188940808826424202153424791980534.jpg"
       ],
       "first_seen_at": "2026-12-27T22:26:08.839589+00:00"
-    },
-    {
-      "url": "https://www.laserviciosinmobiliarios.com.ar/departamento-venta-perla-norte_471716_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Perla Norte",
-      "property_type": "Departamento",
-      "price_usd": 126500,
-      "address": "Av. Patricio Peralta Ramos 1685, Perla Norte",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 105,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "L.A. Servicios Inmobiliarios",
-      "agency_name": "L.A. Servicios Inmobiliarios",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_8928034_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/img_471716_8928034_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_8593428_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_102445_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_471716_4022095_3.jpg"
-      ],
-      "first_seen_at": "2026-12-28T08:53:12.997502+00:00"
     },
     {
       "url": "https://barlettapropiedades.com/departamento-venta-tribunales_477860_propiedad-inmobiliaria.html",
