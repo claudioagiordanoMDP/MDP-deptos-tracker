@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:40:01.240485+00:00",
+  "updated_at": "2026-12-28T16:41:01.610232+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -37,8 +37,8 @@
     "agencies_with_website": 427,
     "agencies_scanned": 427,
     "agencies_responded": 326,
-    "property_pages_checked": 4764,
-    "matches_found": 67
+    "property_pages_checked": 4763,
+    "matches_found": 66
   },
   "properties": [
     {
@@ -293,29 +293,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250364/medium/img_476497_555654_3.jpg"
       ],
       "first_seen_at": "2026-12-27T20:24:17.970183+00:00"
-    },
-    {
-      "url": "https://www.melinaacamporapropiedades.com/departamento-venta-centro_476562_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Centro",
-      "property_type": "Departamento",
-      "price_usd": 124900,
-      "address": "BROWN 2506, Centro",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 78,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "MELINA ACAMPORA PROPIEDADES",
-      "agency_name": "MELINA ACAMPORA PROPIEDADES",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/melina-acampora-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_476562_6930439_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/img_476562_6930439_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_476562_1348879_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_476562_5544386_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_476562_6662073_3.jpg"
-      ],
-      "first_seen_at": "2026-12-28T08:53:12.997502+00:00"
     },
     {
       "url": "https://www.manzoinmobiliaria.com/departamento-venta-aca_476532_propiedad-inmobiliaria.html",
