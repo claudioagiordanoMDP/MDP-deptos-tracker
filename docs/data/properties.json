@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:45:33.307975+00:00",
+  "updated_at": "2026-12-28T15:40:01.240485+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 327,
-    "property_pages_checked": 4782,
-    "matches_found": 68
+    "agencies_responded": 326,
+    "property_pages_checked": 4764,
+    "matches_found": 67
   },
   "properties": [
     {
@@ -525,27 +525,27 @@
       "first_seen_at": "2026-12-28T08:53:12.997502+00:00"
     },
     {
-      "url": "https://barlettapropiedades.com/departamento-venta-centro_477789_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Centro",
+      "url": "https://barlettapropiedades.com/departamento-venta-tribunales_477860_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Tribunales",
       "property_type": "Departamento",
       "price_usd": 130000,
-      "address": "ENTRE RIOS 1759, Centro",
+      "address": "Buenos Aires 2365, Tribunales",
       "bedrooms": 2,
       "garages": 1,
-      "built_area_m2": 70,
+      "built_area_m2": 71,
       "has_patio": false,
       "apto_credito": true,
       "seller": "Barletta propiedades",
       "agency_name": "Barletta propiedades",
       "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_477789_141265_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477789_141265_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477789_7354540_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477789_3053221_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477789_9081465_3.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_477860_8670762_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477860_8670762_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477860_9615128_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477860_6816817_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477860_2055458_3.jpg"
       ],
-      "first_seen_at": "2026-12-27T07:45:13.315330+00:00"
+      "first_seen_at": "2026-12-28T15:40:01.240485+00:00"
     },
     {
       "url": "https://barlettapropiedades.com/departamento-venta-plaza-colon_477573_propiedad-inmobiliaria.html",
@@ -1228,29 +1228,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250091/medium/img_476461_6920079_3.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250091/medium/img_476461_193913_3.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250091/medium/img_476461_304314_3.jpg"
-      ],
-      "first_seen_at": "2026-12-28T08:53:12.997502+00:00"
-    },
-    {
-      "url": "https://www.inmobiliariacrespo.com/departamento-venta-centro_477085_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Centro",
-      "property_type": "Departamento",
-      "price_usd": 149900,
-      "address": "San Martin 2900, Centro",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 82,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Inmobiliaria Crespo",
-      "agency_name": "Inmobiliaria Crespo",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-crespo-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250130/medium/img_477085_4425252_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250130/img_477085_4425252_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250130/medium/img_477085_1355933_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250130/medium/img_477085_207581_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250130/medium/img_477085_300791_3.jpg"
       ],
       "first_seen_at": "2026-12-28T08:53:12.997502+00:00"
     },
