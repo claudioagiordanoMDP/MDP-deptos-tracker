@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:39:28.857655+00:00",
+  "updated_at": "2026-12-29T19:41:41.754146+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 324,
-    "property_pages_checked": 4730,
-    "matches_found": 58
+    "agencies_responded": 325,
+    "property_pages_checked": 4748,
+    "matches_found": 57
   },
   "properties": [
     {
@@ -133,29 +133,6 @@
       "first_seen_at": "2026-12-29T09:43:36.918008+00:00"
     },
     {
-      "url": "https://www.melinaacamporapropiedades.com/departamento-venta-plaza-mitre_477768_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Plaza Mitre",
-      "property_type": "Departamento",
-      "price_usd": 115900,
-      "address": "FALUCHO 2593, Plaza Mitre",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 139,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "MELINA ACAMPORA PROPIEDADES",
-      "agency_name": "MELINA ACAMPORA PROPIEDADES",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/melina-acampora-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_477768_7047896_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/img_477768_7047896_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_477768_4122388_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_477768_5556538_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_477768_2153455_3.jpg"
-      ],
-      "first_seen_at": "2026-12-29T07:03:35.272816+00:00"
-    },
-    {
       "url": "https://www.magarzopropiedades.com.ar/venta/mar-del-plata",
       "title": "Propiedades en venta en Mar del Plata, Buenos Aires",
       "property_type": "Departamento",
@@ -177,6 +154,29 @@
         "https://img.inmomind.com.ar/propiedades/1123/card_9df65a20-d944-4cc3-9e03-f429a5e47ded.jpg"
       ],
       "first_seen_at": "2026-12-28T21:29:35.216570+00:00"
+    },
+    {
+      "url": "https://www.reyesestudioinmobiliario.com/departamento-venta-plaza-mitre_477747_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Plaza Mitre",
+      "property_type": "Departamento",
+      "price_usd": 115900,
+      "address": "Falucho 2593, Plaza Mitre",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 82,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Reyes Estudio Inmobiliario",
+      "agency_name": "Reyes Estudio Inmobiliario",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_477747_9340284_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/img_477747_9340284_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_477747_1974434_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_477747_7524340_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_477747_930485_3.jpg"
+      ],
+      "first_seen_at": "2026-12-29T19:41:41.754146+00:00"
     },
     {
       "url": "http://www.inmobiliariasuarez.net/p/10339706-Departamento-en-Venta-en-Plaza-Mitre-san-luis-al-2500",
@@ -631,29 +631,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250266/medium/img_473143_6593605_3.jpg"
       ],
       "first_seen_at": "2026-12-26T22:24:21.054114+00:00"
-    },
-    {
-      "url": "https://www.reyesestudioinmobiliario.com/departamento-venta-macrocentro_475949_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Macrocentro",
-      "property_type": "Departamento",
-      "price_usd": 139900,
-      "address": "Moreno 2152, Macrocentro",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 91,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Reyes Estudio Inmobiliario",
-      "agency_name": "Reyes Estudio Inmobiliario",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_475949_1802478_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/img_475949_1802478_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_475949_9205879_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_475949_5151180_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_475949_9903939_3.jpg"
-      ],
-      "first_seen_at": "2026-12-28T08:53:12.997502+00:00"
     },
     {
       "url": "https://inmobiliariagroppo.com.ar/departamento-venta-plaza-colon_475817_propiedad-inmobiliaria.html",
