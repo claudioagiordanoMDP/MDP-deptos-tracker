@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T05:43:33.100622+00:00",
+  "updated_at": "2026-12-29T07:03:35.272816+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 310,
-    "property_pages_checked": 4590,
-    "matches_found": 55
+    "agencies_responded": 326,
+    "property_pages_checked": 4762,
+    "matches_found": 56
   },
   "properties": [
     {
@@ -178,6 +178,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250355/medium/img_475155_3595733_3.jpg"
       ],
       "first_seen_at": "2026-12-28T21:29:35.216570+00:00"
+    },
+    {
+      "url": "https://www.melinaacamporapropiedades.com/departamento-venta-plaza-mitre_477768_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Plaza Mitre",
+      "property_type": "Departamento",
+      "price_usd": 115900,
+      "address": "FALUCHO 2593, Plaza Mitre",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 139,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "MELINA ACAMPORA PROPIEDADES",
+      "agency_name": "MELINA ACAMPORA PROPIEDADES",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/melina-acampora-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_477768_7047896_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/img_477768_7047896_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_477768_4122388_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_477768_5556538_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_477768_2153455_3.jpg"
+      ],
+      "first_seen_at": "2026-12-29T07:03:35.272816+00:00"
     },
     {
       "url": "https://www.magarzopropiedades.com.ar/venta/mar-del-plata",
