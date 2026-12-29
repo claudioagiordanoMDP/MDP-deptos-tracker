@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:40:33.174310+00:00",
+  "updated_at": "2026-12-29T15:39:35.878365+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 309,
-    "property_pages_checked": 4571,
-    "matches_found": 60
+    "agencies_responded": 321,
+    "property_pages_checked": 4715,
+    "matches_found": 58
   },
   "properties": [
     {
@@ -407,29 +407,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477860_2055458_3.jpg"
       ],
       "first_seen_at": "2026-12-28T15:40:01.240485+00:00"
-    },
-    {
-      "url": "https://barlettapropiedades.com/departamento-venta-plaza-colon_477573_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Plaza Colón",
-      "property_type": "Departamento",
-      "price_usd": 130000,
-      "address": "buenos aires 2365, Plaza Colón",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 73,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Barletta propiedades",
-      "agency_name": "Barletta propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_477573_7206315_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477573_7206315_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477573_9759068_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477573_8701762_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477573_8345682_3.jpg"
-      ],
-      "first_seen_at": "2026-12-20T00:30:19.052085+00:00"
     },
     {
       "url": "https://www.dardopropiedades.com/propiedad/departamento-en-venta-de-4-dormitorios-en-barrio-9-de-julio/",
@@ -1318,29 +1295,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_477098_4405856_3.jpg"
       ],
       "first_seen_at": "2026-12-29T09:43:36.918008+00:00"
-    },
-    {
-      "url": "http://www.berengeno.com.ar/p/4686276-Departamento-en-Venta-en-Chauvin-RAWSON-2800",
-      "title": "Berengeno - Departamento en Venta en Chauvin - RAWSON 2800",
-      "property_type": "Departamento",
-      "price_usd": 160000,
-      "address": "RAWSON 2800",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 70,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Inmobiliaria Berengeno",
-      "agency_name": "Inmobiliaria Berengeno",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-berengeno-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/pictures/4686276_66259458081142051825298771161997050235679617949253889752447970418037316124680.jpg",
-        "https://static.tokkobroker.com/pictures/4686276_62267606643927786558222066014216901374819658311193020096023227786769370182977.jpg",
-        "https://static.tokkobroker.com/pictures/51348453044853345731492900839970135213245666568890355537573982300149066551840.jpg",
-        "https://static.tokkobroker.com/pictures/34472021485284254813361366380184518601690251724369330362461230963135626875291.jpg",
-        "https://static.tokkobroker.com/pictures/68234034546356715757862116737536793996825903286199430306647499002180512593267.jpg"
-      ],
-      "first_seen_at": "2026-12-29T14:40:33.174310+00:00"
     },
     {
       "url": "https://monteagudopropiedades.com.ar/quinta-venta-mar-del-plata_465211_propiedad-inmobiliaria.html",
