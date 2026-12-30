@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:37:21.031592+00:00",
+  "updated_at": "2026-12-30T17:34:35.482549+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,8 +36,8 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 324,
-    "property_pages_checked": 4739,
+    "agencies_responded": 326,
+    "property_pages_checked": 4759,
     "matches_found": 61
   },
   "properties": [
@@ -385,29 +385,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250167/medium/img_477010_8040104_3.jpg"
       ],
       "first_seen_at": "2026-12-30T10:38:25.029680+00:00"
-    },
-    {
-      "url": "https://barlettapropiedades.com/departamento-venta-mar-del-plata_474302_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Mar del Plata",
-      "property_type": "Departamento",
-      "price_usd": 125000,
-      "address": "salta 1599, Mar del Plata",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 175,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Barletta propiedades",
-      "agency_name": "Barletta propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_474302_zp_0.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474302_zp_0.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474302_zp_1.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474302_zp_2.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474302_zp_3.jpg"
-      ],
-      "first_seen_at": "2026-12-30T16:37:21.031592+00:00"
     },
     {
       "url": "https://www.barraganpropiedades.com.ar/departamento-venta-la-perla_473465_propiedad-inmobiliaria.html",
@@ -1208,6 +1185,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250251/medium/img_460527_5253757_3.jpg"
       ],
       "first_seen_at": "2026-12-26T22:24:21.054114+00:00"
+    },
+    {
+      "url": "https://barlettapropiedades.com/departamento-venta-mar-del-plata_474265_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Mar del Plata",
+      "property_type": "Departamento",
+      "price_usd": 150000,
+      "address": "Diagonal Alberdi 2338, Mar del Plata",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 75,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Barletta propiedades",
+      "agency_name": "Barletta propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_474265_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474265_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474265_zp_2.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474265_zp_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474265_zp_6.jpg"
+      ],
+      "first_seen_at": "2026-12-30T17:34:35.482549+00:00"
     },
     {
       "url": "https://www.walterburga.com.ar/inmueble-en-block-venta-macrocentro_469078_propiedad-inmobiliaria.html",
