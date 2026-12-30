@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:50:20.625193+00:00",
+  "updated_at": "2026-12-30T14:43:21.400219+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 325,
-    "property_pages_checked": 4746,
-    "matches_found": 61
+    "agencies_responded": 320,
+    "property_pages_checked": 4659,
+    "matches_found": 62
   },
   "properties": [
     {
@@ -272,6 +272,29 @@
       "first_seen_at": "2026-12-29T09:43:36.918008+00:00"
     },
     {
+      "url": "https://www.jepintospropiedades.com.ar/departamento-venta-centro_477749_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Centro",
+      "property_type": "Departamento",
+      "price_usd": 119000,
+      "address": "RIVADAVIA 2300, Centro",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 79,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "J. E. Pintos Propiedades",
+      "agency_name": "J. E. Pintos Propiedades",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250330/medium/img_477749_5225526_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250330/img_477749_5225526_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250330/medium/img_477749_3335071_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250330/medium/img_477749_997067_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250330/medium/img_477749_8944847_3.jpg"
+      ],
+      "first_seen_at": "2026-12-30T14:43:21.400219+00:00"
+    },
+    {
       "url": "https://www.fulquetpropiedades.com.ar/departamento-venta-plaza-colon_473726_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Plaza Colón",
       "property_type": "Departamento",
@@ -502,6 +525,29 @@
       "first_seen_at": "2026-12-30T13:50:20.625193+00:00"
     },
     {
+      "url": "https://barlettapropiedades.com/departamento-venta-tribunales_477860_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Tribunales",
+      "property_type": "Departamento",
+      "price_usd": 130000,
+      "address": "Buenos Aires 2365, Tribunales",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 71,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Barletta propiedades",
+      "agency_name": "Barletta propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_477860_8670762_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477860_8670762_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477860_9615128_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477860_6816817_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477860_2055458_3.jpg"
+      ],
+      "first_seen_at": "2026-12-30T14:43:21.400219+00:00"
+    },
+    {
       "url": "https://www.dardopropiedades.com/propiedad/departamento-en-venta-de-4-dormitorios-en-barrio-9-de-julio/",
       "title": "4 UNIDADES EN BLOCK en venta barrio 9 de Julio",
       "property_type": "Departamento",
@@ -702,29 +748,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250202/medium/img_472998_1598025_3.jpg"
       ],
       "first_seen_at": "2026-12-29T09:43:36.918008+00:00"
-    },
-    {
-      "url": "https://www.dantepropiedades.com/departamento-venta-la-perla_477673_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en La Perla",
-      "property_type": "Departamento",
-      "price_usd": 138800,
-      "address": "España 1050, La Perla",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 77,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Inmobiliaria Dante",
-      "agency_name": "Inmobiliaria Dante",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-dante-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_477673_9539375_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/img_477673_9539375_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_477673_3426189_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_477673_4209637_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_477673_1678592_3.jpg"
-      ],
-      "first_seen_at": "2026-12-30T01:53:04.406001+00:00"
     },
     {
       "url": "https://www.labattagliapropiedades.com.ar/departamento-venta-mar-del-plata_445491_propiedad-inmobiliaria.html",
