@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:50:47.048705+00:00",
+  "updated_at": "2026-12-30T07:57:58.380784+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -38,7 +38,7 @@
     "agencies_scanned": 427,
     "agencies_responded": 325,
     "property_pages_checked": 4748,
-    "matches_found": 62
+    "matches_found": 63
   },
   "properties": [
     {
@@ -842,6 +842,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250266/medium/img_473143_6593605_3.jpg"
       ],
       "first_seen_at": "2026-12-26T22:24:21.054114+00:00"
+    },
+    {
+      "url": "https://inmobiliariagroppo.com.ar/departamento-venta-plaza-colon_459146_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Plaza Colón",
+      "property_type": "Departamento",
+      "price_usd": 140000,
+      "address": "Arenales 2100, Plaza Colón",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 73,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Groppo Diego",
+      "agency_name": "Groppo Diego",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_459146_5893013_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/img_459146_5893013_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_459146_6918742_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_459146_4683487_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/img_459146_3887883_4.jpg"
+      ],
+      "first_seen_at": "2026-12-30T07:57:58.380784+00:00"
     },
     {
       "url": "https://www.patriciaoppezzipropiedades.com/departamento-venta-la-perla_475725_propiedad-inmobiliaria.html",
