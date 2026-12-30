@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:40:14.458328+00:00",
+  "updated_at": "2026-12-30T16:37:21.031592+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 301,
-    "property_pages_checked": 4511,
-    "matches_found": 62
+    "agencies_responded": 324,
+    "property_pages_checked": 4739,
+    "matches_found": 61
   },
   "properties": [
     {
@@ -387,6 +387,29 @@
       "first_seen_at": "2026-12-30T10:38:25.029680+00:00"
     },
     {
+      "url": "https://barlettapropiedades.com/departamento-venta-mar-del-plata_474302_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Mar del Plata",
+      "property_type": "Departamento",
+      "price_usd": 125000,
+      "address": "salta 1599, Mar del Plata",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 175,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Barletta propiedades",
+      "agency_name": "Barletta propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_474302_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474302_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474302_zp_1.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474302_zp_2.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474302_zp_3.jpg"
+      ],
+      "first_seen_at": "2026-12-30T16:37:21.031592+00:00"
+    },
+    {
       "url": "https://www.barraganpropiedades.com.ar/departamento-venta-la-perla_473465_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en La Perla",
       "property_type": "Departamento",
@@ -500,52 +523,6 @@
         "https://static.tokkobroker.com/pictures/12446031_56499834137598395704232521539685085738802733188940808826424202153424791980534.jpg"
       ],
       "first_seen_at": "2026-12-30T12:39:41.273496+00:00"
-    },
-    {
-      "url": "https://barlettapropiedades.com/departamento-venta-plaza-colon_477573_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Plaza Colón",
-      "property_type": "Departamento",
-      "price_usd": 130000,
-      "address": "buenos aires 2365, Plaza Colón",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 73,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Barletta propiedades",
-      "agency_name": "Barletta propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_477573_7206315_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477573_7206315_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477573_9759068_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477573_8701762_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477573_8345682_3.jpg"
-      ],
-      "first_seen_at": "2026-12-30T13:50:20.625193+00:00"
-    },
-    {
-      "url": "https://barlettapropiedades.com/departamento-venta-tribunales_477860_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Tribunales",
-      "property_type": "Departamento",
-      "price_usd": 130000,
-      "address": "Buenos Aires 2365, Tribunales",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 71,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Barletta propiedades",
-      "agency_name": "Barletta propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_477860_8670762_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477860_8670762_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477860_9615128_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477860_6816817_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_477860_2055458_3.jpg"
-      ],
-      "first_seen_at": "2026-12-30T14:43:21.400219+00:00"
     },
     {
       "url": "https://www.dardopropiedades.com/propiedad/departamento-en-venta-de-4-dormitorios-en-barrio-9-de-julio/",
