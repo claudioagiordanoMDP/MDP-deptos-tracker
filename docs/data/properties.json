@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:43:21.400219+00:00",
+  "updated_at": "2026-12-30T15:40:14.458328+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,8 +36,8 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 320,
-    "property_pages_checked": 4659,
+    "agencies_responded": 301,
+    "property_pages_checked": 4511,
     "matches_found": 62
   },
   "properties": [
@@ -272,6 +272,29 @@
       "first_seen_at": "2026-12-29T09:43:36.918008+00:00"
     },
     {
+      "url": "https://www.cabrerapropiedades.com.ar/p/546018-Departamento-en-Venta-en-Remedios-De-Escalada-HIPOLITO--YRIGOYEN-6669-1º-B",
+      "title": "Cabrera Propiedades - Departamento en Venta en Remedios De Escalada - HIPOLITO  YRIGOYEN 6669 1º B",
+      "property_type": "Departamento",
+      "price_usd": 119000,
+      "address": "HIPOLITO YRIGOYEN 6669 1º B",
+      "bedrooms": 4,
+      "garages": 3,
+      "built_area_m2": 102,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Cabrera Propiedades",
+      "agency_name": "Cabrera Propiedades",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/546018_67624226452917467101312569767952557607643586659126941164794648405139479369784_og.jpg",
+        "https://static.tokkobroker.com/pictures/546018_67624226452917467101312569767952557607643586659126941164794648405139479369784.jpg",
+        "https://static.tokkobroker.com/pictures/546018_45320540376329105608915196732677358850107307700987934869034573271951777273232.jpg",
+        "https://static.tokkobroker.com/pictures/546018_60245717937765583369643212859062846317715022151772499324084864501197692748951.jpg",
+        "https://static.tokkobroker.com/pictures/546018_18550718417122549454263992034244710869122813563655782665395656284739272748082.jpg"
+      ],
+      "first_seen_at": "2026-12-30T15:40:14.458328+00:00"
+    },
+    {
       "url": "https://www.jepintospropiedades.com.ar/departamento-venta-centro_477749_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Centro",
       "property_type": "Departamento",
@@ -362,29 +385,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250167/medium/img_477010_8040104_3.jpg"
       ],
       "first_seen_at": "2026-12-30T10:38:25.029680+00:00"
-    },
-    {
-      "url": "https://barlettapropiedades.com/departamento-venta-mar-del-plata_474144_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Mar del Plata",
-      "property_type": "Departamento",
-      "price_usd": 125000,
-      "address": "bolivar 2428, Mar del Plata",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 88,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Barletta propiedades",
-      "agency_name": "Barletta propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_474144_zp_0.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474144_zp_0.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474144_zp_1.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474144_zp_2.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474144_zp_3.jpg"
-      ],
-      "first_seen_at": "2026-12-23T15:39:03.529169+00:00"
     },
     {
       "url": "https://www.barraganpropiedades.com.ar/departamento-venta-la-perla_473465_propiedad-inmobiliaria.html",
