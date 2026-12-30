@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:34:35.482549+00:00",
+  "updated_at": "2026-12-30T18:37:24.981025+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -37,8 +37,8 @@
     "agencies_with_website": 427,
     "agencies_scanned": 427,
     "agencies_responded": 326,
-    "property_pages_checked": 4759,
-    "matches_found": 61
+    "property_pages_checked": 4758,
+    "matches_found": 60
   },
   "properties": [
     {
@@ -387,6 +387,29 @@
       "first_seen_at": "2026-12-30T10:38:25.029680+00:00"
     },
     {
+      "url": "https://barlettapropiedades.com/departamento-venta-mar-del-plata_474144_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Mar del Plata",
+      "property_type": "Departamento",
+      "price_usd": 125000,
+      "address": "bolivar 2428, Mar del Plata",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 88,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Barletta propiedades",
+      "agency_name": "Barletta propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_474144_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474144_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474144_zp_1.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474144_zp_2.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474144_zp_3.jpg"
+      ],
+      "first_seen_at": "2026-12-30T18:37:24.981025+00:00"
+    },
+    {
       "url": "https://www.barraganpropiedades.com.ar/departamento-venta-la-perla_473465_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en La Perla",
       "property_type": "Departamento",
@@ -500,29 +523,6 @@
         "https://static.tokkobroker.com/pictures/12446031_56499834137598395704232521539685085738802733188940808826424202153424791980534.jpg"
       ],
       "first_seen_at": "2026-12-30T12:39:41.273496+00:00"
-    },
-    {
-      "url": "https://www.dardopropiedades.com/propiedad/departamento-en-venta-de-4-dormitorios-en-barrio-9-de-julio/",
-      "title": "4 UNIDADES EN BLOCK en venta barrio 9 de Julio",
-      "property_type": "Departamento",
-      "price_usd": 130000,
-      "address": "David Ortega 1545, Barrio 9 de Julio, Mar del Plata",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 164,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Dardo Propiedades",
-      "agency_name": "Dardo Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/dardo-propiedades-mar-del-plata/",
-      "photos": [
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2023/5/6b591745-bdb5-4c14-81d1-c100896efab7_wm.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/web-images/2023/5/fdef6de2-4515-4336-9816-e9a2ba6202c5.png",
-        "https://storage.googleapis.com/portales-prod-images/2257/users/3231/f2bf28b9-1bf9-4ed1-b8b3-66cc131e334d_thumbnail.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2026/11/59183ac6-ae27-4aaa-99c3-36184ab25942_thumbnail.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2026/9/b0dfe3ce-1d9f-4386-a267-c34dd8c9f544_thumbnail.jpeg"
-      ],
-      "first_seen_at": "2026-12-29T12:44:29.697270+00:00"
     },
     {
       "url": "https://www.labattagliapropiedades.com.ar/departamento-venta-mar-del-plata_448405_propiedad-inmobiliaria.html",
@@ -1185,29 +1185,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250251/medium/img_460527_5253757_3.jpg"
       ],
       "first_seen_at": "2026-12-26T22:24:21.054114+00:00"
-    },
-    {
-      "url": "https://barlettapropiedades.com/departamento-venta-mar-del-plata_474265_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en Mar del Plata",
-      "property_type": "Departamento",
-      "price_usd": 150000,
-      "address": "Diagonal Alberdi 2338, Mar del Plata",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 75,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "Barletta propiedades",
-      "agency_name": "Barletta propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_474265_zp_0.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474265_zp_0.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474265_zp_2.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474265_zp_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474265_zp_6.jpg"
-      ],
-      "first_seen_at": "2026-12-30T17:34:35.482549+00:00"
     },
     {
       "url": "https://www.walterburga.com.ar/inmueble-en-block-venta-macrocentro_469078_propiedad-inmobiliaria.html",
