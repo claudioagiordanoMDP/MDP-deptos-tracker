@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:26:05.586157+00:00",
+  "updated_at": "2026-12-30T00:37:02.359620+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 313,
-    "property_pages_checked": 4543,
-    "matches_found": 60
+    "agencies_responded": 334,
+    "property_pages_checked": 4798,
+    "matches_found": 64
   },
   "properties": [
     {
@@ -341,6 +341,29 @@
       "first_seen_at": "2026-12-29T09:43:36.918008+00:00"
     },
     {
+      "url": "https://coggiopropiedades.com.ar/listing",
+      "title": "Buscar propiedades",
+      "property_type": "Departamento",
+      "price_usd": 120000,
+      "address": "Buscar propiedades",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 433,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Coggio Propiedades",
+      "agency_name": "Coggio Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/coggio-propiedades-mar-del-plata/",
+      "photos": [
+        "https://coggiopropiedades.com.ar/uploads/coggiopropiedades/images/thumbs/1787149112ok8hm-img-20250909-wa0017jpg.jpeg",
+        "https://coggiopropiedades.com.ar/uploads/coggiopropiedades/images/thumbs/1790000884jozrq-20210721-105659jpg.jpeg",
+        "https://coggiopropiedades.com.ar/uploads/coggiopropiedades/images/thumbs/1787666700nw00d-20260414-132529jpg.jpeg",
+        "https://coggiopropiedades.com.ar/uploads/coggiopropiedades/images/thumbs/1787661972nuhfs-20210721-105659jpg.jpeg",
+        "https://coggiopropiedades.com.ar/uploads/coggiopropiedades/images/thumbs/1787925239jkkkj-local-vtajpg.jpeg"
+      ],
+      "first_seen_at": "2026-12-30T00:37:02.359620+00:00"
+    },
+    {
       "url": "https://www.solovioffpropiedades.com/departamento-venta-mar-del-plata_448623_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Mar del Plata",
       "property_type": "Departamento",
@@ -592,6 +615,29 @@
         "https://storage.googleapis.com/portales-prod-images/2257/property-images/2026/9/b0dfe3ce-1d9f-4386-a267-c34dd8c9f544_thumbnail.jpeg"
       ],
       "first_seen_at": "2026-12-29T12:44:29.697270+00:00"
+    },
+    {
+      "url": "https://inmueblesmardelplata.com.ar/ad/departamento-3-amb-con-dependencia-y-cochera-al-frente-con-balcon-corrido-y-vista-lateral-al-mar-zona-punta-iglesia",
+      "title": "DEPARTAMENTO 3 AMB CON DEPENDENCIA Y COCHERA, AL FRENTE CON BALCON CORRIDO Y VISTA LATERAL AL MAR - ZONA: PUNTA IGLESIA",
+      "property_type": "Departamento",
+      "price_usd": 130000,
+      "address": "DEPARTAMENTO 3 AMB CON DEPENDENCIA Y COCHERA, AL FRENTE CON BALCON CORRIDO Y VISTA LATERAL AL MAR - ZONA: PUNT",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 73,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Javier Mozo - Bienes Raíces",
+      "agency_name": "Javier Mozo - Bienes Raíces",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/javier-mozo-bienes-raices-mar-del-plata/",
+      "photos": [
+        "https://inmueblesmardelplata.com.ar/uploads/inmueblesmardelplata/images/1787357555ss3cg-c58998d1-064c-4730-86a6-dee8f0500778jpg.jpeg",
+        "https://inmueblesmardelplata.com.ar/uploads/inmueblesmardelplata/images/1787357555m3epk-853ee540-47cd-4940-9777-0224fe3be586jpg.jpeg",
+        "https://inmueblesmardelplata.com.ar/uploads/inmueblesmardelplata/images/1787357555nfio7-e027eebc-a04f-45f3-b32c-973501887882jpg.jpeg",
+        "https://inmueblesmardelplata.com.ar/uploads/inmueblesmardelplata/images/1787357555ajjch-6ce5899d-7001-4baf-99c3-e82bb29e4e79jpg.jpeg",
+        "https://inmueblesmardelplata.com.ar/uploads/inmueblesmardelplata/images/1787357555s7ogi-a11406dd-273b-48b0-900f-1670f715cdefjpg.jpeg"
+      ],
+      "first_seen_at": "2026-12-30T00:37:02.359620+00:00"
     },
     {
       "url": "https://www.labattagliapropiedades.com.ar/departamento-venta-mar-del-plata_448405_propiedad-inmobiliaria.html",
@@ -959,6 +1005,29 @@
       "first_seen_at": "2026-12-26T22:24:21.054114+00:00"
     },
     {
+      "url": "https://mitrepropiedades.com/ad/gran-oportunidad-apto-credito-chauvin-departamento-4-ambientes-sobre-vereda-de-sol-con-cochera-fija-cubierta",
+      "title": "GRAN OPORTUNIDAD!! APTO CREDITO - CHAUVIN - DEPARTAMENTO 4 AMBIENTES SOBRE VEREDA DE SOL. CON COCHERA FIJA, CUBIERTA.",
+      "property_type": "Departamento",
+      "price_usd": 145000,
+      "address": "GRAN OPORTUNIDAD!! APTO CREDITO - CHAUVIN - DEPARTAMENTO 4 AMBIENTES SOBRE VEREDA DE SOL. CON COCHERA FIJA, CU",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 70,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Mitre Propiedades",
+      "agency_name": "Mitre Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/mitre-propiedades-mar-del-plata/",
+      "photos": [
+        "https://mitrepropiedades.com/uploads/mitrepropiedades/images/thumbs/1756315261ca8wz-5jpg.jpeg",
+        "https://mitrepropiedades.com/uploads/mitrepropiedades/images/1756315261ca8wz-5jpg.jpeg",
+        "https://mitrepropiedades.com/uploads/mitrepropiedades/images/1756315254ejiiz-4jpg.jpeg",
+        "https://mitrepropiedades.com/uploads/mitrepropiedades/images/1756315266erzq9-71a46c0c-4a1b-4bed-9a1c-8fb610a2092djpg.jpeg",
+        "https://mitrepropiedades.com/uploads/mitrepropiedades/images/1756315253e94ty-1ajpg.jpeg"
+      ],
+      "first_seen_at": "2026-12-30T00:37:02.359620+00:00"
+    },
+    {
       "url": "https://monteagudopropiedades.com.ar/inmueble-en-block-venta-don-bosco_475537_propiedad-inmobiliaria.html",
       "title": "Inmueble en block en Venta en Don Bosco",
       "property_type": "Departamento",
@@ -982,27 +1051,27 @@
       "first_seen_at": "2026-12-28T21:29:35.216570+00:00"
     },
     {
-      "url": "http://www.oteizapropiedades.com/p/10488718-Departamento-en-Venta-en-Microcentro-Bolivar-al-2700",
-      "title": "Oteiza Propiedades - Departamento en Venta en Microcentro - Bolivar al 2700",
+      "url": "https://www.vqlpropiedades.ar/p/8607840-Departamento-en-Venta-en-La-Perla",
+      "title": "VQL Real Estate - Departamento en Venta en La Perla - La Perla",
       "property_type": "Departamento",
       "price_usd": 145000,
-      "address": "Bolivar al 2700",
+      "address": "La Perla",
       "bedrooms": 4,
-      "garages": 2,
-      "built_area_m2": 92,
+      "garages": 1,
+      "built_area_m2": 76,
       "has_patio": false,
       "apto_credito": true,
-      "seller": "Oteiza Propiedades",
-      "agency_name": "Oteiza Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/oteiza-propiedades-mar-del-plata/",
+      "seller": "VQL Vaquel Bazán",
+      "agency_name": "VQL Vaquel Bazán",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vql-vaquel-bazan-mar-del-plata/",
       "photos": [
-        "https://static.tokkobroker.com/sm_pics/221254989_og.jpg",
-        "https://static.tokkobroker.com/pictures/10488718_106786004448437462259745028194489352588527690387399368870007247350062597100764.jpg",
-        "https://static.tokkobroker.com/pictures/10488718_22557356878118446253853157917132985801854720223214710802545642567633342783188.jpg",
-        "https://static.tokkobroker.com/pictures/10488718_87055996618205479864520545834248566540989325856468160842516103404005420178697.jpg",
-        "https://static.tokkobroker.com/pictures/10488718_62321132289522754142634987398650209046085608674150602861189389301272492181584.jpg"
+        "https://static.tokkobroker.com/sm_pics/8607840_20201847195329447836343806229680405614612224271909115480482271394909065807644_og.jpg",
+        "https://static.tokkobroker.com/pictures/8607840_20201847195329447836343806229680405614612224271909115480482271394909065807644.jpg",
+        "https://static.tokkobroker.com/pictures/8607840_16493283713483028518294341720303147502210245853180163296981365729788690667343.jpg",
+        "https://static.tokkobroker.com/pictures/8607840_73392329952376095395614352151351489007066150054720086901544274067267039199532.jpg",
+        "https://static.tokkobroker.com/pictures/8607840_15710345069488138825039409251204715062383642057252049314081973931743631574874.jpg"
       ],
-      "first_seen_at": "2026-12-27T21:24:41.595160+00:00"
+      "first_seen_at": "2026-12-30T00:37:02.359620+00:00"
     },
     {
       "url": "https://www.matiasrugerpropiedades.com/site/properties/565519/venta-departamento-3-ambientes-con-cochera",
@@ -1324,6 +1393,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250093/medium/img_463505_6256176_4.jpg"
       ],
       "first_seen_at": "2026-12-26T22:24:21.054114+00:00"
+    },
+    {
+      "url": "https://delpretepropiedades.com/ad/departamento-4-ambientes-cochera-venta-la-perla-mar-del-plata",
+      "title": "Departamento 4 ambientes cochera Venta La Perla Mar del Plata",
+      "property_type": "Departamento",
+      "price_usd": 160000,
+      "address": "Departamento 4 ambientes cochera Venta La Perla Mar del Plata",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 105,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Del Prete Propiedades",
+      "agency_name": "Del Prete Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/del-prete-propiedades-mar-del-plata/",
+      "photos": [
+        "https://delpretepropiedades.com/uploads/delpretepropiedades/images/thumbs/WM-2271-17818226458gyfq-20260428-123709jpg.jpeg",
+        "https://delpretepropiedades.com/uploads/delpretepropiedades/images/WM-2271-17818226458gyfq-20260428-123709jpg.jpeg",
+        "https://delpretepropiedades.com/uploads/delpretepropiedades/images/WM-10816-17818226441p7qy-20260428-123718jpg.jpeg",
+        "https://delpretepropiedades.com/uploads/delpretepropiedades/images/WM-373-1781822701anr5u-20260428-123726jpg.jpeg",
+        "https://delpretepropiedades.com/uploads/footer/1784648261gigzf-delprete-1.png"
+      ],
+      "first_seen_at": "2026-12-30T00:37:02.359620+00:00"
     },
     {
       "url": "https://www.gmcpropiedades.com/departamento-venta-macrocentro_477098_propiedad-inmobiliaria.html",
