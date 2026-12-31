@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:38:19.829395+00:00",
+  "updated_at": "2026-12-31T12:42:54.268026+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,8 +36,8 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 307,
-    "property_pages_checked": 4463,
+    "agencies_responded": 316,
+    "property_pages_checked": 4569,
     "matches_found": 63
   },
   "properties": [
@@ -318,6 +318,29 @@
       "first_seen_at": "2026-12-28T21:29:35.216570+00:00"
     },
     {
+      "url": "http://www.inmobiliariasuarez.net/p/10339706-Departamento-en-Venta-en-Plaza-Mitre-san-luis-al-2500",
+      "title": "Diego Suarez Inmobiliaria - Departamento en Venta en Plaza Mitre - san luis al 2500",
+      "property_type": "Departamento",
+      "price_usd": 118900,
+      "address": "san luis al 2500",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 85,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Diego Suarez inmobiliaria",
+      "agency_name": "Diego Suarez inmobiliaria",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/diego-suarez-inmobiliaria-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/166485154_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/9465_Diego%20Suarez%20Inmobiliaria/PNG%20(1).png",
+        "https://static.tokkobroker.com/pictures/10339706_86154664128352757928303809549485556032636149037907338826575319728252035617866.jpg",
+        "https://static.tokkobroker.com/pictures/10339706_90988737655290830074175860973945503210220926958123136236808657336901691151841.jpg",
+        "https://static.tokkobroker.com/pictures/10339706_33292790688683981057938667437355673285296260997417025666624057508684542301445.jpg"
+      ],
+      "first_seen_at": "2026-12-31T12:42:54.268026+00:00"
+    },
+    {
       "url": "https://www.ademarocaranza.com/departamento-venta-chauvin_471704_propiedad-inmobiliaria.html",
       "title": "Departamento en Venta en Chauvín",
       "property_type": "Departamento",
@@ -592,29 +615,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250390/medium/img_477465_zp_2.jpg"
       ],
       "first_seen_at": "2026-12-22T14:40:29.783449+00:00"
-    },
-    {
-      "url": "http://www.vangool.com.ar/p/12446031-Departamento-en-Venta-en-Mar-Del-Plata-Ayacucho-5143-Piso-0",
-      "title": "Van Gool Bienes Raices - Departamento en Venta en Mar Del Plata - Ayacucho 5143 Piso 0",
-      "property_type": "Departamento",
-      "price_usd": 125000,
-      "address": "Ayacucho 5143 Piso 0",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 111,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "VAN GOOL Bienes Raices",
-      "agency_name": "VAN GOOL Bienes Raices",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/van-gool-bienes-raices-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/12446031_19236268815903058230400383297777312474358881542213414367541533637215314985050_og.jpg",
-        "https://static.tokkobroker.com/tfw_images/8818_Van%20Gool%20Bienes%20Raices/vangoolsinfondo.png",
-        "https://static.tokkobroker.com/pictures/12446031_19236268815903058230400383297777312474358881542213414367541533637215314985050.jpg",
-        "https://static.tokkobroker.com/pictures/12446031_93536151645344273755987808057463700591337774103772094747124995858794269975340.jpg",
-        "https://static.tokkobroker.com/pictures/12446031_56499834137598395704232521539685085738802733188940808826424202153424791980534.jpg"
-      ],
-      "first_seen_at": "2026-12-30T12:39:41.273496+00:00"
     },
     {
       "url": "https://www.labattagliapropiedades.com.ar/departamento-venta-mar-del-plata_448405_propiedad-inmobiliaria.html",
