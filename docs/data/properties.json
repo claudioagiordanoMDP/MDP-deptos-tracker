@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:00:22.051651+00:00",
+  "updated_at": "2026-12-31T09:43:56.701928+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -38,7 +38,7 @@
     "agencies_scanned": 427,
     "agencies_responded": 325,
     "property_pages_checked": 4733,
-    "matches_found": 57
+    "matches_found": 58
   },
   "properties": [
     {
@@ -109,6 +109,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250243/medium/img_462564_5158582_4.jpg"
       ],
       "first_seen_at": "2026-12-26T22:24:21.054114+00:00"
+    },
+    {
+      "url": "https://www.laserviciosinmobiliarios.com.ar/departamento-venta-macrocentro_477873_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Macrocentro",
+      "property_type": "Departamento",
+      "price_usd": 104500,
+      "address": "GASCON 2300, Macrocentro",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 70,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "L.A. Servicios Inmobiliarios",
+      "agency_name": "L.A. Servicios Inmobiliarios",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_477873_274626_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/img_477873_274626_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_477873_8465476_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_477873_172833_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250154/medium/img_477873_8584222_3.jpg"
+      ],
+      "first_seen_at": "2026-12-31T09:43:56.701928+00:00"
     },
     {
       "url": "https://www.ademarocaranza.com/departamento-venta-mar-del-plata_463838_propiedad-inmobiliaria.html",
