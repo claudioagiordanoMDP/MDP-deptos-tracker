@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T04:45:54.475344+00:00",
+  "updated_at": "2026-12-31T05:44:09.714651+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -38,7 +38,7 @@
     "agencies_scanned": 427,
     "agencies_responded": 325,
     "property_pages_checked": 4733,
-    "matches_found": 56
+    "matches_found": 57
   },
   "properties": [
     {
@@ -590,6 +590,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250243/medium/img_476355_4129407_3.jpg"
       ],
       "first_seen_at": "2026-12-26T22:24:21.054114+00:00"
+    },
+    {
+      "url": "https://www.sauropropiedades.com/departamento-venta-plaza-colon_477858_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Plaza Colón",
+      "property_type": "Departamento",
+      "price_usd": 130000,
+      "address": "Buenos Aires 2350, Plaza Colón",
+      "bedrooms": 2,
+      "garages": 2,
+      "built_area_m2": 71,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Sauro Propiedades Mar del Plata",
+      "agency_name": "Sauro Propiedades Mar del Plata",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/sauro-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250366/medium/img_477858_9674515_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250366/img_477858_9674515_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250366/img_477858_5090029_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250366/img_477858_7444445_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250366/img_477858_4753467_3.jpg"
+      ],
+      "first_seen_at": "2026-12-31T05:44:09.714651+00:00"
     },
     {
       "url": "https://www.inmobiliariamihocevich.com.ar/departamento-venta-mar-del-plata_439246_propiedad-inmobiliaria.html",
