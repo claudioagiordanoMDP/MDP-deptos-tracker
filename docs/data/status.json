@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-01T02:46:49.175403+00:00",
+  "updated_at": "2027-01-01T03:46:46.908692+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 316,
-    "property_pages_checked": 4583,
+    "agencies_responded": 324,
+    "property_pages_checked": 4727,
     "matches_found": 72
   },
   "agencies": [
@@ -2925,8 +2925,8 @@
       "name": "RUSSILLO INMOBILIARIA",
       "website": "http://www.russilloinmobiliaria.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -2941,8 +2941,8 @@
       "name": "Saggese Nexo Inmobiliario",
       "website": "http://www.saggesepropiedades.com.ar/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -2965,8 +2965,8 @@
       "name": "Santos Propiedades",
       "website": "https://www.santosinmuebles.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -3093,8 +3093,8 @@
       "name": "Sosa Rodríguez Estudio Inmobiliario",
       "website": "http://www.xn--estudiososarodrguez-z1b.com.ar/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -3109,8 +3109,8 @@
       "name": "Stati Propiedades",
       "website": "https://www.statipropiedades.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -3181,16 +3181,16 @@
       "name": "Tomasini Bienes Raices",
       "website": "https://tomasinibienesraices.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
       "name": "Tormes Propiedades",
       "website": "https://www.tormespropiedades.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -3269,8 +3269,8 @@
       "name": "Valencia Consultores Inmobiliarios",
       "website": "http://www.valencia.ar/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
