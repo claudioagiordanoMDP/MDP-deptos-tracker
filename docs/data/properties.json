@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:32:15.537005+00:00",
+  "updated_at": "2027-01-01T19:37:03.383188+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -1193,7 +1193,7 @@
       "bedrooms": 2,
       "garages": 1,
       "built_area_m2": 75,
-      "has_patio": false,
+      "has_patio": true,
       "apto_credito": true,
       "seller": "Barletta propiedades",
       "agency_name": "Barletta propiedades",
