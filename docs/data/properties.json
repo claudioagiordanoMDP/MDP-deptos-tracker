@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:42:05.784741+00:00",
+  "updated_at": "2027-01-01T10:40:09.285544+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 324,
-    "property_pages_checked": 4727,
-    "matches_found": 71
+    "agencies_responded": 323,
+    "property_pages_checked": 4720,
+    "matches_found": 70
   },
   "properties": [
     {
@@ -1555,29 +1555,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250333/medium/img_463446_748320_4.jpeg"
       ],
       "first_seen_at": "2026-12-31T11:38:19.829395+00:00"
-    },
-    {
-      "url": "https://www.celestetorres.com/departamento-venta-la-perla_477988_propiedad-inmobiliaria.html",
-      "title": "Departamento en Venta en La Perla",
-      "property_type": "Departamento",
-      "price_usd": 159900,
-      "address": "Catamarca 1471, La Perla",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 86,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Celeste Torres Negocios Inmobiliarios",
-      "agency_name": "Celeste Torres Negocios Inmobiliarios",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/celeste-torres-negocios-inmobiliarios-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250358/medium/img_477988_4160394_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250358/img_477988_4160394_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250358/medium/img_477988_9093521_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250358/medium/img_477988_1086391_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250358/medium/img_477988_2178938_3.jpg"
-      ],
-      "first_seen_at": "2026-12-31T22:28:26.757449+00:00"
     },
     {
       "url": "https://www.costeyfreuler.com/departamento-venta-mar-del-plata_463505_propiedad-inmobiliaria.html",
