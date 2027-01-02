@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-02T09:28:29.252393+00:00",
+  "updated_at": "2027-01-02T10:25:13.368685+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 324,
-    "property_pages_checked": 4727,
+    "agencies_responded": 325,
+    "property_pages_checked": 4745,
     "matches_found": 65
   },
   "agencies": [
@@ -1989,8 +1989,8 @@
       "name": "Lalia Propiedades",
       "website": "https://laliapropiedades.com.ar/",
       "platform": "wordpress",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
