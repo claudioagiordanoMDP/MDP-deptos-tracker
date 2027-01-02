@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:24:54.059719+00:00",
+  "updated_at": "2027-01-02T00:36:36.993726+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -36,9 +36,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 324,
-    "property_pages_checked": 4727,
-    "matches_found": 60
+    "agencies_responded": 308,
+    "property_pages_checked": 4555,
+    "matches_found": 61
   },
   "properties": [
     {
@@ -359,6 +359,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250167/medium/img_477010_8040104_3.jpg"
       ],
       "first_seen_at": "2027-01-01T00:38:59.551786+00:00"
+    },
+    {
+      "url": "https://barlettapropiedades.com/departamento-venta-mar-del-plata_474302_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Mar del Plata",
+      "property_type": "Departamento",
+      "price_usd": 125000,
+      "address": "salta 1599, Mar del Plata",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 175,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Barletta propiedades",
+      "agency_name": "Barletta propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_474302_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474302_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474302_zp_1.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474302_zp_2.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474302_zp_3.jpg"
+      ],
+      "first_seen_at": "2027-01-02T00:36:36.993726+00:00"
     },
     {
       "url": "https://barlettapropiedades.com/departamento-venta-mar-del-plata_474144_propiedad-inmobiliaria.html",
