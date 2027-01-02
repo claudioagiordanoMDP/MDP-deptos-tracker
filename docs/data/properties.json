@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:37:45.039064+00:00",
+  "updated_at": "2027-01-02T04:38:23.500160+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -37,8 +37,8 @@
     "agencies_with_website": 427,
     "agencies_scanned": 427,
     "agencies_responded": 314,
-    "property_pages_checked": 4565,
-    "matches_found": 66
+    "property_pages_checked": 4547,
+    "matches_found": 64
   },
   "properties": [
     {
@@ -569,29 +569,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/409624_56148_D1C3EA4A-F28D-41FB.jpeg"
       ],
       "first_seen_at": "2027-01-02T01:48:14.955546+00:00"
-    },
-    {
-      "url": "http://www.vangool.com.ar/p/12446031-Departamento-en-Venta-en-Mar-Del-Plata-Ayacucho-5143-Piso-0",
-      "title": "Van Gool Bienes Raices - Departamento en Venta en Mar Del Plata - Ayacucho 5143 Piso 0",
-      "property_type": "Departamento",
-      "price_usd": 125000,
-      "address": "Ayacucho 5143 Piso 0",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 111,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "VAN GOOL Bienes Raices",
-      "agency_name": "VAN GOOL Bienes Raices",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/van-gool-bienes-raices-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/12446031_19236268815903058230400383297777312474358881542213414367541533637215314985050_og.jpg",
-        "https://static.tokkobroker.com/tfw_images/8818_Van%20Gool%20Bienes%20Raices/vangoolsinfondo.png",
-        "https://static.tokkobroker.com/pictures/12446031_19236268815903058230400383297777312474358881542213414367541533637215314985050.jpg",
-        "https://static.tokkobroker.com/pictures/12446031_93536151645344273755987808057463700591337774103772094747124995858794269975340.jpg",
-        "https://static.tokkobroker.com/pictures/12446031_56499834137598395704232521539685085738802733188940808826424202153424791980534.jpg"
-      ],
-      "first_seen_at": "2027-01-02T02:38:04.846263+00:00"
     },
     {
       "url": "https://www.labattagliapropiedades.com.ar/departamento-venta-mar-del-plata_448405_propiedad-inmobiliaria.html",
@@ -1139,29 +1116,6 @@
         "https://static.tokkobroker.com/pictures/10488718_22557356878118446253853157917132985801854720223214710802545642567633342783188.jpg",
         "https://static.tokkobroker.com/pictures/10488718_87055996618205479864520545834248566540989325856468160842516103404005420178697.jpg",
         "https://static.tokkobroker.com/pictures/10488718_62321132289522754142634987398650209046085608674150602861189389301272492181584.jpg"
-      ],
-      "first_seen_at": "2027-01-02T02:38:04.846263+00:00"
-    },
-    {
-      "url": "https://www.vqlpropiedades.ar/p/8607840-Departamento-en-Venta-en-La-Perla",
-      "title": "VQL Real Estate - Departamento en Venta en La Perla - La Perla",
-      "property_type": "Departamento",
-      "price_usd": 145000,
-      "address": "La Perla",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 76,
-      "has_patio": false,
-      "apto_credito": true,
-      "seller": "VQL Vaquel Bazán",
-      "agency_name": "VQL Vaquel Bazán",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vql-vaquel-bazan-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/8607840_20201847195329447836343806229680405614612224271909115480482271394909065807644_og.jpg",
-        "https://static.tokkobroker.com/pictures/8607840_20201847195329447836343806229680405614612224271909115480482271394909065807644.jpg",
-        "https://static.tokkobroker.com/pictures/8607840_16493283713483028518294341720303147502210245853180163296981365729788690667343.jpg",
-        "https://static.tokkobroker.com/pictures/8607840_73392329952376095395614352151351489007066150054720086901544274067267039199532.jpg",
-        "https://static.tokkobroker.com/pictures/8607840_15710345069488138825039409251204715062383642057252049314081973931743631574874.jpg"
       ],
       "first_seen_at": "2027-01-02T02:38:04.846263+00:00"
     },
