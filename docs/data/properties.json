@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:24:05.276569+00:00",
+  "updated_at": "2027-01-02T12:32:09.511778+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -38,7 +38,7 @@
     "agencies_scanned": 427,
     "agencies_responded": 323,
     "property_pages_checked": 4709,
-    "matches_found": 65
+    "matches_found": 66
   },
   "properties": [
     {
@@ -201,6 +201,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/img_463813_4707000_4.jpg"
       ],
       "first_seen_at": "2027-01-01T00:38:59.551786+00:00"
+    },
+    {
+      "url": "https://www.farias-inmobiliaria.com.ar/departamento-venta-plaza-mitre_477771_propiedad-inmobiliaria.html",
+      "title": "Departamento en Venta en Plaza Mitre",
+      "property_type": "Departamento",
+      "price_usd": 115900,
+      "address": "Falucho 2500, Plaza Mitre",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 91,
+      "has_patio": false,
+      "apto_credito": true,
+      "seller": "Farias Inmobiliaria",
+      "agency_name": "Farias Inmobiliaria",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250289/medium/img_477771_8170225_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250289/img_477771_8170225_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250289/medium/img_477771_241720_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250289/medium/img_477771_4536409_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250289/medium/img_477771_1976529_3.jpg"
+      ],
+      "first_seen_at": "2027-01-02T12:32:09.511778+00:00"
     },
     {
       "url": "https://www.inmobiliariacrespo.com/departamento-venta-mar-del-plata_477731_propiedad-inmobiliaria.html",
