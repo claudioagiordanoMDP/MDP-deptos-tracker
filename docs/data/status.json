@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-02T10:25:13.368685+00:00",
+  "updated_at": "2027-01-02T11:24:05.276569+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 325,
-    "property_pages_checked": 4745,
+    "agencies_responded": 323,
+    "property_pages_checked": 4709,
     "matches_found": 65
   },
   "agencies": [
@@ -459,19 +459,19 @@
     },
     {
       "name": "Cabrera Propiedades",
-      "website": "https://cabrerapropmdq.com/",
-      "platform": "generic",
-      "status": "ok",
-      "checked": 10,
-      "matches": 0
-    },
-    {
-      "name": "Cabrera Propiedades",
       "website": "https://www.cabrerapropiedades.com.ar/",
       "platform": "tokko",
       "status": "ok",
       "checked": 18,
       "matches": 1
+    },
+    {
+      "name": "Cabrera Propiedades",
+      "website": "https://cabrerapropmdq.com/",
+      "platform": "generic",
+      "status": "ok",
+      "checked": 10,
+      "matches": 0
     },
     {
       "name": "CACERES gestión inmobiliaria",
@@ -1989,8 +1989,8 @@
       "name": "Lalia Propiedades",
       "website": "https://laliapropiedades.com.ar/",
       "platform": "wordpress",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -2725,8 +2725,8 @@
       "name": "Pernice Propiedades",
       "website": "http://www.pernicepropiedades.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
